@@ -1,0 +1,2693 @@
+{
+  "groups": [
+    {
+      "id": "physiology-four-focus-1-001",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "前馈富有预见性，不来自受控部分的活动变化"
+        },
+        {
+          "key": "B",
+          "label": "前馈控制系统属于自动控制系统中的开环系统"
+        },
+        {
+          "key": "C",
+          "label": "前馈使调节更快、更准确，对维持稳态最重要"
+        },
+        {
+          "key": "D",
+          "label": "前馈可避免负反馈的滞后、波动、失误现象"
+        }
+      ],
+      "stems": [
+        {
+          "text": "前馈控制系统的特点是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "先把“自动控制”和“开环、闭环”分开。自动控制包括前馈和反馈。判断是否闭环，关键看调节结果有没有返回控制部分、再改变控制指令。\n• B　正反馈、负反馈都有结果回传，方向不同，均为闭环。前馈在结果反馈之前，已根据干扰信息作出预判，所以是自动控制中的开环。\n• A　错在后半句。受控部分的活动变化可以成为干扰信息的一部分。利用它提前作反应，和等到调节结果出现再纠偏，是两件事。\n• C、D　提前反应能减少滞后和矫枉过正造成的波动，但预判本身会失误。维持稳态最重要的仍是负反馈。",
+          "reviewFocus": "B、D｜前馈为什么属于开环？\n\n① B「前馈控制系统属于自动控制系统中的开环系统」。看控制信号是否要等结果返回。前馈能在偏差发生前启动，调节可以自动进行，仍属于开环。\n\n② D「前馈可避免负反馈的滞后、波动、失误现象」。前馈能减少滞后和波动，但预测也可能出错。把「减少」写成「避免」，又加上「失误」，范围过大。本卷单选取 B。\n\n③ 换个问法。看见食物就开始分泌，先有预期信号。血糖已经升高再促进胰岛素分泌，靠结果反馈纠偏。维持稳态最重要的机制仍是负反馈。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "绪论与细胞基本功能",
+      "sourceQuestion": 1,
+      "sourceText": "卷一 · 第 1 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 1 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-001",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "电压门控钾通道同步打开"
+        },
+        {
+          "key": "B",
+          "label": "膜电位向 K+平衡电位移动"
+        },
+        {
+          "key": "C",
+          "label": "Na+电-化学驱动力减小"
+        },
+        {
+          "key": "D",
+          "label": "胞内负值增大"
+        }
+      ],
+      "stems": [
+        {
+          "text": "骨骼肌细胞膜上的电压门控钠通道打开后，将引起",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「电-化学驱动力＝膜电位 Vₘ－平衡电位 Eₓ（磨平）」（生理《细胞的基本功能》）\n\n切入点　先看开放的是谁的通道，再用 Vₘ−E离子 判断净驱动力大小。\n\n逐项辨析\n• A　不选　快 Na⁺ 通道先开放，Na⁺ 电导迅速增大又因失活而下降；延迟整流性 K⁺ 通道激活较慢，K⁺ 电导延迟升高。\n• B　不选　Na⁺ 电导占主导时膜电位向 Eₙₐ 移动。主要由 K⁺ 外流支配的复极阶段才向 Eₖ 走。\n• C　✓ 选　静息时细胞内负，Na⁺ 浓度梯度与电场力同向。Na⁺ 内流后 Vₘ 靠近 Eₙₐ，|Vₘ−Eₙₐ| 反而变小。\n• D　不选　Na⁺ 带正电进入，膜内电位变得不那么负，负值绝对值减小。\n\n知识点串联　动作电位全过程中，Na⁺ 内向驱动力从大到小再恢复，K⁺ 外向驱动力从小到大再恢复。重度高钾降低细胞内外 K⁺ 梯度，静息膜电位初期接近阈值，持续去极化却可使更多快 Na⁺ 通道失活、兴奋性下降。\n\n复习重点　通道开放决定电导，电位差决定驱动力。通道开着而驱动力归零时没有净电流。",
+          "reviewFocus": "钠通道开放，换成细胞外 K⁺ 升高怎么推？\n\n① 原题 A、C 对比 电导与驱动力。Na⁺ 通道先开，K⁺ 通道延迟开放。膜电位靠近 Eₙₐ，Na⁺ 内向驱动力变小，即便此时 Na⁺ 电导正在增大。\n\n② 换问法 细胞外 K⁺↑ → K⁺ 外流驱动力减小 → 静息电位变得不那么负，绝对值↓。Eₙₐ 近似不变，动作电位幅度和 Na⁺ 内向驱动力↓。细胞外 K⁺ 增多可促进钠钾泵工作。\n\n③ 再追问严重高钾。持续去极化使快 Na⁺ 通道失活，可用 Na⁺ 通道减少。按课堂模型对照延迟升高的 K⁺ 电导，解释兴奋性为何反而下降。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞与肌肉",
+      "sourceQuestion": 1,
+      "sourceText": "卷二 · 第 1 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 1 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-3-001",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "包括体内各种功能活动的相对稳定状态"
+        },
+        {
+          "key": "B",
+          "label": "是机体能自由和独立生存的首要条件"
+        },
+        {
+          "key": "C",
+          "label": "细胞外液的理化性质变动非常小"
+        },
+        {
+          "key": "D",
+          "label": "稳态的维持主要是机体自身调节的结果"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于稳态的叙述，错误的是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干偷换的是调节层级，抓「自身」二字。\n\n逐项辨析\n• A　不选　稳态概念适用于分子、细胞、器官及整体层次。内环境稳态专指细胞外液理化性质相对稳定。\n• B　不选　内环境相对稳定是自由独立生存的前提。\n• C　不选　动态平衡允许细胞外液 pH、渗透压等在窄幅内波动，负反馈把偏差朝原范围拉回。\n• D　选　自身调节是局部组织对环境变化的反应。机体自我调节范围更广，课堂还并列神经、体液及神经–体液调节。\n\n知识点串联　自我调节包括神经、体液、神经－体液及自身调节。自身调节范围小，系统性稳态通常依靠负反馈来维持。\n\n复习重点　人体内环境是细胞外液。稳态是动态平衡，可出现在分子、细胞、器官和整体层次。自身调节只是机体自我调节的一部分。",
+          "reviewFocus": "A「包括体内各种功能活动」能不能成立？\n稳态已用于描述多种生理功能的 相对稳定、动态平衡，所以 A 成立。题问错误项，D 把机体自我调节缩窄为局部的「自身调节」。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "绪论",
+      "sourceQuestion": 1,
+      "sourceText": "卷三 · 第 1 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 1 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-001",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "动作电位的产生"
+        },
+        {
+          "key": "B",
+          "label": "排便反射的过程"
+        },
+        {
+          "key": "C",
+          "label": "血糖浓度的调节"
+        },
+        {
+          "key": "D",
+          "label": "心交感传入反射"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列生理活动中存在负反馈控制的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　维持稳态最重要的调节方式是负反馈。先排除正反馈的例子。\n• A 不选　动作电位的产生属于正反馈。\n• B 不选　排便与排尿、分娩、排卵前高浓度雌激素引发的激素高峰合记为“四排”。\n• C 选　血糖升高就把它降下来，血糖降低就把它升回去，调节方向抵消原来的变化。\n• D 不选　心室壁的心交感传入纤维参与这一反射，可形成恶性循环，属于正反馈。\n\n知识点串联　体温高了降、低了升，属于负反馈。还没跳进冷水就开始调节体温，则属于前馈。同一生理活动可以同时有两种调节。\n\n复习重点　前馈的另外三个例子是看到食物就流涎、胃液分泌增加，GIP 和 GLP-1 使胰岛素分泌提前，以及条件反射。区分促胰岛素的信号是否要等血糖先升高。\n口诀拆解　“四排一凝胃胰动恶魔”。四排为排尿、排便、分娩、排卵前雌激素高峰引发 LH 和 FSH 高峰。一凝是血液凝固，胃、胰是胃蛋白酶原和胰蛋白酶原的激活，动是动作电位产生，恶指恶性循环。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "绪论",
+      "sourceQuestion": 1,
+      "sourceText": "卷四 · 第 1 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 1 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-002",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "引起兴奋的刺激强度"
+        },
+        {
+          "key": "B",
+          "label": "静息电位的绝对值"
+        },
+        {
+          "key": "C",
+          "label": "动作电位的速度和幅度"
+        },
+        {
+          "key": "D",
+          "label": "兴奋-收缩耦联中肌浆网释放 Ca²⁺的量"
+        }
+      ],
+      "stems": [
+        {
+          "text": "某实验将骨骼肌细胞置于细胞外 Ca²⁺浓度显著高于正常的溶液中，给予一定强度的电刺激。与正常细胞外 Ca²⁺条件相比，以下增大的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "先辨认实验对象是骨骼肌，再看电刺激要把膜电位从哪里推到哪里。胞外 Ca²⁺升高，膜屏障作用增强，电压门控 Na⁺通道更难大量开放。\n• A　阈电位上移即变得较不负，静息电位与阈电位相距更远。要跨过更大的电位差，阈强度增大，兴奋性下降。\n• B、C　静息电位主要看 K⁺浓度梯度、膜对 Na⁺和 K⁺的相对通透性以及钠泵的生电作用。高钙首先影响兴奋门槛，不能推出动作电位上升更快、幅度更高。\n• D　骨骼肌横管电压感受器发生构象改变，带动肌浆网释钙。心肌才要先有 L 型通道的 Ca²⁺内流，再触发肌浆网释钙。",
+          "reviewFocus": "细胞外高钙｜刺激阈值与静息电位\n\n① 胞外 Ca²⁺ 升高 → 膜稳定作用增强 → 快 Na⁺ 通道需要更强的去极化才能大量激活 → 阈电位上移，兴奋性下降。A 引起兴奋所需的刺激强度增大。\n\n② B 静息电位主要看 K⁺ 梯度和膜通透性。阈值升高也不能推出 C 动作电位更快更高，或 D 肌浆网释放更多 Ca²⁺。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "绪论与细胞基本功能",
+      "sourceQuestion": 2,
+      "sourceText": "卷一 · 第 2 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 2 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-002",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "醛固酮"
+        },
+        {
+          "key": "B",
+          "label": "胰岛素"
+        },
+        {
+          "key": "C",
+          "label": "肾上腺素"
+        },
+        {
+          "key": "D",
+          "label": "生长激素"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以IP3和DG作为第二信使的激素是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　IP₃ 和 DG 指向 G 蛋白偶联受体。胰岛素通路中的 PIP₃ 多了一个 P。\n• A 不选　醛固酮走核受体。\n• B 不选　胰岛素受体自身有酪氨酸激酶活性。PI3K–Akt 通路的第二信使是 PIP₃，既参与降糖，也与生长有关。\n• C 选　肾上腺素可以走 cAMP 通路，也可经 IP₃、DG 和 Ca²⁺ 传递信号。\n• D 不选　生长激素用酪氨酸激酶结合型受体，和胰岛素受体分开。\n\n复习重点　第二信使还见于鸟苷酸环化酶受体通路，对应 cGMP。判断题若说胰岛素完全不用第二信使，同样错误。\n口诀拆解　“3A、三促、胰高血糖素”串 cAMP。“3A”把儿茶酚胺、ADH、AngⅡ 放一起，“三促”联系促甲状腺、促肾上腺皮质和促性腺激素。肾上腺素还可走 IP₃、DG 这条路。生长激素则对应“瘦白红乳长干产”里的“长”。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞基本功能",
+      "sourceQuestion": 2,
+      "sourceText": "卷四 · 第 2 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 2 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-003",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "直接刺激骨髓晚期红系祖细胞增殖"
+        },
+        {
+          "key": "B",
+          "label": "提高血浆 EPO 浓度"
+        },
+        {
+          "key": "C",
+          "label": "使肾内储存的 EPO 释放入血"
+        },
+        {
+          "key": "D",
+          "label": "拮抗雌激素对红系祖细胞的抑制作用"
+        }
+      ],
+      "stems": [
+        {
+          "text": "雄激素促进红细胞生成的主要机制是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义口诀　「红遍人间」（《血液》；EPO 的主要来源是肾皮质肾小管周围的间质细胞）\n\n切入点　问雄激素促红细胞生成的主要途径，核心是提高血浆 EPO。\n\n逐项辨析\n• A　不选　雄激素可直接刺激骨髓造血，但这里问主要机制，优先 EPO。\n• B　✓ 选　雄激素提高血浆 EPO，促进晚期红系祖细胞存活、增殖与分化。老师用双肾切除后此作用显著受损作为反证。\n• C　不选　肾是成人 EPO 主要生成部位，不能写成释放已在肾内储存的 EPO。\n• D　不选　雌激素可降低红系祖细胞对 EPO 的反应，雄激素主要增加 EPO；两个方向相反的效应各有靶点。\n\n知识点串联　雄激素的三个方面是增加 EPO、直接刺激骨髓和诱导 ALA 合酶促进血红素合成。课堂还串甲状腺激素、糖皮质激素、GH 和儿茶酚胺；产热一组是甲状腺激素、GH、儿茶酚胺。孕激素的排卵后的升温是生殖考点：LH 峰触发排卵，黄体期孕激素升高使基础体温上移。\n\n复习重点　EPO 的靶细胞与雄激素的首要作用要分开，LH 峰是触发，孕激素和双相基础体温是排卵后线索。",
+          "reviewFocus": "雄激素与红细胞生成\nB 看 血浆 EPO 升高。A 把主要作用写成直接刺激骨髓，C 把合成增加写成肾内储存的 EPO 释放。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液与循环",
+      "sourceQuestion": 3,
+      "sourceText": "卷二 · 第 3 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 3 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-3-003",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "细胞外Na⁺浓度"
+        },
+        {
+          "key": "B",
+          "label": "细胞外Ca²⁺浓度"
+        },
+        {
+          "key": "C",
+          "label": "膜复极化的电位水平"
+        },
+        {
+          "key": "D",
+          "label": "电压门控钾通道的功能状态"
+        }
+      ],
+      "stems": [
+        {
+          "text": "生理状态下，影响电压门控钠通道复活速度最主要的因素是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　看失活的 Na⁺ 通道怎样恢复可用。\n\n逐项辨析\n• A　不选　细胞外 Na⁺ 主要影响驱动力。\n• B　不选　胞外 Ca²⁺ 串膜屏障和阈电位。\n• C　选　复极负到一定程度才有利于复活。\n• D　不选　K⁺ 通道影响复极速度，但题要找影响复活的膜电位条件。\n\n知识点串联　轻度细胞外高 K⁺ 可使静息膜电位向阈值靠近，持续或明显升高时，去极化反使快 Na⁺ 通道失活，兴奋性下降。复极时 Na⁺ 电导下降，主导复极的净电流为 K⁺ 外流。复极晚期仍有部分 Na⁺ 通道未恢复，后超极化时则主要是 K⁺ 电导偏高、膜电位距阈值较远。心肌平台期接近 0 mV，Na⁺ 通道长期失活使有效不应期长。阈电位还取决于 Na⁺ 通道密度与功能状态、细胞外 Ca²⁺。低钙易引起神经肌肉兴奋，轴丘初始段 Na⁺ 通道分布密也有助理解低阈值。\n\n复习重点　绝对不应期的关键是 Na⁺ 通道失活。相对不应期中，部分 Na⁺ 通道已恢复，外向 K⁺ 电流仍偏强。低钙时阈电位更接近静息电位。",
+          "reviewFocus": "钠通道复活速度取决于什么？\nC 复极化达到的电位水平。把「失活后恢复到可再次开放」和去极化时的激活分开。外液 Na⁺ 浓度更多影响平衡电位。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞基本功能",
+      "sourceQuestion": 3,
+      "sourceText": "卷三 · 第 3 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 3 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-003",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "神经末梢释放一个递质引起的终板膜电活动"
+        },
+        {
+          "key": "B",
+          "label": "神经末梢单个动作电位引起的终板膜电活动"
+        },
+        {
+          "key": "C",
+          "label": "肌接头后膜上单个受体离子通道的开放"
+        },
+        {
+          "key": "D",
+          "label": "单囊泡递质释放引起终板膜多个通道开放"
+        }
+      ],
+      "stems": [
+        {
+          "text": "小终板电位产生的原因是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　递质以囊泡为单位量子式释放。抓住“一个囊泡”和“一个分子”的差别。\n• A 不选　一个囊泡内有多个递质分子。\n• B 不选　动作电位传到突触前膜，引起 Ca²⁺ 内流，触发大量囊泡释放。\n• C 不选　多个递质分子作用于多个 N₂ 型受体，开放多个非选择性通道。\n• D 选　没有动作电位传来时，单个囊泡也能自发释放，引起小终板电位。\n\n复习重点　单量子对应单囊泡，后膜反应涉及多个通道。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞基本功能",
+      "sourceQuestion": 3,
+      "sourceText": "卷四 · 第 3 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 3 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-004",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "GP Ⅱb/Ⅲa 缺陷可使血凝块回缩不良"
+        },
+        {
+          "key": "B",
+          "label": "血小板第一聚集时相为不可逆的过程"
+        },
+        {
+          "key": "C",
+          "label": "释放的 β 血小板球蛋白能了解其活化情况"
+        },
+        {
+          "key": "D",
+          "label": "局部凝血因子浓度升高依赖血小板吸附"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于血小板生理特性的描述，错误的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "题干选错误项。先把血小板贴到损伤处、彼此成团、释放颗粒、拉紧血凝块、富集凝血因子这五件事分开。\n• B　第一时相由外源性致聚剂引发，刺激撤掉仍可解聚。活化后有内源性 ADP 释放和 TXA₂生成，进一步招募血小板，形成不可逆的第二时相。\n• A　黏附靠 GPⅠb 与 vWF，聚集靠 GPⅡb/Ⅲa 结合纤维蛋白原架桥。血小板收缩还要借 GPⅡb/Ⅲa 把力量传到纤维蛋白网，所以受体缺陷也影响血凝块回缩。\n• C、D　颗粒释放出的 β 血小板球蛋白、PF4 能反映活化。吸附则把凝血因子集中在血小板表面，提高局部浓度。",
+          "reviewFocus": "血小板聚集的两个时相｜选错误项\n\n① B 把第一时相写成不可逆。第一时相可逆，第二时相由释放的 ADP 和生成的 TXA₂ 等放大，趋于不可逆。\n\n② A GPⅡb/Ⅲa 既参与纤维蛋白原桥联，也参与血凝块回缩。C β-血小板球蛋白反映活化，D 吸附使局部凝血因子富集。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液",
+      "sourceQuestion": 4,
+      "sourceText": "卷一 · 第 4 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 4 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-004",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "缺O2"
+        },
+        {
+          "key": "B",
+          "label": "CO2 潴留"
+        },
+        {
+          "key": "C",
+          "label": "雌激素"
+        },
+        {
+          "key": "D",
+          "label": "肾脏疾病"
+        }
+      ],
+      "stems": [
+        {
+          "text": "能有效刺激促红细胞生成素血浆含量增加的主要是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　缺氧如何变成 EPO 表达量增加？把生理的刺激和生化的增强子连起来。\n• A 选　缺氧诱导因子 HIF 是可诱导的转录激活因子，与 EPO 基因的增强子结合，使 EPO 表达增加。\n• C 不选　注意前一套考的是雄激素。雄激素促造血主要通过 EPO 起作用，选项写的是雌激素。\n• D 不选　肾脏是合成 EPO 的主要部位，肾性贫血时 EPO 反而不足。\n\n知识点串联　肾性贫血连到罗沙司他和铁、叶酸的补充。若问促进自身造血的思路，着眼于 EPO 环节和造血原料，区别于直接输注红细胞。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液",
+      "sourceQuestion": 4,
+      "sourceText": "卷四 · 第 4 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 4 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-005",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "激活 PC 以灭活 FⅤa 和 FⅧa"
+        },
+        {
+          "key": "B",
+          "label": "增强抗凝血酶对 FⅩa 的抑制作用"
+        },
+        {
+          "key": "C",
+          "label": "负反馈抑制 FⅦa-TF 复合物"
+        },
+        {
+          "key": "D",
+          "label": "降解纤维蛋白原形成 FDP"
+        }
+      ],
+      "stems": [
+        {
+          "text": "组织因子途径抑制物抗凝作用的主要机制是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "先顺着外源性凝血走一遍。组织因子与Ⅶa 成复合物，催化Ⅹ变成Ⅹa。必须先生成一部分Ⅹa，才具备反馈抑制起始复合物的条件。\n• C　TFPI 先结合Ⅹa，形成的复合物再抑制Ⅶa–TF。看到选项中有“Ⅹa”还不够，必须认清是谁结合它、最后抑制谁。\n• A、B　凝血酶与内皮血栓调节蛋白 TM 结合后激活蛋白 C，活化蛋白 C 灭活Ⅴa、Ⅷa。增强抗凝血酶活性的是肝素，肝素还能促进内皮释放 TFPI，因而体内作用更强。\n• D　降解纤维蛋白或纤维蛋白原、形成 FDP 属于纤溶酶的作用。FDP 反映纤溶，也有一定抗凝作用。\n| 系统 | 主要靶点与顺序 |\n| --- | --- |\n| TFPI | 先结合 Xa → 抑制 TF–Ⅶa |\n| 蛋白 C 系统 | 凝血酶–TM 激活 PC → 灭活Ⅴa、Ⅷa |\n| 肝素 | 增强抗凝血酶活性，体内可促进释放 TFPI |\n| 纤溶酶 | 降解纤维蛋白（原），产生 FDP |",
+          "reviewFocus": "TFPI 抑制哪一步？\n\n① 先产生少量 Xa，TFPI 结合 Xa 后再抑制 TF–Ⅶa 复合物，形成 C 所说的负反馈。\n\n② A 灭活 Ⅴa、Ⅷa 联蛋白 C 系统。B 增强抗凝血酶作用联肝素。D 生成 FDP 归纤溶系统。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液",
+      "sourceQuestion": 5,
+      "sourceText": "卷一 · 第 5 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 5 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-3-005",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "用力吸气时"
+        },
+        {
+          "key": "B",
+          "label": "容量血管收缩"
+        },
+        {
+          "key": "C",
+          "label": "骨骼肌持续收缩"
+        },
+        {
+          "key": "D",
+          "label": "心肌收缩力增强"
+        }
+      ],
+      "stems": [
+        {
+          "text": "使静脉回心血量减少的因素是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干找减少，先区分节律性与持续收缩。\n\n逐项辨析\n• A　不选　用力吸气胸压更负，回流增加。\n• B　不选　容量血管收缩挤血回流。\n• C　选　持续压迫静脉会减少回流。\n• D　不选　收缩力增强可使右房压先降，静脉回流增加。\n\n知识点串联　久站时下肢静脉压高，持续绷紧的肌肉也缺交替舒缩。步行时肌肉压闭静脉，近心侧瓣开放、远心侧瓣关闭，放松后重新充盈。自主吸气胸内压下降、腹压相对升高，有利于血回右心。右心衰竭时右心容纳回流能力下降，中心静脉压高，持续压腹可令颈静脉怒张加重。\n\n复习重点　肌肉泵、呼吸泵和心脏舒张抽吸增加静脉回心血量。静脉扩张时容量增大，可使静脉回流下降。",
+          "reviewFocus": "回心血量｜把全部影响因素过一遍\n\n① 按 外周静脉压与右心房压之差、静脉回流阻力 推。A 用力吸气胸腔负压增大，B 容量血管收缩，D 心肌收缩力增强、右心排空好，都倾向增加回流。\n\n② C 骨骼肌持续收缩压住静脉，和节律性肌肉泵不同。再自测体位、循环血量、静脉容量、心脏泵血和呼吸运动。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液循环",
+      "sourceQuestion": 5,
+      "sourceText": "卷三 · 第 5 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 5 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-005",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "血清含有大量的清蛋白"
+        },
+        {
+          "key": "B",
+          "label": "血清缺乏纤维蛋白原"
+        },
+        {
+          "key": "C",
+          "label": "血清缺乏凝血因子Ⅷ"
+        },
+        {
+          "key": "D",
+          "label": "血清增加了血小板释放的ADP"
+        }
+      ],
+      "stems": [
+        {
+          "text": "血清与血浆的区别不包括",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题目问“不包括”。血浆经过凝固过程，析出的液体是血清。看凝固时消耗了什么、又释放了什么。\n• A 选　含大量清蛋白并不能区分血清和血浆。\n• B、C 不选　纤维蛋白原及因子Ⅷ等在凝血中被消耗。\n• D 不选　血小板在这一过程中释放 ADP，还可产生并释放 TXA₂，血清里多了这些成分。\n\n复习重点　凝血因子的消耗和血小板的释放是两个方向，不能只看减少的部分。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液",
+      "sourceQuestion": 5,
+      "sourceText": "卷四 · 第 5 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 5 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-006",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "心包腔压力下降"
+        },
+        {
+          "key": "B",
+          "label": "心室顺应性降低"
+        },
+        {
+          "key": "C",
+          "label": "一定范围内的心率加快"
+        },
+        {
+          "key": "D",
+          "label": "大动脉血压突然升高"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列使心室肌前负荷增加的主要因素是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "前负荷取决于收缩前心肌被拉长到什么程度。先锁定舒张末期，再区分“这一搏射完剩下多少”和“下一搏开始前装了多少”。\n• A、B　同一心室内压下，心包腔压力下降，心室内外压差增大，更易扩张充盈。顺应性降低见于肥厚、纤维化，同样的充盈压只能换来较小的容积增量。\n• C　心率加快，舒张期缩短，每搏充盈时间减少。“一定范围内”指心率增加可以抵消搏出量下降，使每分钟心输出量增大。心率过快时搏出量下降过多，心输出量反而下降。\n• D　大动脉压骤升先增加后负荷。室压要升得更高才能开瓣，等容收缩期延长，射血减少，收缩末容积增大。这一步还没算下一次充盈。",
+          "reviewFocus": "前负荷、后负荷与充盈时间\n\n① 用舒张末容积理解心室肌初长度。A 心包腔压力下降 → 外部限制减小 → 心室更易充盈。\n\n② B 顺应性降低时，同样的充盈压对应更小的容积。C 心率加快缩短舒张期。D 大动脉压骤升首先增加后负荷。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "循环",
+      "sourceQuestion": 6,
+      "sourceText": "卷一 · 第 6 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 6 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-3-006",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "迷走神经兴奋"
+        },
+        {
+          "key": "B",
+          "label": "乳酸"
+        },
+        {
+          "key": "C",
+          "label": "CGRP"
+        },
+        {
+          "key": "D",
+          "label": "甲状腺激素"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在整体情况下，使冠状动脉血流量降低的因素是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干是整体状态，重点看心肌代谢。\n\n逐项辨析\n• A　选　迷走使心率、做功和耗氧下降，代谢性扩冠驱动随之减轻。交感 β₁ 作用相反，可增加心率、传导、收缩和兴奋，做功耗氧上升又引起腺苷等局部扩血管。\n• B　不选　乳酸、H⁺、CO₂ 和腺苷可在代谢增强或局部缺氧时促进血管舒张，课堂还联系缓激肽的舒血管作用。\n• C　不选　CGRP 是降钙素基因相关肽，可强力舒血管。课堂由同一基因的选择性剪接连到生化，再用 ApoB 和部分谷氨酸受体的 RNA 编辑对照，后者改变 RNA 序列信息。 同一段课还比较 CGRP 的舒血管作用和尾加压素 II 的强缩血管作用。\n• D　不选　甲状腺激素提高代谢和肌球蛋白 ATP 酶活性，耗氧增加时冠脉血流可代偿性上升，若氧需求上升得更多仍可心绞痛。\n\n知识点串联　冠流由舒张期时间、舒张期灌注压与冠脉阻力共同决定。心率快缩短舒张期，主动脉瓣关闭不全可降低舒张压与灌注。夜间静息性胸痛还可联系冠脉痉挛，考的是局部阻力变化。\n\n复习重点　冠脉血流取决于舒张期时长、舒张期灌注压和冠脉阻力。甲亢时即使冠流上升，仍可能因耗氧增幅更大而胸痛。",
+          "reviewFocus": "冠脉流量｜先读「整体情况下」\n\n① A 迷走兴奋使心脏做功与耗氧减少，代谢性扩血管作用减弱。B 乳酸、C CGRP 可扩血管，D 甲状腺激素可增加耗氧。\n\n② 反问冠脉灌注压、舒张期时长、心肌耗氧各如何改变血流。区分神经直接效应与整体代谢效应。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液循环",
+      "sourceQuestion": 6,
+      "sourceText": "卷三 · 第 6 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 6 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-006",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "心指数"
+        },
+        {
+          "key": "B",
+          "label": "射血分数"
+        },
+        {
+          "key": "C",
+          "label": "心输出量"
+        },
+        {
+          "key": "D",
+          "label": "心脏做功量"
+        }
+      ],
+      "stems": [
+        {
+          "text": "高血压患者较正常人明显增高的心泵功能指标是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　高血压患者与正常人比较，问哪项心泵功能指标明显增高，抓住心脏做功量。\n• A 不选　心指数是单位体表面积的心输出量，关键词是体表面积。\n• D 选　本题比较血压升高时心泵做功，取心脏做功量。\n\n复习重点　若把问法换成按体表面积校正心输出量，才选心指数。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液循环",
+      "sourceQuestion": 6,
+      "sourceText": "卷四 · 第 6 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 6 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-007",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "物理溶解"
+        },
+        {
+          "key": "B",
+          "label": "氨基甲酰血红蛋白"
+        },
+        {
+          "key": "C",
+          "label": "NaHCO3"
+        },
+        {
+          "key": "D",
+          "label": "KHCO3"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在血液中运输的CO2的主要形式是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　分清反应在哪里发生、最后主要在哪里运输，以及题目问“主要”还是“高效”。\n• A 不选　物理溶解不需要酶。\n• B 不选　CO₂ 与血红蛋白结合不需要酶，形成氨基甲酰血红蛋白，是高效运输形式。血红蛋白与氧结合促进 CO₂ 释放，称何尔登效应。\n• C 选　红细胞内有碳酸酐酶，催化生成的 HCO₃⁻ 转出红细胞，细胞外主要阳离子是 Na⁺，所以主要运输形式取 NaHCO₃。\n• D 不选　不能因为反应在红细胞内完成，就按细胞内的 K⁺ 选 KHCO₃。\n换个问法　乙酰唑胺抑制碳酸酐酶，影响 HCO₃⁻ 这一途径。组织产生的 CO₂ 转运受阻，组织内 CO₂ 分压可升高。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "呼吸",
+      "sourceQuestion": 7,
+      "sourceText": "卷四 · 第 7 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 7 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-008",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "低 O2可直接兴奋呼吸中枢"
+        },
+        {
+          "key": "B",
+          "label": "外周化学感受器对低 O2刺激适应慢"
+        },
+        {
+          "key": "C",
+          "label": "此时中枢化学感受器对 O2刺激的敏感性较低"
+        },
+        {
+          "key": "D",
+          "label": "此时 CO2刺激外周化学感受器成为兴奋呼吸中枢的主要因素"
+        }
+      ],
+      "stems": [
+        {
+          "text": "严重肺气肿、肺心病患者不宜以吸入纯 O2改善缺氧，这是因为",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「慢性Ⅱ型呼衰因 CO₂ 长期潴留→PaCO₂ 持续↑→中枢化学感受器对 CO₂ 刺激的敏感性↓」（《呼吸调节》；这是考题采用的生理解释，临床补充见下）\n\n切入点　慢性 CO₂ 潴留时比较中枢和外周化学感受器，按本题考低氧对外周的反射驱动。\n\n逐项辨析\n• A　不选　低 O₂ 兴奋颈动脉体等外周化学感受器，再反射兴奋呼吸；不能说直接兴奋中枢。\n• B　✓ 选　外周化学感受器对低 O₂ 的适应慢，持续低氧仍能提供较强反射刺激，符合本题。\n• C　不选　中枢化学感受器主要感受脑脊液 H⁺，动脉 CO₂ 可跨入后改变 H⁺。它本身不直接感受低 O₂。\n• D　不选　慢性高碳酸下肾代偿及脑脊液酸碱变化可使中枢反应减弱，课堂以低 O₂ 刺激外周为题眼。\n\n知识点串联　本题以化学感受器解释不宜不加控制给予高浓度氧。临床氧致 CO₂ 升高还可涉及 V/Q 改变及 Haldane 效应，与卷三第 137 题串联；严重缺氧仍需给氧并监测。\n\n复习重点　分清外周感受低 PaO₂ 与中枢感受脑脊液 H⁺，以及题面机制和临床多机制。",
+          "reviewFocus": "低氧、CO₂ 潴留对呼吸中枢的作用\n\n① A 的陷阱是 直接兴奋。低氧通过外周化学感受器反射性兴奋呼吸，严重低氧对中枢有抑制作用。B 看外周对低氧刺激适应慢。\n\n② CO₂ 通过脑脊液 H⁺ 刺激中枢化学感受器，也可作用于外周。慢性高碳酸血症时中枢对 CO₂ 反应减弱，C 偷换成 O₂，D 偷换了主要刺激。区分感受器介导的兴奋与高浓度 CO₂ 的中枢抑制。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "呼吸",
+      "sourceQuestion": 8,
+      "sourceText": "卷二 · 第 8 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 8 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-008",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "胃容积减少，储存食物量减少"
+        },
+        {
+          "key": "B",
+          "label": "主细胞数量减少，蛋白酶原分泌减少"
+        },
+        {
+          "key": "C",
+          "label": "壁细胞数量减少，胃酸分泌减少"
+        },
+        {
+          "key": "D",
+          "label": "壁细胞数量减少，内因子分泌减少"
+        }
+      ],
+      "stems": [
+        {
+          "text": "行胃大部切除的患者易产生巨幼红细胞性贫血的主要原因是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　巨幼细胞性贫血联系叶酸和维生素 B₁₂。胃大部切除后，沿壁细胞的两种分泌物比较。\n• C 不选　胃酸帮助维生素 B₁₂ 从食物中释放，少量胃酸就能起作用。胃酸分泌减少与胃酸缺乏的影响有区别。\n• D 选　壁细胞还分泌内因子，帮助维生素 B₁₂ 在回肠吸收。内因子减少是本题的主要原因。\n\n复习重点　胃酸缺乏、内因子缺乏和胰蛋白酶环节异常都可影响维生素 B₁₂ 的利用。题目问胃切除后最主要的环节，落在内因子。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化与吸收",
+      "sourceQuestion": 8,
+      "sourceText": "卷四 · 第 8 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 8 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-009",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "三价铁比二价铁容易吸收"
+        },
+        {
+          "key": "B",
+          "label": "胃酸分泌缺乏影响铁的吸收"
+        },
+        {
+          "key": "C",
+          "label": "维生素E 可以促进铁的吸收"
+        },
+        {
+          "key": "D",
+          "label": "细胞内贮铁过多时，上皮细胞内铁蛋白减少"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列关于铁的吸收的描述，正确的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　接上题的壁细胞。内因子影响维生素 B₁₂，胃酸还关系到铁、钙的溶解。\n• A 不选　Fe²⁺ 比 Fe³⁺ 容易吸收。\n• B 选　胃酸使铁保持溶解状态。胃大部切除后胃酸减少，也可出现缺铁性贫血。\n• C 不选　用还原性促进铁吸收的是维生素 C，选项换成了 E。\n• D 不选　细胞内铁增多，与去铁铁蛋白结合生成的铁蛋白也增多。\n\n复习重点　胃切除题常抓内因子与巨幼细胞性贫血。若追问缺铁性贫血的主要病因，要想到慢性失血。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化与吸收",
+      "sourceQuestion": 9,
+      "sourceText": "卷四 · 第 9 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 9 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-010",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "+20%"
+        },
+        {
+          "key": "B",
+          "label": "+30%"
+        },
+        {
+          "key": "C",
+          "label": "+50%"
+        },
+        {
+          "key": "D",
+          "label": "-20%"
+        }
+      ],
+      "stems": [
+        {
+          "text": "女性，27岁，体表面积约1.5m2。在基础状态下测得其1小时的耗氧量为16.3L。我国 20-30岁正常女性的基础代谢率平均为146.3kJ/(m2·h)。该女性的基础代谢率为",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　答案给的是百分比，要算相对于同年龄段正常女性平均值的偏差。\n• C 选　每消耗 1 L 氧产生的热量按 20.2 kJ 估算。1 小时产热量为 16.3×20.2＝329.26 kJ。除以体表面积 1.5 m²，实测值约为 219.5 kJ/(m²·h)。\n\n复习重点　再算（219.5－146.3）÷146.3×100%≈＋50%。分母用正常平均值，体表面积则在前一步使用。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "能量代谢与体温",
+      "sourceQuestion": 10,
+      "sourceText": "卷四 · 第 10 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 10 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-011",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "迷走神经"
+        },
+        {
+          "key": "B",
+          "label": "抑胃肽"
+        },
+        {
+          "key": "C",
+          "label": "促胃液素"
+        },
+        {
+          "key": "D",
+          "label": "血管活性肠肽"
+        }
+      ],
+      "stems": [
+        {
+          "text": "主要引起胰液中水和 HCO3-分泌的因素是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义导图速记　腺泡细胞：酶多液少；水管：液多酶少（《胰液》；水管指胰管，配对时再看促胰液素与缩胆囊素）\n\n切入点　胰管出水和 HCO₃⁻，腺泡出酶。可把 VIP 和促胰液素并列。\n\n逐项辨析\n• A　不选　迷走胆碱能主要促胰腺腺泡分泌富酶胰液。\n• B　不选　抑胃肽即 GIP，主考肠促胰素，非该题胰管碱性液。\n• C　不选　胃泌素与 CCK 有结构及部分效应相似，可联系胰酶分泌。\n• D　✓ 选　VIP 在本题考点可类比促胰液素，促导管出水和 HCO₃⁻。\n\n知识点串联　S 细胞受酸刺激释放促胰液素，胰管出碱性液中和胃酸。CCK 和迷走胆碱能重在腺泡，增加消化酶。课上以胃泌素/CCK、LH/hCG 作功能相似的其他组。\n\n复习重点　同一次胰液分泌中，容量和 HCO₃⁻ 与腺泡酶量由不同信号主导。",
+          "reviewFocus": "胰液的水、碳酸氢盐与消化酶\n先分 胰管分泌水和 HCO₃⁻、腺泡分泌酶。典型促胰液素未列出，本题看 D 血管活性肠肽。A 迷走神经主要联腺泡分泌。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化与代谢",
+      "sourceQuestion": 11,
+      "sourceText": "卷二 · 第 11 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 11 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-3-011",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "不感蒸发速率比成人大"
+        },
+        {
+          "key": "B",
+          "label": "汗腺密度比成人高"
+        },
+        {
+          "key": "C",
+          "label": "体温调节机制未发育完善"
+        },
+        {
+          "key": "D",
+          "label": "体表面积与体重之比较小"
+        }
+      ],
+      "stems": [
+        {
+          "text": "婴幼儿在缺水时比成人更容易发生严重脱水，其主要原因是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　这里是教材的婴幼儿不感蒸发比较。\n\n逐项辨析\n• A　选　不感蒸发速率较大。\n• B　不选　汗腺密度不是本题所问的主要机制。\n• C　不选　温控不完善可解释体温易波动。\n• D　不选　婴幼儿体表面积与体重比并不更小。\n\n知识点串联　新生儿调温能力未成熟、散热相对多，可联系暖箱与棕色脂肪非寒战产热。棕色脂肪的 UCP1 让质子跨内膜返回基质而绕开 ATP 合酶，氧化仍进行，质子梯度的能量更多释放为热。成人遇冷可用骨骼肌寒战产热。\n\n复习重点　新生儿较依赖棕色脂肪非寒战产热，UCP1 使氧化磷酸化解偶联并释放热。",
+          "reviewFocus": "只勾 A｜婴幼儿更易脱水\n老师要求只记这一句，不感蒸发速率比成人大。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "能量代谢和体温",
+      "sourceQuestion": 11,
+      "sourceText": "卷三 · 第 11 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 11 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-011",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "腺苷"
+        },
+        {
+          "key": "B",
+          "label": "缓激肽"
+        },
+        {
+          "key": "C",
+          "label": "前列腺素"
+        },
+        {
+          "key": "D",
+          "label": "心房钠尿肽"
+        }
+      ],
+      "stems": [
+        {
+          "text": "收缩肾血管的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　腺苷对冠脉和肾血管的作用方向相反。\n• A 选　腺苷舒张冠状动脉，却使肾血管收缩。\n• B、C、D 不选　缓激肽、前列腺素、心房钠尿肽在本题按舒张肾血管、舒张球内系膜细胞来分。\n换个问法　把“收缩肾血管”换成“收缩肾小球球内系膜细胞”，在这组选项里仍选腺苷。\n口诀拆解　“多拿蛋还钱”对应小剂量多巴胺、心房钠尿肽、一氧化氮、缓激肽和前列腺素 PGE₂、PGI₂，都是这里的舒张组。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "尿的生成与排出",
+      "sourceQuestion": 11,
+      "sourceText": "卷四 · 第 11 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 11 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-012",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "瞳孔增大"
+        },
+        {
+          "key": "B",
+          "label": "角膜曲度增加"
+        },
+        {
+          "key": "C",
+          "label": "晶状体曲度增加"
+        },
+        {
+          "key": "D",
+          "label": "睫状小带紧张性增加"
+        }
+      ],
+      "stems": [
+        {
+          "text": "睫状肌收缩时可引起的生理效应是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　看近物的三项反应中，只有晶状体调节直接沿睫状肌这条线判断。\n• A 不选　瞳孔近反射使瞳孔缩小，减少球面像差和色像差。\n• B 不选　改变曲度的部位是晶状体。\n• C 选　睫状肌收缩，悬韧带松弛，晶状体变凸，曲度增加。\n• D 不选　睫状小带就是悬韧带，紧张性下降。\n\n知识点串联　双眼会聚涉及眼外肌和躯体运动神经，接头处为 N₂ 型受体。作用是形成单一视觉、避免复视，区别于自主神经支配的调节。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "感觉器官",
+      "sourceQuestion": 12,
+      "sourceText": "卷四 · 第 12 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 12 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-013",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "低频音"
+        },
+        {
+          "key": "B",
+          "label": "中频音"
+        },
+        {
+          "key": "C",
+          "label": "高频音"
+        },
+        {
+          "key": "D",
+          "label": "各种频率的声音"
+        }
+      ],
+      "stems": [
+        {
+          "text": "耳蜗顶部的基底膜受损时，最可能出现感音障碍的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「高频声波→行波传播近→最大振幅靠近蜗底的基底膜」（《听觉》）\n\n切入点　低频行波最大振幅靠蜗顶，高频靠蜗底。\n\n逐项辨析\n• A　✓ 选　行波从蜗底向前传播，低频传得更远，在蜗顶附近达到峰值。\n• B　不选　中频最大振幅在中段附近，蜗顶局灶损伤首损低频。\n• C　不选　高频在蜗底附近达峰，非蜗顶局灶损伤优先影响的频率。\n• D　不选　不同频率有不同峰值位置，局灶受损先出现相应频段障碍。\n\n知识点串联　蜗底基底膜较窄较硬，偏高频；蜗顶较宽较柔顺，偏低频。毛细胞的受体电位及外毛细胞放大影响换能和选择，频率定位还由基底膜行波空间分布决定。\n\n复习重点　看题问的是行波最大振幅位置，区分所有行波从底部起步与频率分区。",
+          "reviewFocus": "耳蜗顶部受损会丢哪一段频率？\nA 低频对应蜗顶，C 高频对应蜗底。回图上找卵圆窗一侧，再分宽软与窄硬。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经与感觉",
+      "sourceQuestion": 13,
+      "sourceText": "卷二 · 第 13 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 13 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-013",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "具有膜的细胞器"
+        },
+        {
+          "key": "B",
+          "label": "微管蛋白"
+        },
+        {
+          "key": "C",
+          "label": "营养因子"
+        },
+        {
+          "key": "D",
+          "label": "神经营养因子"
+        }
+      ],
+      "stems": [
+        {
+          "text": "顺向快速轴浆运输主要运送的物质是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先定方向，再分快慢。顺向快速运输抓住“有膜”。\n• A 选　囊泡、线粒体、分泌颗粒都属于有膜的运输对象，联系驱动蛋白。\n• B、C 不选　微管蛋白、营养因子归入顺向慢速运输。\n• D 不选　题目多了“神经”二字，神经营养因子对应逆向轴浆运输。\n\n复习重点　顺向快速看膜性细胞器，顺向慢速看微管蛋白，逆向看神经营养因子。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经系统",
+      "sourceQuestion": 13,
+      "sourceText": "卷四 · 第 13 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 13 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-014",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "屈肌反射"
+        },
+        {
+          "key": "B",
+          "label": "对侧伸肌反射"
+        },
+        {
+          "key": "C",
+          "label": "搔爬反射"
+        },
+        {
+          "key": "D",
+          "label": "排便反射"
+        }
+      ],
+      "stems": [
+        {
+          "text": "脊髓休克恢复过程中，最先恢复的反射通常是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "脊髓突然横断，断面以下失去高级中枢持续的易化作用，原有的脊髓反射暂时消失。恢复顺序要看反射活动的复杂程度。\n• A　屈肌反射是基本防御反射，与腱反射同属较早恢复的一组。这里考恢复先后，不能因为屈肌反射是多突触反射就排除它。\n• B、C　对侧伸肌反射要协调两侧肢体，搔爬反射涉及多组肌群的协调，在简单反射之后恢复。\n• D　排尿、排便等内脏反射恢复较晚。反射弧重新工作，仍不代表恢复了高级中枢的随意控制。",
+          "reviewFocus": "脊髓休克后哪种反射先恢复？\n突然失去高位中枢易化作用，横断面以下反射暂时消失。本组先恢复 A 屈肌反射。B 对侧伸肌反射需跨侧协调，C 搔爬与 D 排便反射更复杂。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经",
+      "sourceQuestion": 14,
+      "sourceText": "卷一 · 第 14 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 14 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-014",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "阻滞神经末梢处的 Ca2+通道"
+        },
+        {
+          "key": "B",
+          "label": "灭活与囊泡着位有关的蛋白"
+        },
+        {
+          "key": "C",
+          "label": "抑制轴浆中递质的重摄取而耗竭递质"
+        },
+        {
+          "key": "D",
+          "label": "阻断突触后膜的 N2型 ACh受体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "肉毒梭菌毒素影响神经-肌接头释放囊泡的机制是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「ACh 的释放以囊泡为单位量子式释放（出胞）」（《骨骼肌收缩》；本题的毒素卡在囊泡融合、出胞这一步）\n\n切入点　神经肌接头前膜 Ca²⁺ 进入后，囊泡还要完成着位和融合才释放递质。\n\n逐项辨析\n• A　不选　末梢 Ca²⁺ 通道开放是促释放上游事件，抑制钙内流与破坏囊泡融合属于不同作用点。\n• B　✓ 选　肉毒毒素干扰囊泡融合所需蛋白，减少 ACh 外排，即本题的着位相关蛋白。\n• C　不选　利血平抑制单胺进入储存囊泡。阿米替林等影响某些单胺回收到突触前末梢，两处转运要分开。\n• D　不选　筒箭毒碱等是终板 N₂ 受体的竞争性阻断例子。重症肌无力也和终板 ACh 受体免疫损害相关。\n\n知识点串联　突触前动作电位的频率、幅度及时程，以及胞外 Ca²⁺、Mg²⁺ 可影响递质释放；课堂把肉毒与破伤风毒素都联系释放环节，后者影响脊髓抑制性递质。最后 ACh 由胆碱酯酶水解，联可逆抑制的新斯的明与有机磷相关的酶抑制。\n\n复习重点　按前膜钙通道、囊泡融合、终板受体和间隙酶水解定位。\n\n\n考点索引　突触传递｜非常重要",
+          "reviewFocus": "神经肌接头的囊泡释放\n把 突触前囊泡融合 与 A 钙通道、D 突触后受体分开。B 的关键词是囊泡着位相关蛋白。沿动作电位、Ca²⁺ 内流、递质释放、终板电位依次回忆。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞与肌肉",
+      "sourceQuestion": 14,
+      "sourceText": "卷二 · 第 14 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 14 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-3-014",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "微音器电位的产生"
+        },
+        {
+          "key": "B",
+          "label": "内毛细胞的换能作用"
+        },
+        {
+          "key": "C",
+          "label": "前庭阶外淋巴的高Na⁺浓度"
+        },
+        {
+          "key": "D",
+          "label": "快蛋白增强基底膜的移动"
+        }
+      ],
+      "stems": [
+        {
+          "text": "与耳蜗对声波频率的分析无关的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　外淋巴高钠虽然是事实，题目问与频率分析无关。\n\n逐项辨析\n• A　不选　毛细胞受声振动产生局部受体电位。微音器电位可随刺激相位变化、复制波形，在本题串其保真和相对不易适应的特点。\n• B　不选　内毛细胞承担主要传入换能。基底膜位移使纤毛向高侧偏斜时机械门控通道开放，内淋巴 K⁺ 内流使细胞去极化，反向偏斜可超极化。\n• C　选　前庭阶和鼓阶外淋巴富 Na⁺，蜗管内淋巴富 K⁺，靠血管纹 Na⁺–K⁺ 泵和 Na⁺–K⁺–Cl⁻ 共转运等维持。课堂由其耗能串缺氧及泵受抑制。\n• D　不选　外毛细胞的 prestin 使细胞随膜电位快速伸缩，放大基底膜振动并改善频率选择。\n\n知识点串联　听毛细胞、前庭毛细胞的反应都与纤毛偏转方向有关。感光细胞在光照下关掉部分阳离子通道，发生超极化，可与纤毛通道打开时的去极化比较。\n\n复习重点　复习微音器电位的局部性、高保真、可随刺激相位变化和不易疲劳适应，以及内、外淋巴分布。\n课堂串联｜听觉、视觉、平衡觉的感受器电位\n| 感受器 | 刺激 | 感受器电位 |\n| --- | --- | --- |\n| 耳蜗内毛细胞、外毛细胞 | 纤毛向兴奋方向偏转，K⁺ 内流增加 | 去极化 |\n| 视杆细胞、视锥细胞 | 光照使 cGMP 门控阳离子通道关闭，暗电流减少 | 超极化 |\n| 前庭毛细胞 | 朝动纤毛偏转：K⁺ 内流增加。背离动纤毛偏转：K⁺ 内流减少。 | 朝：去极化；背：超极化 |\n前庭管平衡　椭圆囊记刹车（水平直线变速），球囊记电梯（垂直直线变速），半规管记转椅起停（旋转变速）。\n别混　题干的「前庭阶」是耳蜗内的腔，不是管平衡的「前庭器官」。耳蜗毛细胞这一行指兴奋方向，不是往哪边偏都去极化。",
+          "reviewFocus": "耳蜗｜先分内外淋巴，再分内外毛细胞\n\n① 毛细胞顶部接触高 K⁺ 内淋巴，基底部周围为低 K⁺、高 Na⁺ 的外淋巴样液。血管纹靠 Na⁺-K⁺ 泵和 Na⁺-K⁺-2Cl⁻ 同向转运等维持环境，联系缺氧和哇巴因敏感性。\n\n② 按课堂图记「上、去」。基底膜上移、毛束向兴奋方向偏转 → 机械门控通道开放 → K⁺ 内流、去极化。\n\n③ B 内毛细胞以换能和传入信号为主，D 外毛细胞借快蛋白放大振动。A 微音器电位随声波变化。C 外淋巴高 Na⁺ 本身属实，题问与频率分析无关。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "感觉器官",
+      "sourceQuestion": 14,
+      "sourceText": "卷三 · 第 14 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 14 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-014",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "产生某种特定的感觉"
+        },
+        {
+          "key": "B",
+          "label": "参与形成躯体平衡感觉"
+        },
+        {
+          "key": "C",
+          "label": "激发大脑皮质发出传出冲动"
+        },
+        {
+          "key": "D",
+          "label": "维持和改变大脑皮质的兴奋状态"
+        }
+      ],
+      "stems": [
+        {
+          "text": "非特异性感觉投射系统的功能是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　非特异性投射系统让大脑皮质保持兴奋、维持觉醒。\n• A、B、C 不选　躯体平衡觉也属于具体感觉。产生特定感觉并激发大脑皮质发出传出冲动，归入特异性投射系统。\n• D 选　维持和改变大脑皮质的兴奋状态，正是非特异性投射的作用。\n\n复习重点　问“感到了什么”看特异性投射，问“皮质处在怎样的兴奋状态”看非特异性投射。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经系统",
+      "sourceQuestion": 14,
+      "sourceText": "卷四 · 第 14 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 14 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-015",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "雌激素"
+        },
+        {
+          "key": "B",
+          "label": "糖皮质激素"
+        },
+        {
+          "key": "C",
+          "label": "生长激素"
+        },
+        {
+          "key": "D",
+          "label": "甲状腺激素"
+        }
+      ],
+      "stems": [
+        {
+          "text": "可增强腺垂体 TSH 细胞对 TRH 敏感性的激素是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "先把轴写完整。下丘脑释放 TRH，腺垂体的 TSH 细胞接收刺激并分泌 TSH，甲状腺再合成、释放甲状腺激素。本题问第二站对上游信号的反应。\n• A　给同样的 TRH 刺激，雌激素能增强 TSH 细胞的反应。另一个常考作用是使甲状腺素结合球蛋白 TBG 增多。两件事发生的环节不同。\n• D　甲状腺激素回到腺垂体和下丘脑起负反馈作用，不能用末端激素增加去解释垂体敏感性增强。\n• B、C　按本题的调节方向，糖皮质激素、生长激素均不属于增强该反应的激素。",
+          "reviewFocus": "雌激素对甲状腺轴的两个作用\n\n① 题干问腺垂体 TSH 细胞对 TRH 的敏感性，选 A 雌激素。D 甲状腺激素对下丘脑和腺垂体起负反馈作用。\n\n② 换成雌激素使血中 TBG 增加时，影响的是激素结合与总 T₄ 水平。先看题目问垂体反应，还是血液中的结合蛋白。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 15,
+      "sourceText": "卷一 · 第 15 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 15 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-015",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "喜热恶寒，心率减慢"
+        },
+        {
+          "key": "B",
+          "label": "身材短小，少动嗜睡"
+        },
+        {
+          "key": "C",
+          "label": "蛋白合成增加，组织黏蛋白沉积"
+        },
+        {
+          "key": "D",
+          "label": "血糖降低，血胆固醇增加"
+        }
+      ],
+      "stems": [
+        {
+          "text": "甲状腺功能减退症患者不会出现的表现是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义考点　「诱导解耦联蛋白」（《甲状腺激素》；讲义把它列在产热机制里，可反推甲状腺激素不足时产热下降）\n\n切入点　题问甲减不会出现什么，C 前半错误、后半可成立。\n\n逐项辨析\n• A　不选　甲减代谢产热下降而畏寒，甲状腺激素对心肌收缩和速率的作用不足，心率可慢。\n• B　不选　儿童发育期甲减可影响生长与脑发育，且可嗜睡少动。对照单纯 GH 缺乏的矮小，甲状腺激素还对中枢神经发育重要。\n• C　✓ 所选　生理量甲状腺激素促进蛋白合成，过量偏分解。甲减合成不会因此增加；黏液性水肿可由组织糖胺聚糖蓄积。\n• D　不选　课堂按甲减时肠道糖吸收与清除胆固醇作用减弱理解此项。血胆固醇偏高是更典型的临床联系，不能把低血糖当成所有甲减的必有指标。\n\n知识点串联　甲状腺激素与 GH 协同长身体，并参与脑发育；还串心肌肌球蛋白 ATP 酶的活性。脂代谢既能联系 HMG-CoA 还原酶与胆固醇合成，又能联系胆固醇转成胆汁酸和清除，净效应方向不能只凭前一条。\n\n复习重点　先按作用强度区分生理量促进蛋白合成和病理过量促进分解，再把黏液性水肿与一般蛋白合成分开。",
+          "reviewFocus": "甲减不会出现什么？\n\n① 看清反向设问。C 分两半判断，组织黏蛋白沉积 可以出现，前半句「蛋白合成增加」错。A、B、D 按产热、心率、生长发育及糖脂代谢逐项核对。\n\n② 老师要求把甲状腺相关题合看。卷二 38 看病理、93–94 看围术期，卷三 59 看复发指标、93–94 看功能结节。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 15,
+      "sourceText": "卷二 · 第 15 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 15 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-015",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "生长激素"
+        },
+        {
+          "key": "B",
+          "label": "肾上腺素"
+        },
+        {
+          "key": "C",
+          "label": "甲状腺激素"
+        },
+        {
+          "key": "D",
+          "label": "糖皮质激素"
+        }
+      ],
+      "stems": [
+        {
+          "text": "合成后在细胞外大量储存的激素是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　“细胞外”和“大量储存”两个条件放在一起，定位到甲状腺滤泡腔。\n• C 选　滤泡腔位于滤泡上皮细胞之外，甲状腺激素在这里有大量储备。\n换个问法　为什么抗甲状腺药需要用一段时间才起效？抑制新的合成后，滤泡腔内仍有原来储存的激素可供释放。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 15,
+      "sourceText": "卷四 · 第 15 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 15 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-016",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "诱导内膜细胞表达芳香化酶"
+        },
+        {
+          "key": "B",
+          "label": "诱导颗粒细胞表达芳香化酶"
+        },
+        {
+          "key": "C",
+          "label": "在内膜细胞，使胆固醇转变为雄烯二酮"
+        },
+        {
+          "key": "D",
+          "label": "在颗粒细胞，使睾酮转变为雌二醇"
+        }
+      ],
+      "stems": [
+        {
+          "text": "卵泡期黄体生成素的直接作用是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义口诀　「磕 CP 刺激、香得嘞」（《生殖》；LH 让内泡膜细胞先造雄激素，FSH 让颗粒细胞用芳香化酶转成雌激素）\n\n切入点　用「两种细胞、两种促性腺激素」定位直接作用。\n\n逐项辨析\n• A　不选　LH 作用内膜细胞，芳香化酶的考点位置是颗粒细胞。\n• B　不选　颗粒细胞表达芳香化酶主要联系 FSH。\n• C　✓ 选　卵泡期 LH 作用于卵泡膜内层细胞，促进胆固醇经类固醇合成途径生成雄烯二酮等雄激素。\n• D　不选　雄激素扩散到颗粒细胞，经 FSH 诱导的芳香化作用转为雌激素，不是本题 LH 的直接作用。\n\n知识点串联　卵泡膜内层提供雄激素底物，颗粒细胞完成芳香化。LH 峰另触发排卵并参与黄体化，黄体期孕激素使基础体温升高，可回连第 3 题的激素串联。\n\n复习重点　把细胞、激素和转化各配一次：膜内层 LH 造雄激素，颗粒细胞 FSH 芳香化。\n\n\n考点索引　雌激素合成的双细胞机制　·　02｜LH、hCG 与卵巢月经周期",
+          "reviewFocus": "LH 与 FSH 分别直接作用于哪类细胞？\nC 抓 LH → 卵泡内膜细胞 → 雄烯二酮。B、D 属 FSH 作用于颗粒细胞，经芳香化酶合成雌激素。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 16,
+      "sourceText": "卷二 · 第 16 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 16 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-016",
+      "title": "生理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "促进子宫颈分泌黏液"
+        },
+        {
+          "key": "B",
+          "label": "导致钠、水潴留"
+        },
+        {
+          "key": "C",
+          "label": "升高 基础体温"
+        },
+        {
+          "key": "D",
+          "label": "负反馈抑制LH 分泌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "雌激素和孕激素均有的生理作用是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题目问雌、孕激素共有的作用。先比较宫颈黏液、水钠和基础体温。\n• A 不选　雌激素使宫颈黏液量增加、变稀薄，孕激素使量减少、变黏稠。\n• B 不选　雄激素和雌激素有水钠潴留作用，孕激素可与醛固酮竞争，促排钠排水。\n• C 不选　孕激素使基础体温升高，排卵后可出现双相体温。LH 高峰则是触发排卵的信号。\n• D 选　二者都能负反馈抑制下丘脑和腺垂体。排卵前高浓度雌激素还可通过吻素、GnRH 等环节引出 LH 高峰，中等浓度仍以负反馈为主。\n| 分泌物 | 量多而稀 | 量少而稠 |\n| --- | --- | --- |\n| 宫颈黏液 | 雌激素 | 孕激素 |\n| 唾液 | 副交感兴奋，固体少 | 交感兴奋，固体多 |\n\n复习重点　唾液在交感、副交感兴奋时分泌都增加，比较的是相对量和固体成分。胰液还要另分，促胰液素偏碱性水样液，缩胆囊素偏消化酶。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 16,
+      "sourceText": "卷四 · 第 16 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 16 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-116",
+      "title": "生理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na+内流"
+        },
+        {
+          "key": "B",
+          "label": "Ca2+内流"
+        },
+        {
+          "key": "C",
+          "label": "Cl-内流"
+        },
+        {
+          "key": "D",
+          "label": "K+外流"
+        }
+      ],
+      "stems": [
+        {
+          "text": "窦房结细胞动作电位0期的主要机制是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先看细胞类型，再看问的是 0 期还是 4 期。窦房结与房室结都是慢反应细胞。\n• A 不选　快反应细胞 0 期靠 Na⁺ 内流。\n• B 选　窦房结细胞 0 期靠 L 型 Ca²⁺ 电流，Ca²⁺ 内流。\n\n知识点串联　窦房结 4 期的自动去极化，K⁺ 外流逐渐减少，内向电流逐渐占优势。Na⁺ 内流联系 I_f，Ca²⁺ 内流联系 T 型钙通道。0 期选 L 型，4 期联系 T 型。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液循环",
+      "sourceQuestion": 116,
+      "sourceText": "卷四 · 第 116 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 116 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-117",
+      "title": "生理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na+内流"
+        },
+        {
+          "key": "B",
+          "label": "Ca2+内流"
+        },
+        {
+          "key": "C",
+          "label": "Cl-内流"
+        },
+        {
+          "key": "D",
+          "label": "K+外流"
+        }
+      ],
+      "stems": [
+        {
+          "text": "心室肌细胞动作电位3期的主要机制是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　心室肌动作电位第 3 期问的是主要复极电流。\n• D 选　第 3 期主要靠 K⁺ 外流。\n换个问法　若改成窦房结“在第 3 期复极过程中开始激活的电流”，要答 I_f。膜电位复极到约 −60 mV 时开始激活，超极化到约 −100 mV 时充分激活。不能把负责复极和在复极过程中开始激活混作一个问题。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液循环",
+      "sourceQuestion": 117,
+      "sourceText": "卷四 · 第 117 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 117 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-118",
+      "title": "生理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肾小球毛细血管血压降低"
+        },
+        {
+          "key": "B",
+          "label": "血浆晶体渗透压升高"
+        },
+        {
+          "key": "C",
+          "label": "囊内压升高"
+        },
+        {
+          "key": "D",
+          "label": "肾血浆流量增加"
+        }
+      ],
+      "stems": [
+        {
+          "text": "急性大失血导致尿量改变的主要机制是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　急性大失血使肾血流量减少，肾小球滤过受到影响。\n• A 选　肾小球毛细血管血压下降，滤过减少，尿量下降。\n• B 不选　此处影响肾小球滤过的渗透压因素是血浆胶体渗透压。\n• C 不选　囊内压升高联系尿路梗阻。\n• D 不选　失血时肾血浆流量应减少，选项方向相反。\n\n复习重点　同一组中“毛细血管血压降低”和“肾血浆流量增加”对应相反的容量变化。\n换个问法　如果从集合管和 ADH 考虑，大失血后血容量减少，回心血量减少，心肺感受器受到的刺激减弱，解除对 ADH 释放的抑制，ADH 增多。诱因是血容量减少，不能把 B 的晶体渗透压升高套进来。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "尿的生成与排出",
+      "sourceQuestion": 118,
+      "sourceText": "卷四 · 第 118 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 118 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-119",
+      "title": "生理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肾小球毛细血管血压降低"
+        },
+        {
+          "key": "B",
+          "label": "血浆晶体渗透压升高"
+        },
+        {
+          "key": "C",
+          "label": "囊内压升高"
+        },
+        {
+          "key": "D",
+          "label": "肾血浆流量增加"
+        }
+      ],
+      "stems": [
+        {
+          "text": "大量输生理盐水导致尿量改变的机制是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　大量输入的是等渗生理盐水，先看肾血浆流量。\n• B 不选　等渗液体不会把血浆晶体渗透压明显推高。晶体渗透压也不同于影响肾小球滤过的胶体渗透压。\n• C 不选　没有尿路梗阻，不能套囊内压升高。\n• D 选　输入大量生理盐水使肾血浆流量增加，对应尿量增多。\n\n复习重点　与第 118 题合看，急性失血抓肾小球毛细血管血压下降，大量输等渗盐水抓肾血浆流量增加。\n\n知识点串联　A 的毛细血管血压下降不符合扩容。这里毛细血管血压改变并不突出，若换问有效滤过压，关键是大量盐水稀释血浆蛋白，胶体渗透压降低，滤过阻力减小。晶体渗透压基本不变，也不能按高渗刺激 ADH 来选 B。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "尿的生成与排出",
+      "sourceQuestion": 119,
+      "sourceText": "卷四 · 第 119 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 119 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-136",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "生理情况下，正反馈通常在局部和短时间内发挥作用"
+        },
+        {
+          "key": "B",
+          "label": "正反馈不能纠正偏差，对整体的稳态维持不发挥作用"
+        },
+        {
+          "key": "C",
+          "label": "与负反馈均是闭环系统，但正反馈远不如负反馈多见"
+        },
+        {
+          "key": "D",
+          "label": "应激刺激越强，糖皮质激素分泌越多，有助于机体耐受伤害"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于正反馈控制系统特点和例子的叙述，正确的有",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义原句　「正反馈打破了原先的平衡状态，因此不能维持原系统的稳态」（《绪论》；讲义用「滚雪球」记顺着原方向放大）\n\n切入点　看效应是否回到系统并把原变化放大。方向一致本身不足以判正反馈。\n\n逐项辨析\n• A　✓ 选　排尿、排便、分娩等正反馈通常局部、短时间完成特定过程。\n• B　不选　不能纠偏这一半成立；完成必要的局部过程仍可有利整体稳态，所以后半过度绝对。\n• C　✓ 选　正、负反馈都有输出回传闭环，生理调节仍以负反馈最常见。\n• D　不选　应激越强、糖皮质激素分泌越高描述输入驱动加强。课堂把它归外界刺激驱动的开环实例，而非正反馈闭环。\n补充辨析　讲义第8页说正反馈不能维持原系统原先的稳态，但可以帮助机体恢复整体稳态，因此B后半句不成立。第9页直接提醒不要把应激刺激与GC分泌的正相关当成正反馈。\n\n知识点串联　负反馈通过纠偏维持稳态；正反馈将原偏差放大后完成局部生理事件。前馈预先调整，可加快反应、减少滞后，但无输出回传纠偏时仍可能预判错误。应激仍涉及 HPA 轴，教师的分类点是应激输入与正反馈回路的区别。\n\n复习重点　负反馈纠偏，正反馈放大，前馈预调。正反馈常见例子中的局部短时与整体获益可以同时存在。",
+          "reviewFocus": "正反馈｜闭环与整体稳态\nA 短时、局部，C 正负反馈均有回路。B 从「不能纠偏」推到对整体稳态毫无作用，过于绝对。D 只描述刺激和分泌同向，缺少输出返回放大原刺激这一环。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞与肌肉",
+      "sourceQuestion": 136,
+      "sourceText": "卷二 · 第 136 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 136 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-136",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "钠通道失活"
+        },
+        {
+          "key": "B",
+          "label": "血钙升高"
+        },
+        {
+          "key": "C",
+          "label": "钠泵活动增强"
+        },
+        {
+          "key": "D",
+          "label": "钠通道密度增大"
+        }
+      ],
+      "stems": [
+        {
+          "text": "可使阈电位上移的因素有",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　阈电位只沿三个方向判断，电压门控 Na⁺ 通道的状态、密度和细胞外 Ca²⁺ 浓度。\n• A 选　Na⁺ 通道失活，可供激活的通道减少，阈电位上移。\n• B 选　血钙升高，Ca²⁺ 的膜屏障作用增强，阈电位抬高。\n• C 不选　钠泵活动水平是静息电位的影响因素。静息电位还看 K⁺ 浓度差和膜对 Na⁺、K⁺ 的相对通透性。\n• D 不选　密度确实影响阈电位，但方向写反。通道密度大时阈电位下移，靠近静息电位，兴奋性升高。\n\n知识点串联　轴突始段和郎飞结的电压门控 Na⁺ 通道密度大。轴突始段容易最先爆发动作电位。若把 D 改成通道密度减小，才符合“上移”。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞基本功能",
+      "sourceQuestion": 136,
+      "sourceText": "卷四 · 第 136 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 136 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-137",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "气流速度加快"
+        },
+        {
+          "key": "B",
+          "label": "气道跨壁压减小"
+        },
+        {
+          "key": "C",
+          "label": "迷走神经兴奋"
+        },
+        {
+          "key": "D",
+          "label": "肺容积减小"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列因素中可使气道阻力增大的有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "按两个问题检查四个选项。气体流动是否更容易产生湍流？维持小气道开放的力量是否减弱？两条路都能增加阻力。\n• A　流速加快，更容易形成湍流，同样通气所需克服的压力差增大。\n• B、D　跨壁压＝管内压－管外压。差值减小，撑开管壁的力变小。肺容积减小时，周围肺组织对小气道向外牵拉也减弱。两者都使管径变小。\n• C　迷走神经释放乙酰胆碱，作用于 M 受体，支气管平滑肌收缩。与 β₂受体兴奋使气道舒张对照。\n| 变量变化 | 为何让阻力升高 |\n| --- | --- |\n| 流速升高 | 易进入湍流，需更大压力推动气流 |\n| 跨壁压降低 | 扩张气道的压力减少，管径变小 |\n| 迷走兴奋 | M 受体促平滑肌收缩 |\n| 肺容积下降 | 肺实质对小气道的径向牵拉减弱 |",
+          "reviewFocus": "气道阻力｜流速、跨壁压、迷走与肺容积\n\n① A 流速加快更易出现湍流，阻力上升。B 跨壁压减小，气道扩张作用减弱。\n\n② C 迷走兴奋使支气管平滑肌收缩。D 肺容积减少，肺组织对小气道的牵拉减小。四项都能增大阻力。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "呼吸",
+      "sourceQuestion": 137,
+      "sourceText": "卷一 · 第 137 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 137 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-137",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "终板电位经总和达到阈电位后，在终板膜可触发动作电位"
+        },
+        {
+          "key": "B",
+          "label": "动作电位激活横管膜的 L型钙通道，致其发生拔塞样构象改变"
+        },
+        {
+          "key": "C",
+          "label": "Ca2+与细肌丝调节蛋白结合，能去除肌动蛋白和肌球蛋白的位阻效应"
+        },
+        {
+          "key": "D",
+          "label": "肌肉收缩时粗、细肌丝本身的长度不变，而暗带和 H带变窄"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于骨骼肌收缩相关过程的叙述，错误的是",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义口诀　「终板电位导火索」（《骨骼肌收缩》；终板电位本身是局部电位，点燃的是邻近肌膜的动作电位）\n\n切入点　题问错误项。肌膜部位与条带变化都是限定条件。\n\n逐项辨析\n• A　✓ 所选　终板 N₂ 受体开放形成局部终板电位，邻近普通肌膜的电压门控 Na⁺ 通道被去极化到阈值后才产生动作电位。\n• B　不选　动作电位经 T 管传至细胞深部，横管 L 型通道发生构象变化，通过机械耦联开启肌质网 RyR，课堂称拔塞样效应。心肌对应 Ca²⁺ 触发 Ca²⁺ 释放。\n• C　不选　Ca²⁺ 结合细肌丝的肌钙蛋白 TnC，使原肌球蛋白位移，暴露肌动蛋白结合位点，让肌球蛋白形成横桥。\n• D　✓ 所选　粗、细肌丝长度均不变。随重叠增大，I 带和 H 带变窄，A 带宽度不变，故后半错。\n\n知识点串联　收缩蛋白为肌动和肌球蛋白，调节蛋白是原肌球和肌钙蛋白。老师末尾还串先天性肌性斜颈：一侧胸锁乳突肌挛缩，头倾患侧，下颌转向健侧。\n\n复习重点　错误选 AD。终板是局部电位，普通肌膜有动作电位。肌丝滑行时暗带不变，明带与 H 带变窄。",
+          "reviewFocus": "C 必看｜细肌丝调节蛋白与位阻效应\n\n① C 原句「Ca²⁺ 与细肌丝调节蛋白结合，能去除肌动蛋白和肌球蛋白的位阻效应」。C 正确，本题选错误项，故不选 C。\n\n② 骨骼肌 Ca²⁺ → 肌钙蛋白 C → 原肌球蛋白移位 → 肌动蛋白上横桥结合位点暴露。平滑肌才在这里配钙调蛋白。调节蛋白是肌钙蛋白和原肌球蛋白，收缩蛋白是肌动蛋白和肌球蛋白。\n\n③ A 动作电位在邻近肌膜触发。D 暗带长度不变，明带与 H 带变窄。反向题勾 A、D。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞与肌肉",
+      "sourceQuestion": 137,
+      "sourceText": "卷二 · 第 137 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 137 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-137",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "促进交感神经释放去甲肾上腺素"
+        },
+        {
+          "key": "B",
+          "label": "增强交感缩血管中枢的紧张性"
+        },
+        {
+          "key": "C",
+          "label": "增加压力感受性反射的敏感性"
+        },
+        {
+          "key": "D",
+          "label": "增强渴觉并引起饮水行为"
+        }
+      ],
+      "stems": [
+        {
+          "text": "血管紧张素Ⅱ的作用有",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　AngⅡ 要升压，一方面增强交感作用，另一方面减弱抵消这一变化的反射。\n• A 选　在外周促进交感神经末梢释放去甲肾上腺素。 这里的 NE 是神经递质，不是肾上腺髓质释放入血的激素。\n• B 选　在中枢增强交感缩血管中枢紧张性。\n• C 不选　压力感受性反射若更敏感，会更强地抵消升压。这里应为降低中枢对该反射的敏感性。\n• D 选　增强渴觉，引起饮水。联系穹隆下器和终板血管器，AngⅡ 介导的口渴重点看穹隆下器。\n\n复习重点　A、B 都是增强交感，区分递质释放与中枢紧张性。C 考反射敏感性，方向相反。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "血液循环",
+      "sourceQuestion": 137,
+      "sourceText": "卷四 · 第 137 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 137 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-138",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肾小球毛细血管内血浆胶体渗透压上升速度减慢"
+        },
+        {
+          "key": "B",
+          "label": "肾小球滤过分数升高"
+        },
+        {
+          "key": "C",
+          "label": "近端小管对 Na+的重吸收率不变"
+        },
+        {
+          "key": "D",
+          "label": "ADH 使 AQP-2 插入主细胞基底膜"
+        }
+      ],
+      "stems": [
+        {
+          "text": "大失血时",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "先区分两个分母。滤过分数的分母是肾血浆流量，近端小管重吸收率的分母是滤入小管的量。前一个比值升高，后一个却可基本不变。\n• A、B　大失血时肾血浆流量下降。按本题典型条件，其下降幅度大于 GFR，故 FF＝GFR/RPF 增大。血浆中的水被滤走而蛋白留下，沿毛细血管胶体渗透压上升更快。\n• C　球管平衡使近端小管对 Na⁺维持约 65%～70% 的定比重吸收。滤过的钠减少，实际收回的钠也减少，题干问“率”，所以仍选。\n• D　失血确会促进 ADH 释放。血侧的 ADH 结合基底侧 V₂受体，促使 AQP2 插入朝向管腔的顶端膜，选项把两处膜写混了。",
+          "reviewFocus": "B｜大失血时滤过分数为什么能升高？\n\n① B「肾小球滤过分数升高」。先写 FF＝GFR ÷ RPF。分子是肾小球滤过率，分母是肾血浆流量。按本题代偿模型，肾血浆流量下降幅度大于滤过率，比例反而升高。\n\n② 举例算一遍。若 GFR 从 120 降到 90，RPF 从 600 降到 360，FF 就从 20% 升到 25%。滤过分数升高可以同时伴随滤过率下降。这是演算示例，不能外推到所有失血阶段。\n\n③ 同题对照。A 血浆蛋白浓缩更快。C 本卷按球管平衡区分重吸收比例与绝对量。D V₂ 受体在基底外侧，AQP2 插入管腔侧膜。原卷多选 BC，截图专标 B。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "泌尿",
+      "sourceQuestion": 138,
+      "sourceText": "卷一 · 第 138 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 138 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-138",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "静卧熟睡，无肌紧张"
+        },
+        {
+          "key": "B",
+          "label": "至少 2小时无剧烈运动"
+        },
+        {
+          "key": "C",
+          "label": "禁食≥12小时"
+        },
+        {
+          "key": "D",
+          "label": "环境温度20~25℃"
+        }
+      ],
+      "stems": [
+        {
+          "text": "基础代谢率的测定条件是",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义速记　清醒、安静无精神紧张（《能量代谢和体温》；测基础代谢先排除肌肉活动、进食等干扰）\n\n切入点　基础代谢测量要求清醒安静并最大限度排除饮食、运动和环境温度影响。\n\n逐项辨析\n• A　不选　肌肉松弛和静卧对，熟睡错。熟睡代谢可更低，基础代谢按清醒状态测。\n• B　✓ 选　近期剧烈运动可使耗氧和代谢升高，测前排除运动影响。\n• C　✓ 选　餐后食物特殊动力效应会升高代谢，故需充分禁食。\n• D　✓ 选　环境约 20–25℃以减少额外体温调节及肌肉紧张。\n\n知识点串联　基础代谢量的测量条件中「清醒」和「安静」可同时满足。课堂口述列出了 20–25℃、禁食、静卧和避免剧烈运动，故按逐项辨析取 BCD；转写尾句缩成「BC」与 D 的讲解不符。\n\n复习重点　A 错在熟睡。B、C、D 分别排除运动、饮食和额外体温调节。",
+          "reviewFocus": "基础代谢率测定｜逐字核条件\nA 静卧可以，熟睡 换成清醒。B 至少 2 小时无剧烈运动，C 禁食至少 12 小时，D 环境温度 20–25 ℃。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化与代谢",
+      "sourceQuestion": 138,
+      "sourceText": "卷二 · 第 138 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 138 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-138",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺弹性阻力下降"
+        },
+        {
+          "key": "B",
+          "label": "动态阻力增加"
+        },
+        {
+          "key": "C",
+          "label": "VA/Q下降"
+        },
+        {
+          "key": "D",
+          "label": "VA/Q增加"
+        }
+      ],
+      "stems": [
+        {
+          "text": "COPD的患者",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　“动低静高”说的是顺应性。B 写的是动态阻力，先把指标读准。\n• A 选　肺组织弹性纤维被破坏，弹性回缩力下降，静态弹性阻力降低，静态顺应性升高。\n• B 选　小气道梗阻使气道阻力、动态阻力增加，与动态顺应性降低相符，所以 B 要选。\n• C 选　局部通气相对不足，VA/Q 下降，换问法可写成功能性动静脉短路增加、肺内分流增加。\n• D 选　另一些肺区灌注相对不足，VA/Q 增大，换问法可写成肺泡无效腔增大、死腔通气增加。不同肺区可以并存。\n| 问法 | 对应结论 |\n| --- | --- |\n| 静态顺应性 | 升高，弹性阻力下降 |\n| 动态顺应性 | 降低，气道阻力增加 |\n| VA/Q 变大 | 无效腔增大 |\n| VA/Q 变小 | 功能性分流增加 |\n\n知识点串联　若改问 COPD 低氧血症机制，按本套题先想肺泡通气量下降。多选还要看阻塞性通气障碍、肺活量可下降、VA/Q 两个方向失调和弥散障碍、DLCO 降低。不能归为限制性通气障碍。\n换个问法　题干若另给血气，先读 PaCO₂。若在 35～45 mmHg，按这道换问法，不再单用整体肺泡通气量下降解释低氧。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "呼吸",
+      "sourceQuestion": 138,
+      "sourceText": "卷四 · 第 138 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 138 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-139",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "呋塞米抑制髓袢升支粗段的 Na+-K+-2Cl-同向转运"
+        },
+        {
+          "key": "B",
+          "label": "营养不良的患者，肾内髓部渗透压的形成受影响"
+        },
+        {
+          "key": "C",
+          "label": "直小血管的血流量增加或血流速度过快"
+        },
+        {
+          "key": "D",
+          "label": "集合管主细胞缺乏抗利尿激素的 V2受体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "使肾的浓缩功能降低的因素有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义口诀　「粗得升起来最厉害」（《尿的浓缩与稀释》；髓袢升支粗段是建立梯度的关键，直小血管是维持，集合管在 ADH 作用下利用）\n\n切入点　浓缩尿依次需要形成髓质梯度、维持梯度及集合管利用梯度。\n\n逐项辨析\n• A　✓ 选　袢利尿剂抑制粗升支 NKCC2，减少 NaCl 外搬和逆流倍增，外髓高渗直接受损，也可间接影响内髓。\n• B　✓ 选　蛋白质摄入不足使尿素生成少，内髓集合管尿素回收及循环减弱，影响内髓高渗。\n• C　✓ 选　直小血管为逆流交换结构，可减少溶质洗脱。流量过高会带走髓质溶质、削弱现有梯度。\n• D　✓ 选　集合管主细胞失去 V₂ 受体应答，ADH 不能使 AQP2 有效插入顶端膜，水重吸收下降。\n\n知识点串联　A、B 是梯度形成；C 是梯度维持；D 是利用梯度。V₂ 受体异常联系肾性尿崩，ADH 分泌不足联系中枢性尿崩。两者都可多尿且尿渗低。\n\n复习重点　粗升支的盐搬运偏外髓，尿素偏内髓，直小血管防冲刷，ADH–V₂–AQP2 决定集合管通水。",
+          "reviewFocus": "尿浓缩｜形成、维持和利用梯度\n\n① A 呋塞米抑制髓袢升支粗段转运，外髓梯度受影响。B 低蛋白 → 尿素少，内髓梯度受影响。\n\n② C 直小血管血流过快，溶质被带走，梯度难维持。D 主细胞缺 V₂ 受体，集合管不能有效利用梯度。四项均可降低浓缩能力。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "肾脏与神经调节",
+      "sourceQuestion": 139,
+      "sourceText": "卷二 · 第 139 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 139 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-139",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "酶解蛋白质"
+        },
+        {
+          "key": "B",
+          "label": "乳化脂肪"
+        },
+        {
+          "key": "C",
+          "label": "运载脂肪分解产物"
+        },
+        {
+          "key": "D",
+          "label": "促进脂溶性维生素吸收"
+        }
+      ],
+      "stems": [
+        {
+          "text": "胆汁在消化和吸收营养物质中的作用有",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　胆汁不含消化酶，却能从乳化和运载两个环节帮助消化吸收。\n• A 不选　不靠胆汁中的酶水解蛋白质。\n• B 选　胆汁中有胆盐、胆固醇和卵磷脂，胆盐与卵磷脂等参与乳化，大脂肪团分成小脂滴，胰脂肪酶的作用面积增加。\n• C 选　胆盐携带脂肪消化产物形成混合微胶粒，帮助通过小肠上皮表面的静水层。\n• D 选　脂溶性维生素也能随混合微胶粒运送，吸收因而得到促进。\n\n复习重点　乳化解决酶与脂肪的接触面积，混合微胶粒解决消化产物和脂溶性维生素如何抵达吸收表面。\n原题对照　26 四套卷（四）第 139 题，原卷第 23 页。题干沿用，A 改为酶解蛋白质，B 把降低界面张力写成乳化脂肪，D 从维生素 E 扩为脂溶性维生素。两卷均取 BCD。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化与吸收",
+      "sourceQuestion": 139,
+      "sourceText": "卷四 · 第 139 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 139 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-140",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "急性低血糖显著刺激 GH 分泌"
+        },
+        {
+          "key": "B",
+          "label": "慢波睡眠期间 GH 分泌增多"
+        },
+        {
+          "key": "C",
+          "label": "睾酮能促进腺垂体分泌 GH"
+        },
+        {
+          "key": "D",
+          "label": "ghrelin 促进 GH 释放和合成"
+        }
+      ],
+      "stems": [
+        {
+          "text": "关于生长激素的分泌调节， 正确的有",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "先判刺激条件，再拆 D 的两个动词。“促进释放”只要求把已有 GH 分泌出去，“促进合成”还要求增加新 GH 的生成。\n• A　急性低血糖是强刺激。GH 有升糖效应，低血糖时分泌增加有助于对抗血糖继续下降。\n• B、C　入睡后的慢波睡眠期 GH 分泌增多。青春期睾酮、雌激素都可促进 GH 分泌，联系青春期身高突增。\n• D　ghrelin 是胃饥饿素，与下丘脑的促生长激素释放激素 GHRH 分开。按本题课堂口径，前者记促释放，后者兼促合成和释放，D 多写了“合成”。",
+          "reviewFocus": "A、B、C｜三种促 GH 分泌的情境\n\n① A「急性低血糖显著刺激 GH 分泌」。低血糖是刺激，GH 分泌增加后有升血糖效应，别把刺激与效应倒置。\n\n② B「慢波睡眠期间 GH 分泌增多」。圈住慢波睡眠，不是泛指任何睡眠阶段。\n\n③ C「睾酮能促进腺垂体分泌 GH」。从青春期性激素增加、生长加速理解。\n\n④ D 对照「释放」和「合成」两个动词。本卷把 ghrelin 促释放与 GHRH 促进合成及释放区分，取 ABC。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 140,
+      "sourceText": "卷一 · 第 140 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 140 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-140",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "黄斑中央凹的中心只有视锥细胞"
+        },
+        {
+          "key": "B",
+          "label": "受光线刺激产生超极化型感受器电位"
+        },
+        {
+          "key": "C",
+          "label": "一种视锥细胞含三种视色素"
+        },
+        {
+          "key": "D",
+          "label": "外段较视杆细胞短，含视色素较少"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于视锥细胞的叙述，正确的有",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义原句　「黄斑的中央凹只有视锥细胞」（《视觉》；这是定位线索，光照后的电位变化另看下方解析）\n\n切入点　先看视锥细胞的分布，再看共同光电转换及色觉分型。\n\n逐项辨析\n• A　✓ 选　中央凹中心为视锥高密度区，负责高分辨率明视觉。\n• B　✓ 选　视杆和视锥受光均可超极化：光激活感光受体通路，cGMP 降低、阳离子暗电流减少。\n• C　不选　有三类视锥细胞，分别表达有不同敏感波段的视色素，一种视锥不装三种视色素。\n• D　✓ 选　课堂将视锥外段及视色素与较低光敏感度联系，视杆更适合暗视觉。\n\n知识点串联　与卷二第 2 题一起，把感光 GPCR、转导蛋白、PDE、cGMP 与通道关闭连成链。视锥偏明视觉、高分辨和颜色，视杆偏暗视觉。\n\n复习重点　A、B、D 成立。色觉三类细胞分别对应各自色素，受光后的电位方向与毛细胞典型换能情形区分。\n\n\n考点索引　视觉相关现象",
+          "reviewFocus": "视锥细胞｜一种细胞还是一类细胞？\nA 中央凹中心只有视锥，B 光刺激产生超极化，D 外段较短、视色素较少。C 把三类视锥各有不同视色素，偷换成一种细胞含三种。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经与感觉",
+      "sourceQuestion": 140,
+      "sourceText": "卷二 · 第 140 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 140 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-140",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "使用阿米洛利"
+        },
+        {
+          "key": "B",
+          "label": "小管液的流量"
+        },
+        {
+          "key": "C",
+          "label": "Na+的重吸收"
+        },
+        {
+          "key": "D",
+          "label": "H+的分泌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "影响 K+分泌的因素有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　题干问“影响”，增加分泌和减少分泌都算。\n• A 选　阿米洛利与氨苯蝶啶抑制集合管主细胞 ENaC，Na⁺ 重吸收减少，K⁺ 分泌随之减少，起保钾作用。螺内酯、依普利酮则拮抗醛固酮受体。\n• B 选　小管液流量增大，已分泌的 K⁺ 被迅速带走，促使后续 K⁺ 继续分泌。多数排钾利尿剂可由此联系低钾。\n• C 选　远端 Na⁺ 重吸收与 K⁺ 分泌相关。用 A 反推，抑制 Na⁺ 重吸收能减少 K⁺ 分泌。钾排泄特点是多吃多排、少吃少排、不吃也排。\n• D 选　H⁺ 分泌与 K⁺ 分泌有竞争关系，联系高钾伴酸中毒、低钾伴碱中毒。\n\n复习重点　利尿引起流量增加可促排钾，阻断 ENaC 却能保钾。先看药物作用在什么环节。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "尿的生成与排出",
+      "sourceQuestion": 140,
+      "sourceText": "卷四 · 第 140 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 140 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-1-141",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "促进宫颈分泌大量稀薄黏液"
+        },
+        {
+          "key": "B",
+          "label": "促进神经细胞生长发育和突触形成"
+        },
+        {
+          "key": "C",
+          "label": "与 FSH 协同促进 卵泡发育"
+        },
+        {
+          "key": "D",
+          "label": "促进骨骺闭合和钙、磷沉积"
+        }
+      ],
+      "stems": [
+        {
+          "text": "雌激素的生理作用有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "最容易犹豫的是 C。血中 FSH 的浓度下降，和卵泡对 FSH 的敏感性提高，可以同时发生。一个看垂体分泌，另一个看颗粒细胞上的受体。\n• C 的起点　LH 作用于卵泡内膜细胞，促其合成雄激素。雄激素进入颗粒细胞，在 FSH 促进的芳香化酶作用下转成雌激素。这就是两种细胞、两种促性腺激素的分工。\n• C 的关键　雌激素使颗粒细胞 FSH 受体增多，卵泡对 FSH 更敏感，又能产生更多雌激素，构成局部正反馈。卵泡期约第 6 天，雌激素和抑制素使血中 FSH 下降，敏感性高的优势卵泡仍能越过发育阈值。\n• A、B　雌激素使宫颈黏液多而稀，孕激素使其少而稠。乳腺相应区分导管与腺泡。雌激素还促进神经细胞生长发育和突触形成。\n• D　促进生长和结束长高发生在不同阶段。青春期性激素促 GH 分泌、促进钙磷沉积，也促进骨骺成熟闭合。",
+          "reviewFocus": "雌激素的生殖与全身作用\n\n① A 宫颈黏液增多、稀薄，和孕激素作用相反。C 与 FSH 协同促进卵泡发育。\n\n② B 作用还包括神经细胞发育及突触形成。D 促进骨骺闭合和钙磷沉积。青春期生长加速与随后骨骺闭合可先后出现。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌与生殖",
+      "sourceQuestion": 141,
+      "sourceText": "卷一 · 第 141 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 141 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-2-141",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "调节肌紧张"
+        },
+        {
+          "key": "B",
+          "label": "协调随意运动"
+        },
+        {
+          "key": "C",
+          "label": "维持身体平衡"
+        },
+        {
+          "key": "D",
+          "label": "编制运动程序"
+        }
+      ],
+      "stems": [
+        {
+          "text": "脊髓小脑的功能有",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义原句　「脊髓小脑：是随意运动发动后，协调进行中的运动」（《神经系统》；讲义另用「脊髓－蚯蚓」记蚓部）\n\n切入点　脊髓小脑重在正在进行的动作协调及肌张力调节。\n\n逐项辨析\n• A　✓ 选　脊髓与本体感觉传入向脊髓小脑提供反馈，有助调节肌张力及姿势。\n• B　✓ 选　脊髓小脑可校正正在执行的动作，受损时辨意向性震颤、辨距或协调异常。\n• C　不选　前庭小脑输入前庭信息，重点是平衡和相关姿势调节。\n• D　不选　皮层小脑联系运动计划和编程，课堂也对照基底神经节参与运动选择及程序。\n\n知识点串联　前庭小脑对应身体稳定，脊髓小脑校正动作准度，皮层小脑参与规划动作顺序。课堂提醒教材关于皮层小脑、基底节与运动皮层的前后表述有细分，题干所问的是脊髓小脑。\n\n复习重点　三分区的作用分别为平衡、协调以及编程；本题选肌张力与随意运动协调。",
+          "reviewFocus": "脊髓小脑与整个小脑，问法差在哪？\n\n① A、B 脊髓小脑调肌紧张、协调随意运动，损伤可见共济失调、意向性震颤、肌张力下降。C 维持平衡归前庭小脑，D 编制运动程序归皮层小脑。\n\n② 若改问「基底神经节与小脑共有功能」，范围扩大到整个小脑，运动设计、编程与协调都要考虑。先圈题干的「脊髓」二字。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经与感觉",
+      "sourceQuestion": 141,
+      "sourceText": "卷二 · 第 141 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 141 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "physiology-four-focus-4-141",
+      "title": "生理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "刺激下丘脑腹内侧核引起多食"
+        },
+        {
+          "key": "B",
+          "label": "刺激下丘脑外侧区引起拒食"
+        },
+        {
+          "key": "C",
+          "label": "刺激杏仁基底外侧核抑制摄食"
+        },
+        {
+          "key": "D",
+          "label": "刺激隔区神经元抑制摄食"
+        }
+      ],
+      "stems": [
+        {
+          "text": "采用经颅电或磁刺激治疗，可出现的效应是",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　题干操作是刺激。用破坏后的现象记忆时，作答前要把方向反过来。\n• A 不选　腹内侧核联系饱中枢，刺激后饱感增强、摄食减少。\n• B 不选　外侧区联系摄食和饮水，刺激后促进摄食。\n• C 选　杏仁基底外侧核用“破壳就能吃”来记。破坏外侧后摄食增加，反过来刺激外侧则抑制摄食。\n• D 选　本卷取 D。教材只明确隔区参与摄食行为，没有明确刺激后一定促进或抑制。复习到“隔区参与摄食”即可。\n\n复习重点　刺激腹内侧核、刺激杏仁基底外侧核都按抑制摄食判断，刺激下丘脑外侧区则方向相反。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "神经系统",
+      "sourceQuestion": 141,
+      "sourceText": "卷四 · 第 141 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 141 题",
+      "answerSourceLabel": "笔记答案"
+    }
+  ],
+  "pages": [],
+  "topics": [
+    "全部",
+    "四套卷重点"
+  ]
+}

@@ -1,0 +1,2081 @@
+{
+  "groups": [
+    {
+      "id": "pathology-four-focus-1-029",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "脂褐素"
+        },
+        {
+          "key": "B",
+          "label": "含铁血黄素"
+        },
+        {
+          "key": "C",
+          "label": "胆红素"
+        },
+        {
+          "key": "D",
+          "label": "凋亡小体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "自噬溶酶体内未消化的细胞器碎片是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "拆开两个限定。“自噬”表示细胞处理自己的成分，“未消化的细胞器碎片”表示溶酶体消化后仍有残余。符合这两点的色素是脂褐素。\n• A　细胞器被自噬包裹，与溶酶体融合，不能彻底消化的残余物可积成黄褐色颗粒。常见于萎缩的心肌和肝细胞，故又称消耗性色素。\n• B　含铁血黄素也和溶酶体有关，但巨噬细胞处理的是吞入的红细胞，色素来自血红蛋白所含的铁。只读到“溶酶体”就容易选错。\n• C、D　胆红素来自血红素分解。凋亡小体是细胞凋亡时形成的膜包裹碎片，尚未对应消化后残留的色素。",
+          "reviewFocus": "自噬溶酶体里的未消化残余\n“细胞器碎片＋消化不完全”指向 A 脂褐素。B 含铁血黄素与铁储存有关，C 胆红素来自血红素分解，D 凋亡小体是细胞凋亡后形成的膜包裹片段。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞损伤与修复",
+      "sourceQuestion": 29,
+      "sourceText": "卷一 · 第 29 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 29 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-029",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "慢性肝淤血时肝细胞萎缩"
+        },
+        {
+          "key": "B",
+          "label": "脑动脉粥样硬化时脑萎缩"
+        },
+        {
+          "key": "C",
+          "label": "骨折固定后肌肉萎缩"
+        },
+        {
+          "key": "D",
+          "label": "垂体前叶功能减退时肾上腺萎缩"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列病变中属于压迫性萎缩的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先问肝细胞周围什么结构在扩张。\n• A 选　慢性肝淤血时，血液淤积于中央静脉和肝血窦，二者扩张、呈暗红色，邻近肝细胞受压萎缩。另一些肝细胞缺氧发生脂肪变，形成槟榔肝。槟榔肝的基础病变是慢性肝淤血。\n• B 不选　脑动脉粥样硬化使脑供血不足，属营养不良性萎缩。\n• C 不选　骨折固定或久病卧床，肌肉长期不用，属失用性萎缩。\n• D 不选　垂体前叶功能减退后肾上腺萎缩，属内分泌性萎缩。\n换个问法　慢性胃炎所致的胃黏膜萎缩归哪一类？持续炎症造成组织损伤，归入损伤性萎缩。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞适应与损伤",
+      "sourceQuestion": 29,
+      "sourceText": "卷四 · 第 29 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 29 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-030",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "脂肪变性"
+        },
+        {
+          "key": "B",
+          "label": "透明变性"
+        },
+        {
+          "key": "C",
+          "label": "淀粉样变"
+        },
+        {
+          "key": "D",
+          "label": "黏液样变"
+        }
+      ],
+      "stems": [
+        {
+          "text": "骨髓瘤患者免疫球蛋白轻链引起的间质损伤是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　骨髓瘤有两条都和免疫球蛋白有关的线索。先圈出“轻链”和“间质”，区分沉积在细胞内还是细胞外。\n• A 不选　脂肪变不能对应本题的轻链沉积。\n• B 不选　透明变又叫玻璃样变。骨髓瘤、慢性炎症的浆细胞内可有免疫球蛋白蓄积形成 Russell 小体。若问浆细胞内小体，这条成立，本题限定间质。\n• C 选　免疫球蛋白轻链形成淀粉样物质，沉积在细胞外间质，符合淀粉样变。\n• D 不选　黏液样变也在间质，联想“风到粥里就是黏，黏住间叶的葡萄”。风湿病、粥样斑块、甲减黏液性水肿、间叶组织肿瘤、葡萄胎都归入这组，和本题轻链的来源不同。\n玻璃样变部位 ｜ 病变与物质\n结缔组织 ｜ 肉芽组织变为瘢痕后，胶原发生玻璃样变。动脉粥样硬化的纤维斑块也可见\n血管壁 ｜ 糖尿病、缓进型高血压的细小动脉\n细胞内 ｜ 酒精性肝病的肝细胞中间丝（前角蛋白）聚成 Mallory 小体，肾小管有重吸收小滴，浆细胞有 Russell 小体\n\n知识点串联　“Hello 有骨髓瘤的海默在前线吃淀粉软糖治结核”中，Hello 对应 HL 霍奇金淋巴瘤，骨髓瘤联系轻链，海默指阿尔茨海默病，前、限指前列腺增生和限制型心肌病。还要连到甲状腺髓样癌间质、2 型糖尿病胰岛及慢性结核相关淀粉样变。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞适应与损伤",
+      "sourceQuestion": 30,
+      "sourceText": "卷四 · 第 30 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 30 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-3-031",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "梗死灶尖端指向肺膜"
+        },
+        {
+          "key": "B",
+          "label": "需在严重淤血基础上发生"
+        },
+        {
+          "key": "C",
+          "label": "多见于肺发生实变时"
+        },
+        {
+          "key": "D",
+          "label": "病灶多呈液化性坏死"
+        }
+      ],
+      "stems": [
+        {
+          "text": "关于肺出血性梗死，下列叙述正确的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　肺梗死先认淤血条件，再判方向与坏死类型。\n\n逐项辨析\n• A　不选　梗死范围取决于动脉分布。肺梗死常成楔形，尖指向阻塞血管和肺门，底贴胸膜。脾、肾也常楔形，肠呈节段，心肌形态可不规则。\n• B　选　肺动脉和支气管动脉有双重血供。严重肺淤血限制代偿，疏松肺组织又允许血液进入坏死区，因此易呈出血性。\n• C　不选　「实变」不是本题的发生条件。\n• D　不选　肺组织虽被出血掩盖，仍可见凝固性坏死留下的肺泡轮廓。脑梗死则是液化性坏死，陈旧病变可留囊腔。颜色与坏死形态要分别判断。\n\n知识点串联　脑、脊髓的缺血坏死常液化，肝脓肿也可因化脓而液化。重症胰腺炎周围脂肪的酶解及乳房外伤后的脂肪坏死另归脂肪坏死。\n\n复习重点　把形状、颜色、坏死类型分别判断，尤其不把「出血性」等同于「液化性」。",
+          "reviewFocus": "肺出血性梗死｜条件、方向与坏死类型\nB 肺有双重血供，本题抓严重淤血背景。A 尖端朝肺门、底朝胸膜。C 组织疏松有利出血，D 坏死以凝固性为主。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "局部血液循环障碍",
+      "sourceQuestion": 31,
+      "sourceText": "卷三 · 第 31 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 31 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-031",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "难以控制炎症"
+        },
+        {
+          "key": "B",
+          "label": "前胶原分子形成障碍"
+        },
+        {
+          "key": "C",
+          "label": "局部组织营养不良"
+        },
+        {
+          "key": "D",
+          "label": "表皮再生困难"
+        }
+      ],
+      "stems": [
+        {
+          "text": "维生素C缺乏导致创伤愈合不良的主要原因是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　从维生素 C 是羟化酶的辅因子开始推。\n• B 选　缺乏维生素 C，脯氨酸、赖氨酸羟化受影响，羟脯氨酸和羟赖氨酸形成不足，前胶原形成障碍，创伤愈合不良。\n\n复习重点　“羟 C 位”对应羟化。若问还有哪些营养因素影响创伤愈合，联系含硫氨基酸和锌。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "损伤的修复",
+      "sourceQuestion": 31,
+      "sourceText": "卷四 · 第 31 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 31 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-032",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "骨痂重塑完成"
+        },
+        {
+          "key": "B",
+          "label": "骨性骨痂形成"
+        },
+        {
+          "key": "C",
+          "label": "纤维性骨痂形成"
+        },
+        {
+          "key": "D",
+          "label": "骨不愈合"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于骨折愈合的叙述中，骨折处表现为肉芽组织和排列紊乱的骨小梁的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义表格　骨性骨痂：排列紊乱的编织骨；骨痂改建或再塑：板层骨（《损伤的修复》；摘自分期对照表）\n\n切入点　肉芽组织和排列紊乱的早期骨小梁同时出现。\n\n逐项辨析\n• A　不选　重塑后编织骨被排列较成熟的板层骨替代，并沿受力重排。\n• B　✓ 选　骨性骨痂形成中，纤维软骨性支架逐步骨化，见排列不规则的编织骨小梁。\n• C　不选　纤维性骨痂有肉芽组织及纤维、软骨成分，缺题问的骨性小梁。\n• D　不选　骨不愈合是终点异常，不能把正常骨痂形成误判为不愈合。\n\n知识点串联　顺序为血肿和炎症机化、纤维软骨性骨痂、骨性骨痂、重塑。题目常在最后两步交换「已见骨小梁」和「小梁排列有序」。\n\n复习重点　软痂无成熟骨痂，硬痂见编织骨，最后才重塑。",
+          "reviewFocus": "骨折愈合的组织学分期\n肉芽组织仍在，同时见 排列紊乱的骨小梁，本卷指向 B 骨性骨痂。C 看纤维组织和软骨，A 重塑后骨小梁应更有序。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "总论与炎症",
+      "sourceQuestion": 32,
+      "sourceText": "卷二 · 第 32 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 32 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-032",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "缓激肽"
+        },
+        {
+          "key": "B",
+          "label": "白三烯"
+        },
+        {
+          "key": "C",
+          "label": "溶酶体酶"
+        },
+        {
+          "key": "D",
+          "label": "细菌产物"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在内源性炎症介质中具有组织损伤作用的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干有两个限制，既是内源性炎症介质，又有组织损伤作用。\n• A 不选　缓激肽联系疼痛和血管扩张。\n• B 不选　白三烯中重点辨认 LTB₄ 的趋化作用。\n• C 选　溶酶体酶能降解多种物质，释放后可损伤组织。\n• D 不选　细菌产物也可有趋化作用，而且来源于体外病原体，不符合内源性这一限定。\n\n复习重点　“细菌可以破坏组织”不能替代对介质来源和具体作用的判断。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "炎症",
+      "sourceQuestion": 32,
+      "sourceText": "卷四 · 第 32 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 32 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-1-033",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "单核巨噬细胞"
+        },
+        {
+          "key": "B",
+          "label": "滤泡树突状细胞"
+        },
+        {
+          "key": "C",
+          "label": "CD4 T 细胞"
+        },
+        {
+          "key": "D",
+          "label": "CD8 T 细胞"
+        }
+      ],
+      "stems": [
+        {
+          "text": "携带 HIV 病毒通过血脑屏障，在病毒扩散中起重要作用的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "先圈出动词“携带”和限定部位“通过血脑屏障”。同样给出 HIV 和四种细胞，问主要攻击谁、在哪里储存、由谁携带扩散，取舍不同。\n• A　单核－巨噬细胞系统参与携带病毒扩散。题目把“跨过血脑屏障”和“中枢受累”连在一起，选择单核巨噬细胞。\n• B　滤泡树突状细胞在淋巴滤泡中可滞留病毒，联系储备池。题干没有问病毒可在哪里长期保留。\n• C、D　CD4⁺ T 细胞是主要攻击靶细胞，解释免疫功能缺陷。CD8⁺ T 细胞主要参与抗病毒免疫应答。不能因为 HIV 最常考 CD4 就忽略这里的迁移过程。",
+          "reviewFocus": "HIV｜跨血脑屏障与主要靶细胞\n题干问携带病毒通过血脑屏障的细胞，本题取 A 单核巨噬细胞。C CD4⁺ T 细胞对应主要靶细胞。B 滤泡树突状细胞放在淋巴滤泡内理解。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "炎症、传染病与肿瘤总论",
+      "sourceQuestion": 33,
+      "sourceText": "卷一 · 第 33 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 33 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-033",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "动脉瘤"
+        },
+        {
+          "key": "B",
+          "label": "迷离瘤"
+        },
+        {
+          "key": "C",
+          "label": "室壁瘤"
+        },
+        {
+          "key": "D",
+          "label": "绿色瘤"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下病变中属于真性肿瘤的是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　名字里有“瘤”，先还原它是什么病变。\n• A、C 不选　动脉瘤和室壁瘤是管壁、室壁在血液冲击下局部向外膨出。\n• B 不选　迷离瘤是正常组织出现在异常部位。\n• D 选　绿色瘤即粒细胞肉瘤，属于真性肿瘤。\n\n知识点串联　若换成黄色瘤，是含大量胆固醇的巨噬细胞在皮下聚集，也不是真性肿瘤。\n\n复习重点　血管瘤、淋巴管瘤是良性肿瘤，部分呈浸润性生长，切不干净会局部复发，但不发生转移。去掉“管”字变成淋巴瘤，则属于恶性肿瘤。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 33,
+      "sourceText": "卷四 · 第 33 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 33 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-034",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "血管壁"
+        },
+        {
+          "key": "B",
+          "label": "关节滑膜"
+        },
+        {
+          "key": "C",
+          "label": "肾小球基膜"
+        },
+        {
+          "key": "D",
+          "label": "真皮与表皮交界处"
+        }
+      ],
+      "stems": [
+        {
+          "text": "系统性红斑狼疮的“狼疮带”是指免疫荧光出现于",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　狼疮带考皮肤免疫荧光的定位。\n• D 选　荧光沿真皮与表皮交界处出现，位置在真皮浅表部。\n\n复习重点　题干问的是皮肤的狼疮带，定位时保留“真皮与表皮交界”这一完整表述。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "免疫性疾病",
+      "sourceQuestion": 34,
+      "sourceText": "卷四 · 第 34 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 34 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-1-035",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "动脉粥样硬化"
+        },
+        {
+          "key": "B",
+          "label": "缓进型高血压"
+        },
+        {
+          "key": "C",
+          "label": "急进型高血压"
+        },
+        {
+          "key": "D",
+          "label": "风湿性动脉炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "动脉壁见平滑肌细胞增生， 呈葱皮样增厚的疾病主要是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "“平滑肌细胞增生”只能缩小范围，真正决定答案的是增生细胞如何排列。“葱皮样”指管壁一层层同心性增厚。\n• C、B　急进型高血压的小动脉出现增生性小动脉硬化，平滑肌细胞同心性增生，管腔越来越窄。另一种损伤是坏死性细动脉炎，见纤维素样坏死。缓进型典型为细小动脉玻璃样变。\n• A　粥样硬化确实有平滑肌细胞参与。单核巨噬细胞和平滑肌细胞都能形成泡沫细胞，平滑肌细胞还参与纤维斑块形成。但内膜斑块与管壁同心性增厚是两种结构。\n• D　风湿性动脉炎不以这一组平滑肌同心性增生为特征。\n看到葱皮还要看部位：高血压题常给肾小动脉等，SLE 可在脾中央动脉见类似改变。看到纤维素样坏死，再对照坏死性细动脉炎。",
+          "reviewFocus": "高血压的血管病变｜葱皮样与玻璃样\nC 急进型高血压可见增生性细动脉硬化，管壁同心圆状增厚，形成葱皮样改变。B 缓进型高血压典型为细动脉玻璃样变。A 动脉粥样硬化看内膜斑块。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "循环与呼吸",
+      "sourceQuestion": 35,
+      "sourceText": "卷一 · 第 35 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 35 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-035",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "烧伤引起的水疱"
+        },
+        {
+          "key": "B",
+          "label": "阿米巴肝脓肿"
+        },
+        {
+          "key": "C",
+          "label": "淋病性尿道炎"
+        },
+        {
+          "key": "D",
+          "label": "肠伤寒"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下属于浆液性炎的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义口诀　「看到阿米巴三个字就是变质性炎」（病理《炎症》；用于这类阿米巴病的炎症分类题）\n\n切入点　浆液性炎以较清亮的液体渗出为主。\n\n逐项辨析\n• A　✓ 选　烧伤水疱是浆液在表皮内或表皮下积聚。\n• B　不选　阿米巴肝脓肿偏变质、液化性坏死，坏死内容不等同浆液渗出。\n• C　不选　淋病性尿道炎以中性粒细胞和脓性渗出为主。\n• D　不选　伤寒联系单核巨噬细胞增生和伤寒小结，可见于肠淋巴组织等。\n\n知识点串联　清鼻涕、烧伤水疱和部分风湿性关节炎积液可用来理解浆液性炎。心包或胸腔积液须结合炎性原因判渗出，积液可另为漏出。卷三第 38 题的伤寒结节以吞噬细胞为主，梅毒三期树胶肿也另归肉芽肿性形态。\n\n复习重点　浆液看清稀，化脓看中性粒细胞，阿米巴脓肿重在液化坏死。",
+          "reviewFocus": "浆液性炎｜按渗出物把整节过一遍\n\n① A 烧伤水疱是浆液性炎，C 淋病性尿道炎对照化脓性炎。B 虽名「脓肿」，注意阿米巴肝脓肿以液化坏死为主。D 肠伤寒联系增生性炎。\n\n② 回讲义或导图，按 浆液性、纤维素性、化脓性、出血性 各举例。黏膜上纤维素渗出接 124 假膜性炎。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "总论与炎症",
+      "sourceQuestion": 35,
+      "sourceText": "卷二 · 第 35 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 35 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-035",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "平滑肌细胞"
+        },
+        {
+          "key": "B",
+          "label": "成纤维细胞"
+        },
+        {
+          "key": "C",
+          "label": "内皮细胞"
+        },
+        {
+          "key": "D",
+          "label": "单核细胞"
+        }
+      ],
+      "stems": [
+        {
+          "text": "与动脉粥样硬化纤维帽形成无关的细胞是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题目反问“无关”。从内皮损伤一直追到脂纹纤维化，辨清谁在做这一步。\n• C 不选　内皮的慢性反复损伤是起始因素，随后脂类在内膜沉积。\n• D 不选　单核－巨噬细胞吞噬脂类形成泡沫细胞。\n• A 不选　平滑肌细胞也能吞噬脂类形成泡沫细胞。泡沫细胞聚集，形成肉眼可见的最早病变脂纹。脂纹继续纤维化，靠平滑肌细胞参与形成纤维斑块和纤维帽。\n• B 选　此处平滑肌细胞就能承担形成纤维帽的任务，不能从“纤维”两字直接推出成纤维细胞。\n\n复习重点　区分三个问法，起始损伤看内皮，最早肉眼病变看脂纹，纤维帽形成看平滑肌细胞。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "心血管疾病",
+      "sourceQuestion": 35,
+      "sourceText": "卷四 · 第 35 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 35 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-3-036",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "滑面内质网增生"
+        },
+        {
+          "key": "B",
+          "label": "粗面内质网增生"
+        },
+        {
+          "key": "C",
+          "label": "溶酶体数目增多"
+        },
+        {
+          "key": "D",
+          "label": "线粒体数目增多"
+        }
+      ],
+      "stems": [
+        {
+          "text": "慢性乙型肝炎时出现的毛玻璃样肝细胞，在电镜下的主要变化是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先确定毛玻璃样改变发生在胞质。慢性乙肝的这条线索先找表面抗原 HBsAg，再定位到电镜下增生、扩张的滑面内质网。\n\n逐项辨析\n• A　选　HBsAg 在肝细胞胞质的滑面内质网蓄积，滑面内质网增生、扩张，光镜才呈毛玻璃外观。记 surface 是「表面」抗原，对应滑面。\n• B　不选　老师借此串 Russell 小体（鲁塞尔小体）。粗面内质网上有核糖体，负责分泌蛋白合成。浆细胞合成的免疫球蛋白在扩张的粗面内质网腔内聚积，可形成胞质嗜酸性 Russell 小体。若题面给的是「浆细胞内免疫球蛋白沉积」，才走粗面内质网这条线。\n• C　不选　溶酶体增多不解释典型抗原蓄积位置。\n• D　不选　线粒体数目不是这里的关键。\n\n知识点串联　慢性乙肝还可见砂粒样细胞核，对应核内 HBcAg（core，核心抗原）。三组定位分别是 HBsAg 在肝细胞胞质滑面内质网、HBcAg 在肝细胞核、免疫球蛋白在浆细胞粗面内质网。甲状腺乳头状癌的毛玻璃样核和砂粒体又是另一组病理表现。\n\n复习重点　毛玻璃样肝细胞对应胞质 HBsAg 与滑面内质网。Russell 小体对应浆细胞内免疫球蛋白与粗面内质网。砂粒样细胞核对应核内 HBcAg。",
+          "reviewFocus": "毛玻璃样肝细胞的电镜变化\nA HBsAg 在滑面内质网内积聚并伴滑面内质网增生。与 B 粗面内质网、C 溶酶体、D 线粒体分开。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 36,
+      "sourceText": "卷三 · 第 36 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 36 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-036",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "致病力最强的SiO2直径是1-2μm"
+        },
+        {
+          "key": "B",
+          "label": "最早的病变出现在肺门淋巴结"
+        },
+        {
+          "key": "C",
+          "label": "构成硅结节的细胞主要是成纤维细胞"
+        },
+        {
+          "key": "D",
+          "label": "最常见的并发症是继发性肺结核"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列关于硅肺的描述，错误的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　反选错误描述。硅尘进入肺泡后，谁先处理这些颗粒？\n• A 不选　致病力最强的 SiO₂ 颗粒直径为 1～2 μm。\n• B 不选　“先进门”对应早期病变先见于肺门淋巴结。\n• C 选　肺泡内的 SiO₂ 由单核－巨噬细胞吞噬，形成尘细胞，继而形成细胞性硅结节。把主要细胞写成成纤维细胞就错了。\n• D 不选　最常见的并发症是继发性肺结核。\n\n复习重点　问细胞性硅结节，抓吞噬硅尘这个起点。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 36,
+      "sourceText": "卷四 · 第 36 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 36 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-037",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "小管癌"
+        },
+        {
+          "key": "B",
+          "label": "浸润性小叶癌"
+        },
+        {
+          "key": "C",
+          "label": "高级别导管内癌"
+        },
+        {
+          "key": "D",
+          "label": "伴大量淋巴细胞浸润的髓样癌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列乳腺癌类型中，恶性度最低的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先在选项中寻找原位癌，再比较浸润性癌的分化和预后。\n• A 不选　小管癌是高分化腺癌，恶性度较低。\n• B 不选　浸润性小叶癌已列明浸润性。\n• C 选　导管内癌就是导管原位癌。“高级别”并未改变原位性质。高级别导管内癌常有粉刺样坏死，换个名称可写成粉刺癌。\n• D 不选　伴大量淋巴细胞浸润的髓样癌预后也较好，但本题还有原位癌。\n\n知识点串联　预后较好的类型用“软软的、小、实性乳头、分泌、黏液”串联。软对应伴大量淋巴细胞浸润的髓样癌，小指小管癌，后三个依次是实性乳头状癌、分泌性癌和黏液腺癌。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "乳腺与内分泌系统疾病",
+      "sourceQuestion": 37,
+      "sourceText": "卷四 · 第 37 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 37 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-038",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "腺泡结构异型"
+        },
+        {
+          "key": "B",
+          "label": "细胞异型"
+        },
+        {
+          "key": "C",
+          "label": "包膜侵犯"
+        },
+        {
+          "key": "D",
+          "label": "肿瘤切面出血"
+        }
+      ],
+      "stems": [
+        {
+          "text": "甲状腺滤泡癌区别于腺瘤的要点是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「需对肿瘤及包膜多处取材、观察是否有包膜侵犯和血管侵犯（浸润）」（《内分泌系统疾病》）\n\n切入点　滤泡样肿瘤的良恶性凭浸润行为。\n\n逐项辨析\n• A　不选　两者都可呈滤泡结构，结构异常不足以证癌。\n• B　不选　细胞外观可相似，诊断不能只凭细胞异型。\n• C　✓ 选　癌细胞贯穿包膜或发生血管侵犯，是重要病理依据。\n• D　不选　出血与退变也可在腺瘤出现，不能独立定恶性。\n\n知识点串联　滤泡癌仍可有完整外观的包膜，要在组织切片检查包膜、血管。细针细胞学可报告滤泡性肿瘤，但通常无法凭细胞涂片评估整个包膜。乳头状癌另看典型核改变。\n\n复习重点　判断「有无侵犯」，不只看「有无包膜」。",
+          "reviewFocus": "滤泡癌与腺瘤、乳头状癌各比什么？\n\n① 与腺瘤比，看 C 包膜侵犯。重点是穿破、浸润或血管侵犯，不能只看有无包膜、细胞异型或切面出血。转移也提示恶性。\n\n② 换成与乳头状癌比较，老师强调滤泡癌倾向血管侵犯和血行转移。回看乳头状癌特征性核改变及淋巴转移倾向。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "器官病理",
+      "sourceQuestion": 38,
+      "sourceText": "卷二 · 第 38 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 38 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-3-038",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "弥漫性毒性甲状腺肿"
+        },
+        {
+          "key": "B",
+          "label": "巨细胞性甲状腺炎"
+        },
+        {
+          "key": "C",
+          "label": "自身免疫性甲状腺炎"
+        },
+        {
+          "key": "D",
+          "label": "甲状腺未分化癌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "滤泡被破坏，伴淋巴细胞浸润，类似结核结节肉芽肿的甲状腺疾病是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干把「甲状腺滤泡破坏」「淋巴细胞浸润」「类似结核结节的肉芽肿」放在一起。关键是滤泡破裂后，巨噬细胞与巨细胞围绕外溢胶质聚集，形成假性结节。\n\n逐项辨析\n• A　不选　Graves 病以滤泡上皮弥漫增生为主，上皮可呈高柱状，胶质周边可见吸收空泡。\n• B　选　亚急性巨细胞性甲状腺炎（de Quervain 甲状腺炎）可见滤泡破坏和胶质外溢。巨噬细胞吞噬胶质，融合成异物型巨细胞，胞核在胞质内散乱排列。老师把它和异物反应、慢性血吸虫虫卵结节放在一起，再用结核常见的 Langhans 巨细胞作对照，后者的核沿细胞周边排成马蹄形或 U 形。\n• C　不选　桥本甲状腺炎见淋巴细胞浸润并形成有生发中心的淋巴滤泡，残余甲状腺滤泡可见嗜酸性细胞（Hürthle 细胞）化生。题干决定性线索是围绕受损滤泡及胶质的巨细胞性肉芽肿。\n• D　不选　未分化癌要看到明显异型的恶性细胞及浸润性生长。若肿瘤出现多形性巨细胞，也要与本题由巨噬细胞融合形成的炎性巨细胞区分。\n\n知识点串联\n• 结核｜干酪性肉芽肿　典型结核结节中央是干酪样坏死，外周为上皮样组织细胞、Langhans 巨细胞与淋巴细胞，陈旧病灶可纤维化。与甲状腺假性结节相比，先看中心是干酪样坏死还是外溢的胶质。\n• 异物与血吸虫｜异物型巨细胞　缝线等异物周围可见巨噬细胞及异物型巨细胞，细胞核散乱。慢性血吸虫虫卵结节可见虫卵残留、上皮样细胞、异物型巨细胞及纤维化，形似结核结节。急性虫卵结节以嗜酸性粒细胞为主，可形成嗜酸性脓肿和 Charcot–Leyden 结晶，见第 153 题。\n• 梅毒｜三期树胶肿　一期硬下疳，二期梅毒疹，三期可出现树胶肿。树胶肿可见中心坏死，周围为组织细胞和较多浆细胞，常伴血管内膜炎。老师把梅毒、结核和麻风放在一起引出 Langhans 型核排列。核排列只提示巨细胞形态，病因仍要结合坏死与伴随细胞。\n• 麻风｜结核样型与瘤型　结核样型以围绕皮神经等处的上皮样细胞肉芽肿为主，可见 Langhans 巨细胞。瘤型以含菌的泡沫状巨噬细胞聚集为主，形态随分型变化。\n• 风湿病｜Aschoff 小体　增生期出现风湿肉芽肿。典型小体中央为纤维素样坏死，周围有 Anitschkow 细胞及淋巴细胞。第 34 题把它放在黏液样变性、纤维素样坏死之后和梭形小瘢痕之前。\n• 结节病｜典型非干酪性肉芽肿　病因未明，典型为界限较清楚的上皮样细胞肉芽肿，可见巨细胞，周围淋巴细胞相对少。非干酪样形态还需结合感染检查鉴别。\n• 伤寒｜伤寒小结　单核吞噬系统细胞增生，聚集的巨噬细胞胞质内可见吞噬的红细胞、细菌或碎屑。回肠集合淋巴结、肝和脾可见此类改变。老师在这里用伤寒说明以单核吞噬细胞为主的肉芽肿。\n• 猫抓病｜化脓性肉芽肿　淋巴结内可形成星芒状微脓肿，中央是中性粒细胞与坏死碎屑，外周为栅栏状组织细胞。与结核比看中心有无明显化脓，与急性虫卵结节比看主要浸润的是中性粒细胞还是嗜酸性粒细胞。\n• 真菌感染｜坏死性或化脓性肉芽肿　形态随菌种和宿主反应变化。镜下需在坏死灶或组织细胞内找菌体，PAS 或六胺银染色可辅助鉴别。\n• 巨细胞性心肌炎｜巨细胞伴心肌细胞坏死　见多核巨细胞及混合性炎细胞伴心肌细胞坏死。与心脏结节病鉴别时，再看有无结构良好的非干酪性肉芽肿。\n\n复习重点　先辨中心成分（胶质、干酪样坏死、脓液、虫卵或纤维素样坏死），再看优势细胞与巨细胞核排列。亚急性甲状腺炎是胶质周围的异物型巨细胞反应，猫抓病是以中性粒细胞为中心的化脓性肉芽肿。",
+          "reviewFocus": "滤泡破坏伴结核样肉芽肿\nB 巨细胞性甲状腺炎，即亚急性肉芽肿性甲状腺炎。破坏的滤泡和外溢胶质周围可见多核巨细胞，区别 C 桥本的淋巴滤泡、嗜酸性变。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "内分泌系统疾病",
+      "sourceQuestion": 38,
+      "sourceText": "卷三 · 第 38 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 38 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-038",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "侵犯包膜"
+        },
+        {
+          "key": "B",
+          "label": "毛玻璃样核"
+        },
+        {
+          "key": "C",
+          "label": "血道转移"
+        },
+        {
+          "key": "D",
+          "label": "TTF 和TG(-)"
+        }
+      ],
+      "stems": [
+        {
+          "text": "与甲状腺乳头状癌相比，甲状腺滤泡癌的主要特点是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　圈出比较对象。滤泡癌与滤泡性腺瘤比较看生物学行为，与乳头状癌比较看哪种转移方式更突出。\n• A 不选　相对腺瘤，浸润生长、侵犯包膜或发生转移能提示癌。换成乳头状癌，两者都是恶性肿瘤，这些表现就缺少区分力。\n• B 不选　毛玻璃样核指向乳头状癌，还可见核沟、核重叠和核内假包涵体。\n• C 选　滤泡癌更突出血道转移。\n• D 不选　乳头状癌和滤泡癌都可表达 TTF-1 和 TG，双阴性更应考虑未分化癌。\n| 甲状腺癌 | TTF-1 | TG |\n| --- | --- | --- |\n| 乳头状癌、滤泡癌 | 阳性 | 阳性 |\n| 髓样癌 | 可阳性 | 阴性 |\n| 未分化癌 | 常阴性 | 常阴性 |\n\n复习重点　与腺瘤比较找侵犯，与乳头状癌比较找血道转移，换了参照物就要换鉴别点。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "乳腺与内分泌系统疾病",
+      "sourceQuestion": 38,
+      "sourceText": "卷四 · 第 38 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 38 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-039",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "卫星现象"
+        },
+        {
+          "key": "B",
+          "label": "胶质细胞增生"
+        },
+        {
+          "key": "C",
+          "label": "镂空筛状软化灶"
+        },
+        {
+          "key": "D",
+          "label": "血管淋巴套形成"
+        }
+      ],
+      "stems": [
+        {
+          "text": "乙型脑炎的特征性病变是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干问乙型脑炎的特征性病变，先把“可以见到”和“有特征性”分开。\n• A 不选　卫星现象可以见到，联系少突胶质细胞。噬神经细胞现象也能出现，参与的是小胶质细胞。\n• B、D 不选　胶质细胞增生、血管周围淋巴细胞套都可出现，单独看不足以作为本题的特征。\n• C 选　特征是镂空筛状软化灶。\n\n复习重点　若改问两种细胞现象，卫星看少突，吞噬看小胶质细胞。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "感染性疾病",
+      "sourceQuestion": 39,
+      "sourceText": "卷四 · 第 39 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 39 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-040",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "浸润性肺结核"
+        },
+        {
+          "key": "B",
+          "label": "干酪性肺炎"
+        },
+        {
+          "key": "C",
+          "label": "慢性纤维空洞性肺结核"
+        },
+        {
+          "key": "D",
+          "label": "增生性结核性胸膜炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "继发型肺结核后期最有可能并发肺源性心脏病的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义速记　「浸润型：薄壁；干酪性肺炎：无壁（虫蚀）；慢纤空：厚壁」（病理《结核病》；按讲义对照栏整理。慢纤空这一栏另明确写了「可并发慢性肺心病」）\n\n切入点　看哪类肺结核长期破坏肺组织与肺血管床。\n\n逐项辨析\n• A　不选　浸润性常见上肺云絮状影，可有较薄壁空洞。\n• B　不选　干酪性肺炎可见大片实变和虫蚀样无明确壁空洞，高热也可出现。\n• C　✓ 选　慢性纤维空洞性结核见厚壁空洞和广泛瘢痕，肺门牵拉上移，肺循环阻力长期增加可致肺心病。\n• D　不选　局限胸膜病变主要在胸膜及胸腔，非题中典型形成肺心病的形态。\n内科病例怎么分　\n浸润型看上肺云絮状、边界模糊的浸润影，可伴薄壁空洞；\n干酪性肺炎看大片实变＋虫蚀样空洞；\n慢性纤维空洞型看厚壁空洞＋纤维牵拉、肺门上提；\n结核球看边界清楚的球形影、钙化与卫星灶。\n局灶型抓肺尖小而局限的病灶，常无明显症状；\n若题目给的是胸痛和胸腔积液，另看结核性胸膜炎。\n\n知识点串联　厚壁空洞也见于慢性肺脓肿，需用误吸、脓痰、气液平和病灶分布区别。急性粟粒性肺结核课堂联结节大小、密度、分布较均匀。干酪性肺炎的大片实变与一般大叶性肺炎作空洞鉴别。\n\n复习重点　薄壁浸润、虫蚀干酪、厚壁伴纤维牵拉是分型线索。",
+          "reviewFocus": "继发性肺结核如何发展为肺心病？\nC 慢性纤维空洞性肺结核 → 广泛纤维化、肺血管床减少 → 肺动脉高压 → 右心负荷增加。注意题目问「后期」。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "器官病理",
+      "sourceQuestion": 40,
+      "sourceText": "卷二 · 第 40 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 40 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-040",
+      "title": "病理 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "以回肠下段最显著"
+        },
+        {
+          "key": "B",
+          "label": "多不累及肠系膜淋巴结"
+        },
+        {
+          "key": "C",
+          "label": "溃疡长轴与肠长轴垂直"
+        },
+        {
+          "key": "D",
+          "label": "易引起肠狭窄"
+        }
+      ],
+      "stems": [
+        {
+          "text": "伤寒肠道病变的特点是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　由肠淋巴组织的分布和溃疡走向判断。\n• A 选　回肠末端病变最显著。\n• B 不选　累及集合、孤立淋巴小结，也可累及肠系膜淋巴结。\n• C 不选　溃疡长轴和肠长轴平行。\n• D 不选　溃疡纵向排列，不易形成环形狭窄或由此引发梗阻。\n\n复习重点　并发症换问法时，最常见是肠出血，最严重是肠穿孔。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "感染性疾病",
+      "sourceQuestion": 40,
+      "sourceText": "卷四 · 第 40 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 40 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-124",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "小动脉纤维化"
+        },
+        {
+          "key": "B",
+          "label": "假膜性炎症"
+        },
+        {
+          "key": "C",
+          "label": "细动脉玻璃样变性"
+        },
+        {
+          "key": "D",
+          "label": "纤维蛋白样坏死"
+        }
+      ],
+      "stems": [
+        {
+          "text": "纤维素渗出后可形成的病变是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义口诀　「假的立白」（《炎症》；记假膜性炎是黏膜的纤维素性炎，串细菌性痢疾和白喉）\n\n切入点　先定位纤维蛋白渗出到表面，再看黏膜形成假膜。\n\n逐项辨析\n• A　不选　慢性损伤后胶原增加及内膜纤维化是修复或慢性血管病变。\n• B　✓ 选　黏膜坏死组织、渗出的纤维蛋白和炎细胞一起形成假膜。\n• C　不选　缓进型高血压等细动脉玻璃样变是管壁均质蛋白样增厚。\n• D　不选　纤维素样坏死发生在受损血管壁或结缔组织，和表面渗出分开。\n\n知识点串联　纤维素性炎常见黏膜、浆膜和肺。细菌性痢疾及白喉联系假膜；心包表面粗糙如绒毛，肺泡纤维素渗出联系大叶性肺炎。\n\n复习重点　本题问渗出后的表面病变，取假膜 B。",
+          "reviewFocus": "纤维素渗出后的病变\n老师说要背。B 黏膜表面形成假膜。与 D 纤维蛋白样坏死、A 纤维化分开，回到 35 题的炎症类型。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "总论与炎症",
+      "sourceQuestion": 124,
+      "sourceText": "卷二 · 第 124 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 124 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-124",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "鼠疫"
+        },
+        {
+          "key": "B",
+          "label": "蜂窝织性阑尾炎"
+        },
+        {
+          "key": "C",
+          "label": "流行性乙型脑炎"
+        },
+        {
+          "key": "D",
+          "label": "风湿性心内膜炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "属于化脓性炎的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先比较炎症类型。蜂窝织性阑尾炎是化脓性炎的典型例子。\n• B 选　阑尾发生蜂窝织炎，归入化脓性炎。\n• C 不选　流行性乙型脑炎是变质性炎，出现筛状软化灶。换成流行性脑脊髓膜炎才是化脓性炎，记“流脑流脓”。\n• D 不选　风湿病要看病变部位和阶段。关节滑膜可有浆液性炎，风湿小体属于肉芽肿，不能把风湿性心内膜炎归为本题的化脓性炎。\n\n知识点串联　肉芽肿口诀中的“风”指风湿病。“异、血、梅、麻”分别指异物、血吸虫卵、Ⅲ期梅毒、麻风。“结、结、亚、伤”依次指结核、结节病、亚急性甲状腺炎、伤寒。“巨、真、猫、免、恩”联系巨细胞性心肌炎、真菌、猫抓病、免疫反应性心肌炎、克罗恩病。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "炎症",
+      "sourceQuestion": 124,
+      "sourceText": "卷四 · 第 124 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 124 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-125",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "鼠疫"
+        },
+        {
+          "key": "B",
+          "label": "蜂窝织性阑尾炎"
+        },
+        {
+          "key": "C",
+          "label": "流行性乙型脑炎"
+        },
+        {
+          "key": "D",
+          "label": "风湿性心内膜炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "属于出血性炎的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　出血性炎的提示是“沟里的黑老鼠在出血”。\n• A 选　“沟”指钩端螺旋体病，“黑”指炭疽，“老鼠”指鼠疫，“出血”指流行性出血热，备选中取鼠疫。\n• B 不选　蜂窝织性阑尾炎归化脓性炎。\n• C 不选　乙脑归变质性炎。\n• D 不选　风湿病连到滑膜浆液性炎和风湿性肉芽肿，不能因有炎症就选作出血性炎。\n\n复习重点　把“鼠疫出血、阑尾化脓、乙脑变质”按炎症类型配对。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "炎症",
+      "sourceQuestion": 125,
+      "sourceText": "卷四 · 第 125 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 125 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-126",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "APC"
+        },
+        {
+          "key": "B",
+          "label": "KRAS"
+        },
+        {
+          "key": "C",
+          "label": "MLH1"
+        },
+        {
+          "key": "D",
+          "label": "TP53"
+        }
+      ],
+      "stems": [
+        {
+          "text": "其胚系致病变异与 Lynch综合征相关的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义口诀　「非错不可霉死了」（病理《肿瘤》；非息肉病性大肠癌→错配修复→MLH／MSH）\n\n切入点　Lynch 综合征抓胚系错配修复缺陷。\n\n逐项辨析\n• A　不选　APC 相关病典型为家族性腺瘤性息肉病，联系 Wnt／β-连环蛋白。\n• B　不选　KRAS 在部分癌中可有体细胞驱动突变，不是本组 Lynch 典型胚系基因。\n• C　✓ 选　MLH1 是错配修复基因，可因胚系致病变异引发 Lynch 综合征。\n• D　不选　TP53 的胚系变异对应第 127 题。\n细节对照　Lynch 对应 MLH1、MSH2、MSH6、PMS2 等错配修复基因，常染色体显性遗传。微卫星高度不稳定（MSI-H）或 MMR 蛋白缺失是线索，不等于已经证实是胚系变异；散发性肿瘤也可因 MLH1 启动子甲基化出现同样表现。\n\n知识点串联　Lynch 可涉及 MLH1、MSH2、MSH6、PMS2 或 EPCAM 相关机制，所致错配修复缺陷可引起微卫星不稳定。与 APC 途径相较，Lynch 不以大量腺瘤性息肉为基本表型。\n\n复习重点　Lynch→MMR／MSI，APC→Wnt，TP53→Li-Fraumeni。",
+          "reviewFocus": "胚系变异与遗传综合征\n126 C Lynch → 错配修复 → MLH1。127 D Li-Fraumeni → TP53。A APC 另联家族性腺瘤性息肉病，B KRAS 属原癌基因。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 126,
+      "sourceText": "卷二 · 第 126 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 126 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-126",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "霍奇金淋巴瘤"
+        },
+        {
+          "key": "B",
+          "label": "滤泡型淋巴瘤"
+        },
+        {
+          "key": "C",
+          "label": "Burkitt淋巴瘤"
+        },
+        {
+          "key": "D",
+          "label": "弥漫大B细胞淋巴瘤"
+        }
+      ],
+      "stems": [
+        {
+          "text": "肿瘤细胞间散在巨噬细胞存在，形成满天星图像的淋巴瘤是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干在描述镜下形态，肿瘤细胞之间散在巨噬细胞，形成满天星图像。\n• C 选　满天星图像也叫星空现象，首先联系 Burkitt 淋巴瘤。\n\n复习重点　若换成 MYC、BCL2 两项高表达并追问不良预后，切换到下一题的弥漫大 B 细胞淋巴瘤。不要把形态线索和蛋白表达混用。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "淋巴造血系统疾病",
+      "sourceQuestion": 126,
+      "sourceText": "卷四 · 第 126 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 126 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-127",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "APC"
+        },
+        {
+          "key": "B",
+          "label": "KRAS"
+        },
+        {
+          "key": "C",
+          "label": "MLH1"
+        },
+        {
+          "key": "D",
+          "label": "TP53"
+        }
+      ],
+      "stems": [
+        {
+          "text": "其胚系致病变异与 Li-Fraumeni综合征相关的是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「Li-Fraumeni 综合征（受累基因 TP53）」（病理《肿瘤》；与上题的 Lynch 对照）\n\n切入点　Li-Fraumeni 综合征抓胚系抑癌基因 TP53。\n\n逐项辨析\n• A　不选　APC 疾病偏家族性腺瘤性息肉病。\n• B　不选　KRAS 激活与多种肿瘤有关，非本题胚系综合征的典型线索。\n• C　不选　MLH1 对应上一题的错配修复缺陷。\n• D　✓ 选　TP53 是基因组损伤应答相关抑癌基因，胚系变异可增加多种早发肿瘤风险。\n细节对照　胚系 TP53 致病变异提示 Li-Fraumeni；肿瘤里检测到体细胞 TP53 变异，不等于遗传性综合征。家系线索可见年轻时发病的乳腺癌、软组织肉瘤／骨肉瘤、中枢神经系统肿瘤或肾上腺皮质癌。功能题再记 p21 阻滞细胞周期、BAX 促凋亡、GADD45 参与 DNA 损伤应答。\n\n知识点串联　课堂对照遗传综合征和常见体细胞改变。RAS 可在结直肠、胰腺、肺及膀胱癌的不同背景出现，其中不同器官可有不同 RAS 家族成员。结直肠癌风险另联腺瘤、息肉病、炎症性肠病等。\n\n复习重点　TP53 是本题遗传风险基因，和 HPV E6 所致 p53 蛋白降解分机制。",
+          "reviewFocus": "胚系变异与遗传综合征\n126 C Lynch → 错配修复 → MLH1。127 D Li-Fraumeni → TP53。A APC 另联家族性腺瘤性息肉病，B KRAS 属原癌基因。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 127,
+      "sourceText": "卷二 · 第 127 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 127 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-127",
+      "title": "病理 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "霍奇金淋巴瘤"
+        },
+        {
+          "key": "B",
+          "label": "滤泡型淋巴瘤"
+        },
+        {
+          "key": "C",
+          "label": "Burkitt淋巴瘤"
+        },
+        {
+          "key": "D",
+          "label": "弥漫大B细胞淋巴瘤"
+        }
+      ],
+      "stems": [
+        {
+          "text": "存在“双表达”（myc+BCL2高表达），预后较差的淋巴瘤是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题目已经把“双表达”写成 MYC 与 BCL2 高表达，考的是它与哪种淋巴瘤的预后相关。\n• D 选　弥漫大 B 细胞淋巴瘤出现这一双表达，提示预后较差。双打击也是需要联系的不良预后线索。\n\n复习重点　两种说法都可提示风险，本题给的具体定义是蛋白高表达，按“双表达”读。若给的是星空图像，回到第 126 题。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "淋巴造血系统疾病",
+      "sourceQuestion": 127,
+      "sourceText": "卷四 · 第 127 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 127 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-1-148",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "槟榔肝"
+        },
+        {
+          "key": "B",
+          "label": "脂肪心"
+        },
+        {
+          "key": "C",
+          "label": "黄色瘤"
+        },
+        {
+          "key": "D",
+          "label": "微小病变性肾小球病"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下属于 细胞内脂质蓄积的有",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "题干故意用“细胞内脂质蓄积”。脂肪变性的定义更窄，要求甘油三酯蓄积在非脂肪细胞的胞质。先定脂质在谁的细胞内，再看脂质成分，才能把 C 选回来。\n• A　槟榔肝是慢性肝淤血。小叶中央区淤血颜色深，周边肝细胞脂肪变颜色浅，两者交错成槟榔样。脂滴确实在肝细胞内。\n• B　脂肪心是心外膜下脂肪组织增多并向心肌间浸润，脂肪细胞夹在心肌之间。虎斑心才是心肌细胞胞质内出现脂滴，不能看见“脂肪”二字就选。\n• C　黄色瘤里巨噬细胞内蓄积胆固醇及其酯，成为泡沫细胞。它不完全符合狭义的甘油三酯蓄积，却符合本题更宽的“脂质蓄积”。\n• D　微小病变又称脂性肾病。肾小球光镜下改变轻，近端小管上皮却可有脂滴，重时可累及远端。不要只检查题目名称里写出的肾小球。",
+          "reviewFocus": "细胞内脂质蓄积｜脂肪心与虎斑心\n\n① A 槟榔肝可有肝细胞脂肪变。C 黄色瘤是巨噬细胞内胆固醇等蓄积。D 微小病变性肾小球病可见近端小管上皮内脂滴。\n\n② B 脂肪心是间质脂肪浸润，虎斑心才是心肌细胞脂肪变。先看脂质在哪个细胞、哪个部位。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞损伤与修复",
+      "sourceQuestion": 148,
+      "sourceText": "卷一 · 第 148 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 148 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-148",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "动脉粥样硬化"
+        },
+        {
+          "key": "B",
+          "label": "坏死性胰腺炎"
+        },
+        {
+          "key": "C",
+          "label": "甲状旁腺功能亢进时的肾小管"
+        },
+        {
+          "key": "D",
+          "label": "亚急性细菌性心内膜炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "营养不良性钙化多见于",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　营养不良性钙化最常见。先用“为省学费转学了”反向排除转移性钙化，胃、肾、正常血管和肺是常考部位。\n• A 选　动脉粥样硬化已有病变，不能一见“血管”就归到转移性钙化，口诀强调原本正常的血管。\n• B 选　坏死性胰腺炎已有组织坏死，归入营养不良性钙化。\n• C 不选　甲状旁腺功能亢进时的肾小管钙化，对应转移性钙化。\n• D 选　亚急性细菌性心内膜炎的病变部位归入营养不良性钙化。\n\n复习重点　先看钙化发生之前局部有没有病变，再看是不是正常组织在全身钙代谢异常时发生沉积。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "细胞适应与损伤",
+      "sourceQuestion": 148,
+      "sourceText": "卷四 · 第 148 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 148 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-1-149",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺血管痉挛致急性右心衰"
+        },
+        {
+          "key": "B",
+          "label": "肺小静脉内可见角化上皮"
+        },
+        {
+          "key": "C",
+          "label": "常并发弥散性血管内凝血"
+        },
+        {
+          "key": "D",
+          "label": "可引起体循环小血管栓塞"
+        }
+      ],
+      "stems": [
+        {
+          "text": "羊水栓塞的病理变化有",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "先顺血流找栓子，再解释为什么少量羊水成分也可引起严重后果。羊水进入破裂的子宫静脉，回到右心，随后到肺动脉及其分支。\n• B　角化鳞状上皮、胎毛、胎脂是可以找到的羊水成分。错误藏在“肺小静脉”，典型取材位置是肺小动脉和毛细血管。\n• A、C　肺血管强烈痉挛，肺循环阻力骤升，右心射血负担陡增，可发生急性右心衰。羊水成分还可激活凝血引发 DIC，并可伴严重过敏样反应。\n• D　题干只说“可”。少量细小成分可经肺微循环进入体循环小血管。这个可能性与常见栓塞部位在肺并不冲突，因此 B 错而 D 对。",
+          "reviewFocus": "羊水栓塞｜先到肺循环的哪一侧？\n\n① 羊水成分进入子宫静脉 → 右心 → 肺小动脉与毛细血管。B 把角化鳞状上皮所在的典型血管写成「肺小静脉」。\n\n② A 肺血管痉挛可导致急性右心衰，C 可并发 DIC，D 注意「可」引起体循环小血管栓塞。本卷取 ACD。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "循环与呼吸",
+      "sourceQuestion": 149,
+      "sourceText": "卷一 · 第 149 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 149 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-149",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "房颤时心房的附壁血栓"
+        },
+        {
+          "key": "B",
+          "label": "静脉延续性血栓的体部"
+        },
+        {
+          "key": "C",
+          "label": "微循环内的血栓"
+        },
+        {
+          "key": "D",
+          "label": "风湿性心内膜炎的疣状赘生物"
+        }
+      ],
+      "stems": [
+        {
+          "text": "属于混合血栓的有",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　“这一层有混球附着”把层状、混合、球状、附壁几种描述串起来。\n• A 选　房颤时心房内的附壁血栓属于混合血栓。\n• B 选　静脉延续性血栓切成头、体、尾三段，头部白色，体部混合，尾部红色。\n• C 不选　微循环里的微血栓又叫透明血栓、纤维素性血栓。\n• D 不选　风湿性心内膜炎的疣状赘生物是白色血栓，SLE 的 Libman–Sacks 心内膜炎也按白色血栓记。\n\n复习重点　看到心脏部位还要区分附壁血栓与瓣膜疣状赘生物，不能仅按部位归类。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "局部血液循环障碍",
+      "sourceQuestion": 149,
+      "sourceText": "卷四 · 第 149 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 149 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-1-150",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "常发生在幽门螺杆菌感染的基础上"
+        },
+        {
+          "key": "B",
+          "label": "瘤细胞侵入腺体上皮形成淋巴上皮病变"
+        },
+        {
+          "key": "C",
+          "label": "出现 t（11;18）提示抗生素治疗效果好"
+        },
+        {
+          "key": "D",
+          "label": "病变 发展快，常可侵犯骨髓"
+        }
+      ],
+      "stems": [
+        {
+          "text": "关于黏膜相关淋巴组织淋巴瘤的描述，正确的有",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "把胃 MALT 淋巴瘤放回结外边缘区 B 细胞淋巴瘤。先用慢性抗原刺激和惰性病程判断 A、D，再分别看 B 的形态和 C 的疗效方向。\n• A、B　胃 MALT 淋巴瘤常有长期幽门螺杆菌感染背景。瘤性淋巴细胞进入胃腺体上皮并破坏腺体，叫淋巴上皮病变。只写间质里有淋巴细胞还不够。\n• C　t(11;18) 与这类淋巴瘤有关，但提示对单纯根除 Hp 的反应较差。选项前半给对了染色体，后半把疗效方向写反。\n• D　边缘区淋巴瘤通常进展缓慢。晚期可以累及骨髓，不能由“可能累及骨髓”推出“发展快”。同属惰性的一起记小淋巴细胞、滤泡性、淋巴浆细胞淋巴瘤。",
+          "reviewFocus": "胃 MALT 淋巴瘤｜病因、镜下与易位\n\n① A 幽门螺杆菌持续刺激，B 瘤细胞侵入腺上皮形成淋巴上皮病变。C 检出 t(11;18) 常提示单纯根除幽门螺杆菌的疗效较差。D 把惰性病程写成进展快。\n\n② 接卷三 85–87。先用胃黏膜病变和免疫表型判断 MALT，再看病变范围、幽门螺杆菌与治疗反应。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "泌尿、淋巴与卵巢肿瘤",
+      "sourceQuestion": 150,
+      "sourceText": "卷一 · 第 150 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 150 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-3-150",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "系统性红斑狼疮"
+        },
+        {
+          "key": "B",
+          "label": "血吸虫病肾小球肾炎"
+        },
+        {
+          "key": "C",
+          "label": "慢性排斥反应"
+        },
+        {
+          "key": "D",
+          "label": "类风湿关节炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下疾病的发病机制涉及Ⅲ型超敏反应的有",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　题问哪些疾病机制中「涉及」免疫复合物。\n\n逐项辨析\n• A　选　SLE 的肾炎、部分血管炎等可由免疫复合物沉积触发补体与炎症，符合Ⅲ型。如果问自身抗体针对血细胞引起减少，则联系Ⅱ型。\n• B　选　血吸虫病的肾炎可因循环免疫复合物沉积而涉及Ⅲ型。慢性虫卵肉芽肿则以 T 细胞介导为主，联系Ⅳ型。\n• C　不选　课上此选项排除，慢性移植物损伤为持续免疫攻击和血管病变、间质纤维化，涉及细胞及抗体机制。超急性排斥的核心是预存针对供者抗原的抗体、补体和血栓。\n• D　选　类风湿关节炎的关节及血管炎症可涉及免疫复合物。课堂用类风湿病与风湿热的抗体交叉反应并排对照。\n\n知识点串联　Ⅰ型由 IgE 介导，例子是速发过敏反应。Ⅱ型抗体针对细胞或固定靶抗原，例子是不合血型输血和部分溶血。Ⅲ型抗原抗体复合物沉积，常涉及 SLE 与多类肾小球肾炎。Ⅳ型由 T 细胞介导，可联系结核结节与慢性虫卵结节。\n\n复习重点　本题关键词是「涉及」；用狼疮肾炎串第 151 题的免疫复合物与沉积。",
+          "reviewFocus": "Ⅲ型超敏反应｜题干问「涉及」\nA 狼疮、B 血吸虫病肾小球肾炎、D 类风湿关节炎均涉及免疫复合物。C 慢性排斥在本题不按典型Ⅲ型选。注意同一种病可以包含多种机制。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "免疫性疾病",
+      "sourceQuestion": 150,
+      "sourceText": "卷三 · 第 150 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 150 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-150",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "多位于肺周边"
+        },
+        {
+          "key": "B",
+          "label": "常见角化珠"
+        },
+        {
+          "key": "C",
+          "label": "EGFR突变常见"
+        },
+        {
+          "key": "D",
+          "label": "多见于吸烟男性"
+        }
+      ],
+      "stems": [
+        {
+          "text": "关于肺高分化腺癌的叙述，正确的有",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　题干同时给“高分化”和“腺癌”，组织学类型不能丢。\n• A 选　肺腺癌多位于肺周边。\n• B 不选　角化珠是高分化鳞癌的形态特征，选项偷换了组织类型。\n• C 选　肺腺癌常见 EGFR 突变。\n• D 不选　肺腺癌常联系女性。“男人吸烟终变小鳞”中的男性、吸烟、中央型联系小细胞癌和鳞癌。\n\n复习重点　周边型、女性、EGFR 突变与腺癌相连，角化珠要落到高分化鳞癌。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 150,
+      "sourceText": "卷四 · 第 150 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 150 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-151",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "IgA肾病"
+        },
+        {
+          "key": "B",
+          "label": "狼疮性肾炎"
+        },
+        {
+          "key": "C",
+          "label": "链球菌感染后性肾炎"
+        },
+        {
+          "key": "D",
+          "label": "肺出血性肾炎综合征"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在肾炎肾穿刺活检切片中，发现颗粒型的免疫荧光，该患者的肾脏疾病可能的类型有",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义表格　Ⅰ型抗 GBM 抗体型：线状荧光；Ⅱ型免疫复合物型：颗粒状荧光（内科《原发性肾小球疾病》；同表提取，用来分两个干扰项）\n\n切入点　颗粒形态指离散的免疫沉积，按所在部位再分病种。\n\n逐项辨析\n• A　✓ 选　IgA 肾病多见系膜 IgA 为主颗粒沉积。\n• B　✓ 选　狼疮肾炎常有多种免疫球蛋白、补体组成的颗粒样满堂亮，可按分型分布在不同部位。\n• C　✓ 选　感染后肾炎可见免疫球蛋白、C3 颗粒沉积，电镜联上皮下驼峰。\n• D　不选　肺出血–肾炎综合征的抗 GBM 抗体沿肾小球基底膜呈线状。\n| 病变 | 免疫荧光与定位 |\n| --- | --- |\n| IgA肾病 | 系膜IgA颗粒 |\n| 狼疮肾炎 | 常多组分颗粒状满堂亮 |\n| 感染后肾炎 | 粗颗粒IgG/C3，电镜可见驼峰 |\n| 抗GBM病 | 沿基底膜线性IgG |\n\n知识点串联　新月体肾炎 I 型典型线状，II 型为免疫复合物颗粒状，III 型多为 ANCA 寡免疫。微小病变的免疫荧光通常无特异沉积。与第 151 题同号的卷三题可循光镜、电镜、荧光再辨。\n\n复习重点　颗粒 ABC，线状 D，另有寡免疫作为第三类。",
+          "reviewFocus": "肾组织免疫荧光｜颗粒还是线性？\nA IgA 肾病、B 狼疮性肾炎、C 链球菌感染后肾炎均可见颗粒样沉积。D 肺出血性肾炎综合征典型为抗 GBM 抗体沿基底膜线样沉积。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "器官病理",
+      "sourceQuestion": 151,
+      "sourceText": "卷二 · 第 151 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 151 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-151",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肝细胞脂肪变性"
+        },
+        {
+          "key": "B",
+          "label": "肝细胞桥接坏死"
+        },
+        {
+          "key": "C",
+          "label": "Mallory小体形成"
+        },
+        {
+          "key": "D",
+          "label": "淋巴细胞浸润"
+        }
+      ],
+      "stems": [
+        {
+          "text": "酒精性肝病常出现的病变是",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　酒精性肝病常见病变按“灶、中、脂、马”逐字还原。\n• A 选　“脂”是肝细胞脂肪变性。\n• B 不选　“灶”是灶性坏死，选项换成了桥接坏死。\n• C 选　“马”是 Mallory 小体。回到第 30 题，它是肝细胞内中间丝聚集形成的玻璃样变。\n• D 不选　“中”指中性粒细胞浸润，选项写的是淋巴细胞。\n\n复习重点　两个干扰项分别换掉了坏死的范围和浸润细胞的种类。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 151,
+      "sourceText": "卷四 · 第 151 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 151 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-2-152",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "爆米花样细胞"
+        },
+        {
+          "key": "B",
+          "label": "双核 R-S细胞"
+        },
+        {
+          "key": "C",
+          "label": "CD20阳性"
+        },
+        {
+          "key": "D",
+          "label": "CD30阳性"
+        }
+      ],
+      "stems": [
+        {
+          "text": "结节性淋巴细胞为主型霍奇金淋巴瘤细胞特点有",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义原句　「R-S 细胞（见于经典霍奇金淋巴瘤）」（《肿瘤》；本题对照的是经典型 R-S 与 LP 细胞，不要互换）\n\n切入点　识别 NLPHL 的 LP 瘤细胞及成熟 B 细胞表型。\n\n逐项辨析\n• A　✓ 选　LP 细胞核多分叶，呈爆米花样。\n• B　不选　经典双核镜影 R–S 细胞对应经典 Hodgkin，不能替换 LP。\n• C　✓ 选　LP 常 CD20 阳性，另可见 CD19、CD79a 及 B 细胞转录程序。\n• D　不选　CD30、CD15 多提示经典 Hodgkin，LP 通常不表达或仅有例外。\n\n知识点串联　课上强调此型多 EBV 阴性、整体病程较缓，少数可转为大 B 细胞淋巴瘤。分类名称另可见结节性淋巴细胞为主型 B 细胞淋巴瘤，卷三第 152 题是经典型中的结节硬化、陷窝细胞及胶原结节。\n\n复习重点　爆米花细胞加 CD20 对 NLPHL，镜影细胞加 CD15/CD30 联经典型。\n\n\n考点索引　淋巴瘤分型｜HL、NHL、免疫表型与染色体",
+          "reviewFocus": "结节性淋巴细胞为主型霍奇金淋巴瘤\nA 爆米花样 LP 细胞、C CD20 阳性。B 双核 R-S 细胞、D CD30 阳性更指向经典型。和卷三同号题对照，别混成结节硬化型。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "器官病理",
+      "sourceQuestion": 152,
+      "sourceText": "卷二 · 第 152 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 152 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-3-152",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "多见于老年男性"
+        },
+        {
+          "key": "B",
+          "label": "陷窝细胞是特征肿瘤细胞"
+        },
+        {
+          "key": "C",
+          "label": "粗大胶原纤维束分隔淋巴结"
+        },
+        {
+          "key": "D",
+          "label": "重要的危险因素是纵隔巨大肿块"
+        }
+      ],
+      "stems": [
+        {
+          "text": "结节硬化型霍奇金淋巴瘤的特点有",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　别把结节硬化型与结节性淋巴细胞为主型混。\n\n逐项辨析\n• A　不选　结节硬化型属经典 Hodgkin 淋巴瘤，青年女性多见，常累及纵隔。\n• B　选　陷窝细胞为经典 R-S 谱系变异，固定后胞质收缩留下空隙，故名陷窝。与其他经典型共享典型 R-S 或镜影细胞。\n• C　选　粗大胶原带把淋巴结分割成大小不一的结节，解释「结节硬化」这一命名。\n• D　选　纵隔常受累，纵隔巨大肿块在课堂所讲风险分层中属不利因素。\n\n知识点串联　经典型可有 EBV 关联，各亚型检出率不同。课堂把结节硬化型的低关联与淋巴细胞减少型的较高关联并排。经典型的肿瘤细胞多 CD30 阳性、常 CD15 阳性。第二套第 152 题所问结节性淋巴细胞为主型则见 LP（爆米花）细胞，往往 CD20 阳性。\n\n复习重点　结节硬化型的线索是青年女性、纵隔病变、陷窝细胞和胶原束分隔结节。",
+          "reviewFocus": "结节硬化型霍奇金淋巴瘤\nB 陷窝细胞、C 粗大胶原纤维束分隔结节、D 纵隔巨大肿块提示不良风险。A 老年男性是干扰。对照卷二 152 的爆米花样细胞、CD20 阳性。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "淋巴造血系统疾病",
+      "sourceQuestion": 152,
+      "sourceText": "卷三 · 第 152 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 152 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-152",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "形成颗粒性固缩肾"
+        },
+        {
+          "key": "B",
+          "label": "大量肾小球发生玻璃样变"
+        },
+        {
+          "key": "C",
+          "label": "肾小管萎缩，间质纤维化"
+        },
+        {
+          "key": "D",
+          "label": "淋巴细胞和浆细胞浸润"
+        }
+      ],
+      "stems": [
+        {
+          "text": "慢性肾小球肾炎的病理变化有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　从肉眼颗粒性固缩肾，往下分肾小球、肾小管和间质三处读。\n• A 选　慢性肾小球肾炎形成继发性颗粒性固缩肾。原发性高血压对应原发性颗粒性固缩肾。\n• B 选　玻璃样变也能发生在肾小球。慢性病变引起纤维化，如同肉芽组织变瘢痕，瘢痕中的胶原可发生玻璃样变。另一路是慢性肾炎继发高血压，使细小动脉玻璃样变。两者不能漏掉前者。\n• C 选　间质纤维化、收缩，伴肾小管萎缩。\n• D 选　慢性炎症典型浸润细胞按“淋、浆”记，即淋巴细胞、浆细胞。\n\n复习重点　本题最容易漏 B。血管壁玻璃样变和结缔组织玻璃样变都可在同一慢性肾病背景下出现。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "泌尿系统疾病",
+      "sourceQuestion": 152,
+      "sourceText": "卷四 · 第 152 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 152 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-1-153",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "TG"
+        },
+        {
+          "key": "B",
+          "label": "CT"
+        },
+        {
+          "key": "C",
+          "label": "Syn"
+        },
+        {
+          "key": "D",
+          "label": "CgA"
+        }
+      ],
+      "stems": [
+        {
+          "text": "甲状腺髓样癌的免疫组织化学 染色呈阳性的有",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "先从来源推标志物。髓样癌来自滤泡旁 C 细胞，具有神经内分泌分化。把本题分成“特征分泌物”和“共同的神经内分泌标志”两层。\n• B　这里的 CT 指降钙素。C 细胞分泌降钙素，因此 CT 是四项中最能提示这一来源的标志。\n• C、D　Syn 是突触素，CgA 是嗜铬粒蛋白 A，均支持神经内分泌分化。再把 NSE 和它们归到一组，不要只选特征性的 CT。\n• A　TG 为甲状腺球蛋白，和滤泡上皮合成甲状腺激素有关。髓样癌虽然也在甲状腺，细胞来源却不同，不能因为器官相同就把 TG 选入。",
+          "reviewFocus": "甲状腺髓样癌｜CT 在这里代表什么？\n\n① 髓样癌来自甲状腺滤泡旁 C 细胞。B CT 指降钙素，C Syn、D CgA 是神经内分泌标志。A Tg 属滤泡上皮来源的标志物。\n\n② 和 93 连看。乳头状癌看毛玻璃样核，髓样癌可见间质淀粉样物质。再对照卷三 59 滤泡癌术后随访的 Tg。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "消化、内分泌与乳腺病理",
+      "sourceQuestion": 153,
+      "sourceText": "卷一 · 第 153 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 153 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-3-153",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "嗜酸性脓肿"
+        },
+        {
+          "key": "B",
+          "label": "假结核结节"
+        },
+        {
+          "key": "C",
+          "label": "异物巨细胞"
+        },
+        {
+          "key": "D",
+          "label": "Charcot-Leyden 结晶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "急性血吸虫卵结节的病理变化有",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　抓急性、嗜酸性粒细胞两个词。\n\n逐项辨析\n• A　选　急性虫卵结节以聚集的嗜酸性粒细胞形成嗜酸性脓肿为特征。普通细菌化脓以中性粒细胞为主。\n• B　不选　假结核结节属慢性阶段，围绕虫卵可见上皮样细胞与纤维化。急性较晚阶段偶有少数上皮样细胞，主导线索仍是嗜酸性粒细胞。\n• C　不选　慢性虫卵结节可有异物型巨细胞，胞核排列散乱，与第 38 题亚急性甲状腺炎的外溢胶质反应相串。\n• D　选　嗜酸性粒细胞崩解释出成分，可结晶成 Charcot–Leyden 结晶。\n\n知识点串联　嗜酸性脓肿的主要成分和普通化脓不同；对照病程，从嗜酸性粒细胞聚集到慢性肉芽肿、纤维化。\n\n复习重点　急性虫卵结节以嗜酸性粒细胞、嗜酸性脓肿及 Charcot–Leyden 结晶为线索。慢性虫卵结节可见假结核结节和异物型巨细胞。",
+          "reviewFocus": "急、慢性血吸虫卵结节\n急性抓嗜酸性粒细胞，A 嗜酸性脓肿、D Charcot–Leyden 结晶。B 假结核结节与 C 异物巨细胞归慢性。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "传染病",
+      "sourceQuestion": 153,
+      "sourceText": "卷三 · 第 153 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 153 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "pathology-four-focus-4-153",
+      "title": "病理 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "上皮样细胞"
+        },
+        {
+          "key": "B",
+          "label": "异物巨细胞"
+        },
+        {
+          "key": "C",
+          "label": "淋巴细胞"
+        },
+        {
+          "key": "D",
+          "label": "死亡的虫卵"
+        }
+      ],
+      "stems": [
+        {
+          "text": "慢性血吸虫卵结节含有的成分是",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　限定慢性血吸虫卵结节，按“淋、成、类、异”看结节周围，再回头看中央虫卵。\n• A 选　“类”指类上皮细胞，也叫上皮样细胞。\n• B 选　“异”是异物巨细胞。\n• C 选　“淋”是淋巴细胞。口诀中的“成”是成纤维细胞。\n• D 选　慢性阶段虫卵内的毛蚴已经死亡，故死亡的虫卵也选。\n\n复习重点　题目问含有哪些成分，除了围绕虫卵的细胞，还要看虫卵本身所处的阶段。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "感染性疾病",
+      "sourceQuestion": 153,
+      "sourceText": "卷四 · 第 153 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 153 题",
+      "answerSourceLabel": "笔记答案"
+    }
+  ],
+  "pages": [],
+  "topics": [
+    "全部",
+    "四套卷重点"
+  ]
+}

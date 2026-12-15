@@ -56,3 +56,11 @@
   .test-text-options { margin-inline-start: 0; }
   .test-text-options .labeled-option { min-height: 44px; }
 }
+
+.question-study-notes .review-focus { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid #d6e1ef; }
+.question-study-notes .review-focus h3 { color: #96580b; }
+.focus-source-note { padding: 16px; font-size: 13px; line-height: 1.75; color: #607089; }
+.focus-source-note strong { color: #23334c; }
+.focus-source-note p { margin: 6px 0 0; }
+.focus-panel .evidence-title > div { flex: 1; }
+@media (min-width: 1031px) { .focus-panel .mobile-panel-close { display: none; } }

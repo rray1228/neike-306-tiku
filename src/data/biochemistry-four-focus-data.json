@@ -1,0 +1,2560 @@
+{
+  "groups": [
+    {
+      "id": "biochemistry-four-focus-1-017",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "一级结构与 PrPC 完全相同"
+        },
+        {
+          "key": "B",
+          "label": "二级结构以 α-螺旋为主"
+        },
+        {
+          "key": "C",
+          "label": "对蛋白酶 敏感"
+        },
+        {
+          "key": "D",
+          "label": "为含核酸的传染性蛋白质颗粒"
+        }
+      ],
+      "stems": [
+        {
+          "text": "PrPC 为正常细胞型朊病毒蛋白，PrPSc 为致病型朊病毒蛋白，PrPSc 的特点是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "题干给的是同一朊病毒蛋白的正常构象和致病构象。先判断改变发生在哪一级结构，再看传染性是否需要核酸。\n• A、B　一级结构看氨基酸的排列顺序。本题的转构象过程中，序列不变，改变的是折叠方式。正常型富含 α 螺旋，致病型 α 螺旋减少、β 折叠增多，B 把方向写反。\n• C、D　异常折叠后较难被蛋白酶消化，不能选“敏感”。朊病毒是具有传染性的蛋白质颗粒，D 多了“含核酸”。",
+          "reviewFocus": "朊蛋白｜一级结构与空间构象\n本题比较同一序列的两种构象。A 氨基酸序列相同，致病型 PrPSc 的 β 折叠比例增高，对蛋白酶相对耐受。B、C 把方向写反，D 错在「含核酸」。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质、酶与维生素",
+      "sourceQuestion": 17,
+      "sourceText": "卷一 · 第 17 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 17 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-017",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "溶液黏度增加"
+        },
+        {
+          "key": "B",
+          "label": "多聚核苷酸链变为单核苷酸"
+        },
+        {
+          "key": "C",
+          "label": "最大光吸收峰波长发生转移"
+        },
+        {
+          "key": "D",
+          "label": "260nm 波长处的吸光度增高"
+        }
+      ],
+      "stems": [
+        {
+          "text": "DNA 受热变性时出现的现象是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　热变性打散双螺旋，观察黏度和 260 nm 吸光度。\n讲义原文　「增色效应（260nm 处紫外吸光度增加）」。\n\n逐项辨析\n• A　不选　长双链解开后黏度下降。\n• B　不选　断开的是链间氢键、破坏碱基堆积，磷酸二酯键主链仍在。\n• C　不选　仍读 260 nm，峰位不是这道题变化的量。\n• D　选　碱基暴露、堆积减弱，A₂₆₀ 增高，这叫增色效应。\n\n\n知识点串联　复性可使 A₂₆₀ 回落。测变性看 260 nm 吸光变化，测核酸纯度则常看 A₂₆₀/A₂₈₀。\n\n复习重点　能解释增色效应、复性条件和 Tm 随 GC 组成变化。",
+          "reviewFocus": "DNA 热变性｜260 nm 到底变什么？\nD 260 nm 处吸光度增加，增色效应。C 峰值波长不随之移动。A 黏度降低，B 双链分开不等于磷酸二酯键水解成单核苷酸。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "核酸结构与功能",
+      "sourceQuestion": 17,
+      "sourceText": "卷三 · 第 17 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 17 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-017",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "5.8S rRNA"
+        },
+        {
+          "key": "B",
+          "label": "16S rRNA"
+        },
+        {
+          "key": "C",
+          "label": "18S rRNA"
+        },
+        {
+          "key": "D",
+          "label": "23S rRNA"
+        }
+      ],
+      "stems": [
+        {
+          "text": "组成原核生物核糖体大亚基的是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　先分原核、真核，再分大小亚基。\n• D 选　原核大亚基有 23S 和 5S rRNA，选项给出的是 23S。\n| 核糖体 | 大亚基 rRNA | 小亚基 rRNA |\n| --- | --- | --- |\n| 原核 | 23S、5S | 16S |\n| 真核 | 28S、5.8S、5S | 18S |\n\n知识点串联　大亚基中数值最大的 rRNA 承担转肽酶活性，原核看 23S，真核看 28S。这是 RNA 本身发挥催化作用的典型核酶。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质、核酸与酶",
+      "sourceQuestion": 17,
+      "sourceText": "卷四 · 第 17 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 17 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-018",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "维生素 B1"
+        },
+        {
+          "key": "B",
+          "label": "维生素 B6"
+        },
+        {
+          "key": "C",
+          "label": "维生素 B12"
+        },
+        {
+          "key": "D",
+          "label": "叶酸"
+        }
+      ],
+      "stems": [
+        {
+          "text": "高同型半胱氨酸血症是心血管疾病的危险因子，与之关系不密切的维生素缺乏是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「叶酸缺乏→FH₄ 绝对缺乏→同型半胱氨酸不能变成甲硫氨酸」（生化带导图 PDF 62；对应同型半胱氨酸的再甲基化）\n\n切入点　同型半胱氨酸有再甲基化和转硫两条去路，题问关系不密切者。\n\n逐项辨析\n• A　✓ 所选　B₁ 转成 TPP，参与丙酮酸等 α-酮酸脱羧与转酮基，不是两条路线的主要辅因子。\n• B　不选　B₆ 的 PLP 供胱硫醚 β 合酶等使用。同型半胱氨酸经胱硫醚转为半胱氨酸，缺 B₆ 可堵住转硫。\n• C　不选　含钴维生素 B₁₂ 帮助甲硫氨酸合酶把甲基交给同型半胱氨酸。\n• D　不选　5-甲基四氢叶酸提供再甲基化所需甲基，叶酸不足时同型半胱氨酸可积聚。\n\n知识点串联　甲硫氨酸成 SAM，供甲基给肌酸、胆碱、肉碱和儿茶酚胺相关合成反应，生成 SAH，再产生同型半胱氨酸。B₆ 还串转氨、脱羧、ALA 合酶与糖原磷酸化酶。缺 B₆ 可因血红素合成受限而出现小细胞低色素性贫血；异烟肼相关周围神经症状也联 B₆。B₁ 缺乏的湿性脚气病可高排量心衰，与动静脉瘘、贫血、甲亢等同类鉴别。\n\n复习重点　B₁ 管 TPP，B₆ 管转硫，叶酸和 B₁₂ 管再甲基化。\n\n\n考点索引　高同型半胱氨酸血症｜维生素 B₆、B₁₂ 与叶酸",
+          "reviewFocus": "同型半胱氨酸与维生素\n问「关系不密切」。再甲基化把 C、D 的 B₁₂ 和叶酸配对，转硫途径看 B 的 B₆，剩下 A 的 B₁。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "代谢",
+      "sourceQuestion": 18,
+      "sourceText": "卷二 · 第 18 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 18 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-018",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "连接酶与底物的桥梁"
+        },
+        {
+          "key": "B",
+          "label": "中和电荷以降低静电斥力"
+        },
+        {
+          "key": "C",
+          "label": "传递质子或一些基团"
+        },
+        {
+          "key": "D",
+          "label": "作为酶活性中心的催化基团"
+        }
+      ],
+      "stems": [
+        {
+          "text": "金属辅因子的作用不包括",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　金属辅因子在活性中心内可帮助结合、催化，在活性中心外还可稳定酶的结构。\n• A 不选　作桥梁，把酶和底物联系起来。\n• B 不选　中和电荷，降低静电斥力，使两者容易结合。\n• C 选　本题把传氢或传递基团归给 B 族维生素衍生的辅酶，故为除外项。\n• D 不选　可参与活性中心的催化。\n| 传递内容 | 辅酶 | 维生素来源 |\n| --- | --- | --- |\n| 氢 | NAD⁺、NADP⁺ | 维生素 PP |\n| 氢 | FAD、FMN | 维生素 B₂ |\n| 一碳单位，如甲基 | 四氢叶酸 | 叶酸 |\n\n复习重点　催化和稳定结构看金属离子，传氢和携带一碳单位看相应的有机辅酶。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质、核酸与酶",
+      "sourceQuestion": 18,
+      "sourceText": "卷四 · 第 18 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 18 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-019",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肾上腺素"
+        },
+        {
+          "key": "B",
+          "label": "前列腺素 E2"
+        },
+        {
+          "key": "C",
+          "label": "胰高血糖素"
+        },
+        {
+          "key": "D",
+          "label": "cAMP依赖蛋白激酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "能降低激素敏感性甘油三酯脂肪酶活性的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「激素敏感性脂肪酶 HSL 名字无“磷酸化”，其磷酸化后为激活状态」（生化带导图 PDF 44）\n\n切入点　题问降低 HSL 活性，先认抗脂解信号。\n\n逐项辨析\n• A　不选　肾上腺素可经受体升 cAMP，激活 PKA，推动脂解。\n• B　✓ 选　课堂把 PGE₂ 与胰岛素同归抗脂解。脂肪组织中 PGE₂ 可经抑制性信号降低 cAMP，减少 HSL 活化。\n• C　不选　按本题生化课归类，胰高血糖素方向是动员能源，和抗脂解相反；实际人体脂肪组织反应随环境和组织而变。\n• D　不选　PKA 是 cAMP 依赖性蛋白激酶，磷酸化 HSL 后促其活化，正好反向。\n\n知识点串联　脂解按 TAG→DAG→MAG 顺序，HSL 的重要靶是第二步 DAG 水解。甘油可进肝糖异生；偶数链脂肪酸β氧化所得乙酰 CoA 本身不能净生糖，却能激活丙酮酸羧化酶并提供能量。\n\n复习重点　HSL 是磷酸化可活化的常考例子，胰岛素和 PGE₂ 在题中取抗脂解方向。",
+          "reviewFocus": "HSL 活性升降怎么判断？\n\n① 先判断是否促进脂肪动员。按本卷，A 肾上腺素、C 胰高血糖素促脂解，D 是下游 PKA。B 前列腺素 E₂ 与胰岛素放在抗脂解一侧。\n\n② 题干若把「降低」换成「激活」，从 cAMP → PKA → HSL 磷酸化回推。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "代谢",
+      "sourceQuestion": 19,
+      "sourceText": "卷二 · 第 19 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 19 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-019",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "葡萄糖激酶"
+        },
+        {
+          "key": "B",
+          "label": "磷酸果糖激酶-1"
+        },
+        {
+          "key": "C",
+          "label": "丙酮酸羧化酶"
+        },
+        {
+          "key": "D",
+          "label": "柠檬酸合酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "肌肉组织中，糖酵解的关键酶是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　组织限定为肌肉，锁定糖酵解三个不可逆步骤。\n讲义原文　「己糖激酶（肝为Ⅳ型同工酶葡萄糖激酶）、磷酸果糖激酶-1、丙酮酸激酶」。\n\n逐项辨析\n• A　不选　葡萄糖激酶主要联肝和胰岛 β 细胞，肌肉入口多由己糖激酶催化。\n• B　选　PFK-1 催化果糖-6-磷酸生成果糖-1,6-二磷酸。\n• C　不选　丙酮酸羧化酶补草酰乙酸，联糖异生和补充反应。\n• D　不选　柠檬酸合酶把乙酰 CoA 与草酰乙酸合成柠檬酸，属 TCA。\n\n\n知识点串联　三个控制点为己糖激酶／葡萄糖激酶、PFK-1、丙酮酸激酶。肌肉和肝的第一步用酶有别。\n\n复习重点　糖酵解三处不可逆反应由己糖激酶（或葡萄糖激酶）、PFK-1 和丙酮酸激酶催化。骨骼肌主要通过己糖激酶磷酸化葡萄糖。",
+          "reviewFocus": "肌肉糖酵解的关键酶\n\n① 题眼「肌肉」。己糖激酶、B 磷酸果糖激酶-1、丙酮酸激酶。A 葡萄糖激酶联肝，C 丙酮酸羧化酶联糖异生，D 柠檬酸合酶联三羧酸循环。\n\n② 老师点名回看 《狂背》关键酶大串讲表，已背过也要重看。遮住酶名，按代谢途径、组织、限速步骤反查。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "糖代谢",
+      "sourceQuestion": 19,
+      "sourceText": "卷三 · 第 19 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 19 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-019",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "G-6-PD"
+        },
+        {
+          "key": "B",
+          "label": "苹果酸脱氢酶"
+        },
+        {
+          "key": "C",
+          "label": "丙酮酸脱氢酶复合体"
+        },
+        {
+          "key": "D",
+          "label": "6-磷酸葡萄糖酸脱氢酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以NADP+作为辅酶，参与氧化脱羧的酶是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　两个条件缺一不可。用 NADP⁺ 作辅酶，还要发生氧化脱羧，即既脱氢又脱 CO₂。\n• A 不选　G-6-PD 是磷酸戊糖途径的关键酶，生成 NADPH，但这一步只脱氢。\n• B 不选　三羧酸循环最后一步“苹果落在草丛中”，苹果酸变草酰乙酸，用 NAD⁺、生成 NADH，不脱羧。\n• C 不选　丙酮酸脱氢酶复合体能氧化脱羧。相关辅因子有 FAD、Mg²⁺、硫辛酸、TPP、NAD⁺、CoA，其中没有 NADP⁺。\n• D 选　名称比 A 多一个“酸”字。6-磷酸葡萄糖酸脱氢酶既生成 NADPH 又释放 CO₂。\n\n知识点串联　苹果酸酶与苹果酸脱氢酶分开。柠檬酸－丙酮酸循环中的苹果酸酶也能氧化脱羧、产生 NADPH。该循环把线粒体乙酰基转到胞质，供脂肪酸和胆固醇合成，两者都要用 NADPH。\n\n复习重点　磷酸戊糖途径是 NADPH 的主要来源，柠檬酸－丙酮酸循环提供少量。对应《狂背》氧化脱羧汇总。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "糖代谢",
+      "sourceQuestion": 19,
+      "sourceText": "卷四 · 第 19 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 19 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-020",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "寡霉素"
+        },
+        {
+          "key": "B",
+          "label": "鱼藤酮"
+        },
+        {
+          "key": "C",
+          "label": "抗霉素 A"
+        },
+        {
+          "key": "D",
+          "label": "二硝基苯酚"
+        }
+      ],
+      "stems": [
+        {
+          "text": "能在线粒体内膜自由移动，消除质子的电化学梯度的是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「氧利用继续但磷酸化停止」（生化带导图 PDF 25；用来区别解偶联和呼吸链抑制）\n\n切入点　要找使 H⁺ 绕开 ATP 合酶回流的解偶联剂。\n\n逐项辨析\n• A　不选　寡霉素阻 ATP 合酶 F₀ 的质子通道，质子回流受限。\n• B　不选　鱼藤酮作用复合体Ⅰ，阻电子传递。\n• C　不选　抗霉素 A 作用复合体Ⅲ，阻电子传递。\n• D　✓ 选　二硝基苯酚作为质子载体，携 H⁺ 跨内膜回基质，梯度消散而 ATP 合成减少。\n\n知识点串联　复合体Ⅰ、Ⅲ、Ⅳ泵 H⁺，Ⅱ不泵。末端细胞色素氧化酶把电子交给 O₂，可串 CO、氰化物等末端抑制。UCP 蛋白也能使 H⁺ 旁路回流，棕色脂肪 UCP1 将更多能量以热释放，脂肪酸可调节这一过程。\n\n复习重点　抑电子传递、封 ATP 合酶、耗散梯度是三个位置。",
+          "reviewFocus": "质子梯度消失和呼吸链受阻\nD 二硝基苯酚是解偶联剂，梯度被耗散。A 寡霉素阻 ATP 合酶，B 鱼藤酮、C 抗霉素 A 分别联系复合体Ⅰ、Ⅲ。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "代谢",
+      "sourceQuestion": 20,
+      "sourceText": "卷二 · 第 20 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 20 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-020",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "磷脂酸"
+        },
+        {
+          "key": "B",
+          "label": "卵磷脂"
+        },
+        {
+          "key": "C",
+          "label": "磷脂酰肌醇"
+        },
+        {
+          "key": "D",
+          "label": "神经鞘磷脂"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以CDP-甘油二酯为中间产物合成的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　认准中间产物是 CDP-甘油二酯，还是甘油二酯。\n• A 不选　磷脂酸在分支之前。\n• B 不选　卵磷脂与脑磷脂、甘油三酯一起归入甘油二酯途径。\n• C 选　“心、丝、肌”串起心磷脂、磷脂酰丝氨酸和磷脂酰肌醇，本题按 CDP-甘油二酯这一组取磷脂酰肌醇。\n• D 不选　神经鞘磷脂的骨架不属于甘油骨架。\n换个问法　若题干换成含胆碱的磷脂，卵磷脂即磷脂酰胆碱，神经鞘磷脂也含胆碱。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "脂质代谢",
+      "sourceQuestion": 20,
+      "sourceText": "卷四 · 第 20 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 20 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-021",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "2,3-二磷酸甘油酸"
+        },
+        {
+          "key": "B",
+          "label": "二磷酸胞苷"
+        },
+        {
+          "key": "C",
+          "label": "乙酰CoA"
+        },
+        {
+          "key": "D",
+          "label": "磷酸肌酸"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列物质中，不属于高能化合物的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　辨是哪种键以及可否把磷酸基或酰基转给受体。\n讲义原文　「2,3-二磷酸甘油酸、果糖-1,6-二磷酸、三磷酸肌醇等不是高能化合物」。\n\n逐项辨析\n• A　选　2,3-BPG 缺少 1,3-BPG 的酰基磷酸键，主要调 Hb 放氧。\n• B　不选　CDP 含磷酸酐键，若换 CMP 则没有该键。\n• C　不选　乙酰 CoA 有高能硫酯键。\n• D　不选　磷酸肌酸可经肌酸激酶把磷酸基转给 ADP，肌酸本身不具备。\n鉴别对照\n| 本卷选项 | 键型 |\n| --- | --- |\n| A．2,3-二磷酸甘油酸 | 两个普通磷酸酯键 |\n| B．二磷酸胞苷（CDP） | 含高能磷酸酐键 |\n| C．乙酰 CoA | 高能硫酯键 |\n| D．磷酸肌酸 | 可把高能磷酸基团转移给 ADP |\n\n\n知识点串联　1,3-BPG 经磷酸甘油酸激酶直接生成 ATP。2,3-BPG 经红细胞旁路生成，对 Hb 的作用和这一步底物水平磷酸化分开。\n\n复习重点　比较 2,3-BPG 对氧解离曲线与 1,3-BPG 的底物水平磷酸化。",
+          "reviewFocus": "高能化合物｜数字与前缀\nA 2,3-二磷酸甘油酸 与可参与底物水平磷酸化的 1,3-二磷酸甘油酸对照。再看 CDP 与 CMP、乙酰 CoA 的硫酯键、磷酸肌酸与肌酸。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "生物氧化",
+      "sourceQuestion": 21,
+      "sourceText": "卷三 · 第 21 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 21 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-021",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "NADH"
+        },
+        {
+          "key": "B",
+          "label": "草酰乙酸"
+        },
+        {
+          "key": "C",
+          "label": "脂肪酰CoA"
+        },
+        {
+          "key": "D",
+          "label": "乙酰乙酸"
+        }
+      ],
+      "stems": [
+        {
+          "text": "能自由通过线粒体内膜的物质是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　问的是能否自由通过线粒体内膜。名称带“酰”的备选物中，单独认出酮体。\n• A 不选　NADH 本身不能自由通过，要靠穿梭系统传递还原当量。\n• B、C 不选　草酰乙酸、脂肪酰 CoA 均不能自由通过。\n• D 选　乙酰乙酸虽也有“酰”字，却是小分子的酮体，本题取它。\n\n复习重点　脑和骨骼肌用 α-磷酸甘油穿梭，联系磷酸二羟丙酮。肾、心、肝用苹果酸－天冬氨酸穿梭。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "生物氧化",
+      "sourceQuestion": 21,
+      "sourceText": "卷四 · 第 21 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 21 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-022",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "甘油-3-磷酸途径"
+        },
+        {
+          "key": "B",
+          "label": "单酰甘油途径"
+        },
+        {
+          "key": "C",
+          "label": "HMG-CoA 途径"
+        },
+        {
+          "key": "D",
+          "label": "肉碱穿梭途径"
+        }
+      ],
+      "stems": [
+        {
+          "text": "小肠黏膜细胞合成 甘油三酯主要经",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "先按组织选合成途径。小肠黏膜细胞接收的是食物脂肪消化后的单酰甘油和脂肪酸，能直接利用现成的单酰甘油重新合成三酰甘油。\n• B　胆盐与脂类消化产物、脂溶性维生素形成混合微胶粒，帮助通过静水层。进入上皮后，单酰甘油再酰化，生成三酰甘油。胆盐随后参与肠肝循环。\n• A　肝和脂肪组织主要走甘油-3-磷酸→磷脂酸→甘油二酯→三酰甘油。选项没写“甘油二酯途径”，仍要认出其起点甘油-3-磷酸。\n• C、D　HMG-CoA 联系胆固醇和酮体代谢，肉碱穿梭联系长链脂酰基进入线粒体氧化。都不是这里重新装配脂肪的主路。",
+          "reviewFocus": "小肠黏膜合成甘油三酯走哪条路？\n\n① B 单酰甘油途径。单酰甘油接受脂酰 CoA 提供的脂酰基 → 二酰甘油 → 甘油三酯。已有甘油骨架，仍需活化的脂肪酸。\n\n② A 甘油-3-磷酸途径多联肝与脂肪组织。C HMG-CoA 联胆固醇或酮体合成，D 肉碱穿梭联长链脂肪酸氧化。可接卷三 121。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "物质与能量代谢",
+      "sourceQuestion": 22,
+      "sourceText": "卷一 · 第 22 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 22 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-022",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "核糖核苷酸还原酶"
+        },
+        {
+          "key": "B",
+          "label": "二氢叶酸还原酶"
+        },
+        {
+          "key": "C",
+          "label": "HGPRT"
+        },
+        {
+          "key": "D",
+          "label": "氨基甲酰磷酸合成酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "阿糖胞苷作为抗肿瘤药的机制是干扰核苷酸合成的",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义图示　阿糖胞苷抑制 CDP→dCDP（生化带导图 PDF 80–81；针对题目问的核苷酸合成，临床药理另见下方）\n\n切入点　题干限定「干扰核苷酸合成」，课堂按二磷酸水平的核糖核苷酸还原取 A。\n\n逐项辨析\n• A　✓ 选　课堂由 CDP→dCDP 对应核糖核苷酸还原酶。这是本题所考的反应，不等于药物的主要临床机制。\n• B　不选　DHFR 联系甲氨蝶呤，经影响四氢叶酸再生影响一碳单位反应。\n• C　不选　HGPRT 回收次黄嘌呤、鸟嘌呤，缺陷联系 Lesch–Nyhan 综合征。\n• D　不选　CPS II 用谷氨酰胺作氮源启动胞质嘧啶合成，和线粒体用游离氨的 CPS I 分开。\n补充辨析　讲义第6页表列“阿糖胞苷→CDP还原酶→影响dCDP”。答题时先确认问的是核苷酸供给、DNA延伸，还是药物总体作用。\n\n知识点串联　5-FU 相应代谢物抑胸苷酸合酶，甲氨蝶呤抑 DHFR，两者都可联系 dUMP→dTMP。别嘌醇抑黄嘌呤氧化酶；氮杂丝氨酸可对照需要谷氨酰胺的 PRPP 酰胺转移酶、GMP 合成酶、CPS II、CTP 合成酶等反应。药理学主机制另看阿糖胞苷转成 ara-CTP 后抑制 DNA 聚合酶并妨碍 DNA 链延伸。\n\n复习重点　本卷取 A；若单问临床药理主机制，答 ara-CTP 干扰 DNA 合成。",
+          "reviewFocus": "核苷酸抗代谢物分别卡在哪一步？\n\n① 阿糖胞苷在本卷按 CDP → dCDP 对应 A 核糖核苷酸还原酶。限定在这道讲义配对题，勿把它当作药理主机制。\n\n② 再看「氟蝶」与 dUMP → dTMP。5-FU 的活性代谢物抑制胸苷酸合酶，甲氨蝶呤对应 B 二氢叶酸还原酶，影响四氢叶酸再生。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "代谢",
+      "sourceQuestion": 22,
+      "sourceText": "卷二 · 第 22 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 22 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-022",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "L-谷氨酸脱氢酶"
+        },
+        {
+          "key": "B",
+          "label": "谷丙转氨酶"
+        },
+        {
+          "key": "C",
+          "label": "谷氨酰胺酶"
+        },
+        {
+          "key": "D",
+          "label": "腺苷酸脱氨酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "肝脏进行联合脱氨基时，催化游离氨生成的酶是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题目找肝联合脱氨中真正释放游离氨的一步。\n讲义原文　「肝、肾、脑的联合脱氨基=转氨基+L-谷氨酸脱氢（氧化脱氨基）」。\n\n逐项辨析\n• A　选　L-谷氨酸脱氢酶使谷氨酸氧化脱氨，产 α-酮戊二酸和氨。\n• B　不选　ALT 转移氨基形成谷氨酸，转氨基阶段不释放游离氨。\n• C　不选　谷氨酰胺酶可使谷氨酰胺水解放氨，课堂联肾小管排酸。\n• D　不选　AMP 脱氨酶联骨骼肌嘌呤核苷酸循环。\n\n\n知识点串联　肝、肾、脑的教学主线为转氨接谷氨酸脱氢。肌群可串腺苷酸代琥珀酸合成、裂解及 AMP 脱氨；前者把氨基交给谷氨酸，后者用 AMP 放氨。\n\n复习重点　肝由谷氨酸脱氢酶放出 NH₃，肌肉另联嘌呤核苷酸循环。",
+          "reviewFocus": "联合脱氨基｜哪一步真正放出氨？\n\n① 肝内 B 转氨酶先转移氨基，A L-谷氨酸脱氢酶氧化脱氨放出游离氨。C 谷氨酰胺酶联肾小管，D 腺苷酸脱氨酶联肌肉嘌呤核苷酸循环。\n\n② 把氨基酸画出来再分三路。转氨基不产生游离氨，脱氨基放出氨，脱羧基形成相应胺类。谷氨酸脱羧得 GABA，半胱氨酸经氧化和脱羧等转为牛磺酸。\n\n③ 磷酸吡哆醛（维生素 B₆）对照转氨酶、氨基酸脱羧酶、糖原磷酸化酶、ALA 合酶。谷氨酸脱氢酶可用 NAD⁺ 或 NADP⁺。肌肉再背腺苷酸代琥珀酸合成酶、裂解酶和 AMP 脱氨酶。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "氨基酸代谢",
+      "sourceQuestion": 22,
+      "sourceText": "卷三 · 第 22 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 22 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-022",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "精氨酸酶"
+        },
+        {
+          "key": "B",
+          "label": "鸟氨酸氨基甲酰转移酶"
+        },
+        {
+          "key": "C",
+          "label": "精氨酸代琥珀酸合成酶"
+        },
+        {
+          "key": "D",
+          "label": "精氨酸代琥珀酸裂解酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在鸟氨酸循环中，直接生成尿素的酶是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　沿鸟氨酸循环找直接生成尿素的最后一步。\n• B 不选　在线粒体内，氨基甲酰磷酸与鸟氨酸生成瓜氨酸，瓜氨酸再进入胞质。\n• C 不选　瓜氨酸与天冬氨酸合成精氨酸代琥珀酸。\n• D 不选　裂解精氨酸代琥珀酸得到精氨酸，还差一步。\n• A 选　精氨酸经精氨酸酶作用才直接生成尿素。\n\n复习重点　把“生成精氨酸的酶”和“以精氨酸为底物的酶”分开，后者才直接生成尿素。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "氨基酸代谢",
+      "sourceQuestion": 22,
+      "sourceText": "卷四 · 第 22 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 22 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-023",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "乳酸和甘油"
+        },
+        {
+          "key": "B",
+          "label": "氨基酸"
+        },
+        {
+          "key": "C",
+          "label": "脂肪酸"
+        },
+        {
+          "key": "D",
+          "label": "酮体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "长期饥饿时，肝糖异生的主要原料为",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「甘油：步骤和耗能最少」（生化带导图 PDF 17；这是讲义在糖异生原料一栏的提示）\n\n切入点　题眼是长期饥饿和肝，蛋白保留之后原料构成改变。\n\n逐项辨析\n• A　✓ 选　乳酸→丙酮酸，甘油→甘油-3-磷酸→磷酸二羟丙酮，均可入糖异生。\n• B　不选　短期饥饿时肌蛋白提供丙氨酸等生糖氨基酸；长期适应后减少蛋白分解，本题不选为主要组。\n• C　不选　偶数链脂肪酸产乙酰 CoA，无法净产糖。奇数链末端丙酰 CoA 可转琥珀酰 CoA，是另一个条件。\n• D　不选　酮体给长期饥饿的脑供能，本卷不把乙酰乙酸、β-羟丁酸或丙酮列为糖异生原料。\n\n知识点串联　乳酸、甘油、丙酮酸、生糖氨基酸和丙酰 CoA 可串生糖，亮氨酸、赖氨酸纯生酮。长期饥饿时肾糖异生也增强，谷氨酰胺代谢伴产氨、排酸保碱；营养不良导致尿素生成减少，又和第 139 题肾内髓梯度相联。\n\n复习重点　长期饥饿的肝取乳酸和甘油；肾另联谷氨酰胺与排氨。",
+          "reviewFocus": "长期饥饿与短期饥饿，为什么原料会变？\n\n① 生化先读时间。短期肌蛋白分解，B 氨基酸贡献较大。长期节约蛋白，氨基酸来源减少，本题转向 A 乳酸和甘油。C 脂肪酸与脂解放出的甘油要区分。\n\n② 生理换问法 ① 蛋白质呼吸商约 0.8，脂肪约 0.7，按题干给的主要供能物质判断。② 低蛋白摄入 → 尿素生成少 → 内髓高渗梯度受损 → 尿浓缩能力下降，接 139 B。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "代谢",
+      "sourceQuestion": 23,
+      "sourceText": "卷二 · 第 23 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 23 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-023",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "胆汁酸合成代谢增加"
+        },
+        {
+          "key": "B",
+          "label": "蛋白质分解代谢增加"
+        },
+        {
+          "key": "C",
+          "label": "嘌呤核苷酸分解代谢增加"
+        },
+        {
+          "key": "D",
+          "label": "嘧啶核苷酸分解代谢增加"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列代谢异常可引起血尿酸含量增高",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　从终产物尿酸反推核苷酸类别，再联系降尿酸药物。\n• C 选　嘌呤核苷酸分解代谢增加，尿酸生成随之增多。这里区分嘌呤与 D 项的嘧啶。\n\n知识点串联　“尿是黄的，尿是酸的”把黄嘌呤氧化酶与尿酸连起来。别嘌醇抑制黄嘌呤氧化酶，减少尿酸生成，可用于痛风。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "核苷酸代谢",
+      "sourceQuestion": 23,
+      "sourceText": "卷四 · 第 23 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 23 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-024",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "是嘌呤核苷酸从头合成的关键酶"
+        },
+        {
+          "key": "B",
+          "label": "以谷氨酰胺为酰胺基供体"
+        },
+        {
+          "key": "C",
+          "label": "分布于 胞质溶胶"
+        },
+        {
+          "key": "D",
+          "label": "可被 ATP、GTP 反馈抑制"
+        }
+      ],
+      "stems": [
+        {
+          "text": "磷酸核糖酰胺转移酶的特点不包括",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "题干选“不包括”。先把嘌呤从头合成的共同通路和 IMP 以后的两条分支画开。D 把分支上的能量供应和共同通路的反馈抑制混到了一起。\n• A、B、C　胞质溶胶中，PRPP 酰胺转移酶以谷氨酰胺提供酰胺氮，把 PRPP 转为磷酸核糖胺 PRA，是嘌呤从头合成的关键酶。\n• D　按本题记反馈抑制物 IMP、AMP、GMP。分支交叉供能则是合成 AMP 用 GTP，合成 GMP 用 ATP，不能把两种三磷酸核苷写成这里的反馈抑制物。\n• 从谷氨酰胺串联　氮杂丝氨酸影响 PRPP 酰胺转移酶、GMP 合成酶、CPSⅡ和 CTP 合成酶所催化的反应。",
+          "reviewFocus": "嘌呤从头合成｜反馈抑制与交叉供能\n\n① 磷酸核糖酰胺转移酶位于胞质，以谷氨酰胺提供酰胺氮。题问「不包括」，D 把反馈抑制物写成 ATP、GTP。\n\n② IMP、AMP、GMP 参与反馈抑制。分支供能另记，IMP 合成 AMP 消耗 GTP，合成 GMP 消耗 ATP。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "氨基酸、核苷酸与血红素代谢",
+      "sourceQuestion": 24,
+      "sourceText": "卷一 · 第 24 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 24 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-024",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "Dna A蛋白"
+        },
+        {
+          "key": "B",
+          "label": "Dna B蛋白"
+        },
+        {
+          "key": "C",
+          "label": "Dna C蛋白"
+        },
+        {
+          "key": "D",
+          "label": "富含 AT的重复序列"
+        }
+      ],
+      "stems": [
+        {
+          "text": "DNA复制过程中形成的起始复合物（引发体）不包括的成分是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「DnaB、DnaC、DnaG（引物酶）和复制起点组成起始复合物（引发体）」（生化带导图 PDF 135）\n\n切入点　题面把「起始复合物」与「引发体」合称，按课堂区分识别 oriC 和装好解旋酶后合成引物。\n\n逐项辨析\n• A　✓ 所选　DnaA 最早识别并打开起点；课堂把它排除在题说的引发体之外。\n• B　不选　DnaB 是解旋酶，解开双链。\n• C　不选　DnaC 帮助把 DnaB 装到起点，之后释放。\n• D　不选　oriC 的富 AT 区容易打开，本卷把起始复合物所在的 DNA 区域列入。\n补充辨析　广义的“参与复制起始”与书中“形成起始复合物”是两个问题。认起点用DnaA，装载用DnaC，解旋用DnaB，造引物用DnaG。\n\n知识点串联　DnaG 引物酶给 DNA 聚合酶提供可延伸的 3′-OH，拓扑异构酶处理超螺旋。原核多由 Pol III 延伸，前导链连续、随从链为冈崎片段，两链均 5′→3′。Pol I 用 5′→3′ 外切去引物并补缺，3′→5′ 外切用于校对；连接酶封双链中的单链缺口。严格术语中复制起始体系可包括 DnaA，移动引发体也可仅指 DnaB/DnaG，A 是本题讲义范围下的取法。\n\n复习重点　DnaA 识别，DnaB 解旋，DnaC 装载，DnaG 做引物。",
+          "reviewFocus": "复制起始与引发体，谁先识别起点？\n本卷把 A DnaA 识别 oriC 与后续引发体分开。DnaB 解旋，DnaC 协助装载，DnaG 合成引物。D 所指富 AT 区易打开。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 24,
+      "sourceText": "卷二 · 第 24 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 24 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-024",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "磷酸核糖焦磷酸"
+        },
+        {
+          "key": "B",
+          "label": "N10 -甲酰四氢叶酸"
+        },
+        {
+          "key": "C",
+          "label": "甘氨酸"
+        },
+        {
+          "key": "D",
+          "label": "天冬氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "text": "合成嘌呤、嘧啶碱基的共同原料有",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题干问碱基环的原子来源，先去掉核糖骨架。\n\n逐项辨析\n• A　不选　PRPP 为核苷酸提供磷酸核糖，题干未问完整核苷酸。\n• B　不选　N¹⁰-甲酰四氢叶酸给嘌呤环供碳。\n• C　不选　甘氨酸贡献嘌呤环的 C4、C5、N7。\n• D　选　天冬氨酸参与嘌呤和嘧啶成环，嘌呤贡献 N1。\n\n\n知识点串联　嘧啶常先成环再接 PRPP，嘌呤在 PRPP 上逐步成环。dUMP 到 dTMP 联系 N⁵,N¹⁰-亚甲基四氢叶酸，与本题甲酰型分开。\n\n复习重点　把「碱基本身」和「核苷酸整体」两个问法分开。",
+          "reviewFocus": "嘌呤、嘧啶的共同原料｜圈出「碱基」\nD 天冬氨酸参与两类碱基合成。A PRPP 参与核苷酸合成，题干若换成「核苷酸」才纳入。B 的 N¹⁰-甲酰四氢叶酸、C 甘氨酸联嘌呤环。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "核苷酸代谢",
+      "sourceQuestion": 24,
+      "sourceText": "卷三 · 第 24 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 24 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-024",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "3’末端加入polyA"
+        },
+        {
+          "key": "B",
+          "label": "TG 短序列的延长"
+        },
+        {
+          "key": "C",
+          "label": "DNA 甲基化修饰"
+        },
+        {
+          "key": "D",
+          "label": "重组修复"
+        }
+      ],
+      "stems": [
+        {
+          "text": "能减少染色体DNA末端缩短的方式是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　线性染色体 DNA 的末端是端粒，减少末端缩短要找端粒序列的延长。\n• A 不选　3′ 端 poly(A) 尾属于真核成熟 mRNA，和 5′ 帽一起保护 mRNA，也参与翻译起始。\n• B 选　端粒酶合成端粒，题中对应富含 T、G 的短重复序列延长。\n• C、D 不选　DNA 甲基化和重组修复都不对应端粒序列的延长。\n\n知识点串联　翻译起始时，原核 mRNA 的 SD 序列由 16S rRNA 识别。真核 mRNA 则联系帽、尾及帽结合蛋白，帮助核糖体定位。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "DNA 复制与端粒",
+      "sourceQuestion": 24,
+      "sourceText": "卷四 · 第 24 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 24 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-025",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "α亚基"
+        },
+        {
+          "key": "B",
+          "label": "β亚基"
+        },
+        {
+          "key": "C",
+          "label": "β＇亚基"
+        },
+        {
+          "key": "D",
+          "label": "σ亚基"
+        }
+      ],
+      "stems": [
+        {
+          "text": "原核生物 RNA聚合酶中属于利福平作用靶点的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「β：3′，5′-磷酸二酯键（利福平）」（生化带导图 PDF 154）\n\n切入点　题问细菌 RNA 聚合酶利福平结合位点，取 β。\n\n逐项辨析\n• A　不选　α 亚基参与组装，并可与启动子上游元件及调节蛋白接触。\n• B　✓ 选　利福平作用在 β 亚基，妨碍产物初始延长。\n• C　不选　β′ 参与结合 DNA 并与 β 等形成催化中心，不是本题所取靶点。\n• D　不选　σ 参与启动子识别，形成全酶启动转录；延伸主要靠核心酶。\n\n知识点串联　ω 有助核心酶组装稳定。真核另记 Pol I 转录 45S rRNA 前体，Pol II 包括 mRNA 前体，Pol III 包括 tRNA、5S rRNA、U6 snRNA。RNA 聚合酶的 σ 功能与第 24 题 DNA 复制的 DnaA 起点功能可类比定位，分属两个过程。\n\n复习重点　利福平 β，启动子识别 σ，β′ 结合模板。",
+          "reviewFocus": "利福平靶点\nB 是 RNA 聚合酶 β 亚基。与 C 的 β′、D 负责启动子识别的 σ 因子分开。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 25,
+      "sourceText": "卷二 · 第 25 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 25 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-025",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "DNA 聚合酶α"
+        },
+        {
+          "key": "B",
+          "label": "DNA 聚合酶γ"
+        },
+        {
+          "key": "C",
+          "label": "DNA 聚合酶δ"
+        },
+        {
+          "key": "D",
+          "label": "DNA 聚合酶ε"
+        }
+      ],
+      "stems": [
+        {
+          "text": "真核生物延长前导链的DNA 聚合酶是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题眼是延长核 DNA 的前导链。\n讲义原文　「DNApol ɛ：延长前导链、错配修复」。\n\n逐项辨析\n• A　不选　Pol α–引物酶先合成 RNA–DNA 引物。\n• B　不选　Pol γ 负责线粒体 DNA。\n• C　不选　Pol δ 主要延长随从链冈崎片段。\n• D　选　Pol ε 主要连续延长前导链。\n\n\n知识点串联　老师在 24 题末尾换问前导链和随从链。合成方向都为 5′→3′，一侧连续，一侧需多个引物后再连接。\n\n复习重点　Pol α 合成引物，Pol ε 延长前导链，Pol δ 延长随从链，Pol γ 复制线粒体 DNA。",
+          "reviewFocus": "真核前导链与后随链\nD DNA 聚合酶 ε 主延长前导链，C δ 主延长后随链。A α 联起始，B γ 联线粒体。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "DNA的生物合成",
+      "sourceQuestion": 25,
+      "sourceText": "卷三 · 第 25 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 25 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-025",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "RNase Z 切除5 端多余核苷酸"
+        },
+        {
+          "key": "B",
+          "label": "剪接内含子"
+        },
+        {
+          "key": "C",
+          "label": "3 端加CAA"
+        },
+        {
+          "key": "D",
+          "label": "磷酸化修饰"
+        }
+      ],
+      "stems": [
+        {
+          "text": "前体tRNA转录后的加工过程有",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　从切哪一端、用什么酶、最后加哪三个核苷酸入手。\n• A 不选　切去 5′ 端多余核苷酸的是 RNase P，选项写成 RNase Z。\n• B 选　含内含子的前体 tRNA 需要剪接，前体 mRNA 也有剪接。\n• C 不选　3′ 端加 CCA，末端羟基供氨基酸连接。选项错排成 CAA。\n• D 不选　磷酸化不在本题列举的加工步骤中。\n\n知识点串联　45S 前体 rRNA 在核仁小核糖核蛋白复合体 snoRNP 等参与下加工出 18S、5.8S 和 28S rRNA。这里强调切开分离，区别于去掉内含子后再把两端接起来。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "RNA 加工",
+      "sourceQuestion": 25,
+      "sourceText": "卷四 · 第 25 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 25 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-026",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "启动子"
+        },
+        {
+          "key": "B",
+          "label": "S-D序列"
+        },
+        {
+          "key": "C",
+          "label": "帽子结构"
+        },
+        {
+          "key": "D",
+          "label": "fMet-tRNAfMet"
+        }
+      ],
+      "stems": [
+        {
+          "text": "与真核生物翻译起始有关的结构是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「eIF4F 复合物（其中 eIF4E 是帽子结合蛋白）」（生化带导图 PDF 164）\n\n切入点　先判断是真核翻译，关键词是成熟 mRNA 的 5′ 帽。\n\n逐项辨析\n• A　不选　启动子由 RNA 聚合酶及因子识别，服务转录起始。课堂对照原核 −35、−10 区与真核 TATA 元件。\n• B　不选　S–D 序列在细菌 mRNA 起始密码子上游，与小亚基 16S rRNA 配对定位。\n• C　✓ 选　真核帽依赖起始由 eIF4E 等识别 5′ 帽，再募集小亚基开始扫描。\n• D　不选　细菌起始携 fMet，真核胞质起始携未甲酰化的 Met。\n\n知识点串联　5′ 帽与 3′ poly(A) 尾除稳定 mRNA 外，还可经结合蛋白协同起始。原核小亚基用 S–D 定位，真核多在扫描中依据起始密码子及周围 Kozak 环境。\n\n复习重点　启动子对应转录，S–D 和 fMet 对应细菌翻译，帽结构对应典型真核胞质翻译。",
+          "reviewFocus": "真核翻译起始｜回看《狂背》基因大串联表\n\n① 老师点名整张表，已看过也再过一遍。原题 C 5′ 帽 对应典型真核翻译起始，B 的 S-D 序列、D 的 fMet-tRNA 对应原核，A 启动子属于转录。\n\n② 遮住表格一列，自测原核与真核的复制酶、转录起始、翻译起始和调控序列。连看 24、25、27、145。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 26,
+      "sourceText": "卷二 · 第 26 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 26 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-026",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "活化的部位为氨基"
+        },
+        {
+          "key": "B",
+          "label": "活化在细胞核中进行"
+        },
+        {
+          "key": "C",
+          "label": "活化反应需GTP 供能"
+        },
+        {
+          "key": "D",
+          "label": "活化需特异的氨酰tRNA 合成酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列关于蛋白质合成过程中氨基酸的活化，正确的是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　氨基酸的羧基与 tRNA 末端 CCA 的羟基形成酯键。沿着这个酯键还能串起校对与终止。\n• A 不选　活化部位在羧基。\n• B 不选　本题的活化在胞质中进行。\n• C 不选　活化消耗 ATP。翻译起始、延长和终止都涉及 GTP，形成肽键这一步本身不另耗 ATP 或 GTP。\n• D 选　氨酰-tRNA 合成酶具有特异性。按氨基酸对应合成酶来记，赖氨酰-tRNA 合成酶还有两类。若氨基酸错配，可借编辑水解活性切开错接的酯键。\n\n知识点串联　终止时，释放因子使转肽酶中心转向水解肽酰-tRNA 的酯键，释放肽链。\n原核释放因子 ｜ 识别或作用\nRF1 ｜ UAA、UAG\nRF2 ｜ UAA、UGA\nRF3 ｜ 具有 GTP 酶活性，参与释放因子解离"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质翻译与加工",
+      "sourceQuestion": 26,
+      "sourceText": "卷四 · 第 26 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 26 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-027",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "核心启动子的差异"
+        },
+        {
+          "key": "B",
+          "label": "基本转录因子的差异"
+        },
+        {
+          "key": "C",
+          "label": "特异转录因子的差异"
+        },
+        {
+          "key": "D",
+          "label": "翻译起始因子的差异"
+        }
+      ],
+      "stems": [
+        {
+          "text": "真核生物体在不同发育阶段，蛋白质的表达谱也发生变化是由于",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「真正决定时空特异性的关键：转录激活因子」（生化带导图 PDF 158；与顺式作用元件提供结合位置对照）\n\n切入点　发育阶段改变的是哪批基因开启，题眼为表达的时间特异性。\n\n逐项辨析\n• A　不选　核心启动子募集基础转录机器，不能单独说明发育阶段的表达差异。\n• B　不选　基本转录因子供许多基因起始共用，本题问在哪个阶段选择性激活。\n• C　✓ 选　特异转录因子随阶段或组织改变，激活因子可结合增强子，帮助招募或稳定转录装置。\n• D　不选　翻译因子影响翻译，但课堂在此问基因时空特异，优先转录选择。\n\n知识点串联　增强子、启动子是与同一 DNA 分子相联的顺式元件，结合它们的转录调节蛋白是反式因子。增强子可经 DNA 环曲接近启动子，和第 28 题的功能鉴定相接。\n\n复习重点　发育阶段的差异要答特异转录因子，核心启动子及通用因子承担基础起始。",
+          "reviewFocus": "发育阶段不同，蛋白表达谱为何变化？\nC 特异转录因子 对应时空选择性。A 核心启动子与 B 基本转录因子负责基础转录，D 已经切换到翻译层面。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 27,
+      "sourceText": "卷二 · 第 27 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 27 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-027",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "阻遏蛋白"
+        },
+        {
+          "key": "B",
+          "label": "色氨酰-tRNA"
+        },
+        {
+          "key": "C",
+          "label": "cAMP"
+        },
+        {
+          "key": "D",
+          "label": "ρ因子"
+        }
+      ],
+      "stems": [
+        {
+          "text": "直接调控前导肽翻译的是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题目限定“直接调控前导肽翻译”，对应色氨酸操纵子的衰减机制。\n• A 不选　阻遏蛋白属于粗调，前导肽所在的衰减子负责精细调节。\n• B 选　色氨酸充足，色氨酰-tRNA 多，前导肽翻译顺利，核糖体占据区段 2。区段 3 和 4 配对形成发夹，后接多聚 U，使已经起始的转录停下来。\n• C 不选　低葡萄糖时 cAMP 与 CAP 形成复合物，结合 CAP 位点，联系乳糖操纵子的正调控。\n• D 不选　ρ 因子识别富 C 的 RNA 区域，利用解旋酶活性使转录产物解离。\n\n复习重点　前导序列形成的发夹加多聚 U 属于不依赖 ρ 因子的终止。区分调节翻译的直接信号和最终停止的转录过程。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因表达调控",
+      "sourceQuestion": 27,
+      "sourceText": "卷四 · 第 27 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 27 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-028",
+      "title": "生化 · 四套卷重点",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "蛋白质的分子量"
+        },
+        {
+          "key": "B",
+          "label": "蛋白质的电荷量"
+        },
+        {
+          "key": "C",
+          "label": "蛋白质的分子量和电荷量"
+        },
+        {
+          "key": "D",
+          "label": "溶液的pH 值和离子强度"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在SDS-聚丙烯酰胺电泳中，蛋白质的泳动速度取决于",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　抓住 SDS。蛋白质变性后空间结构被破坏，功能丧失，一级结构保留。\n• A 选　肽链的分子量仍可用来区分大小。凝胶发挥分子筛作用，SDS-PAGE 中按分子量判断泳动速度。\n\n复习重点　题干特意给出 SDS，就不按天然蛋白质的原有电荷量作答，也不选把原有电荷和分子量并列的组合。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质、核酸与酶",
+      "sourceQuestion": 28,
+      "sourceText": "卷四 · 第 28 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 28 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-120",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "乙酰化"
+        },
+        {
+          "key": "B",
+          "label": "甲基化"
+        },
+        {
+          "key": "C",
+          "label": "磷酸化"
+        },
+        {
+          "key": "D",
+          "label": "泛素化"
+        }
+      ],
+      "stems": [
+        {
+          "text": "使染色质区域结构变松散，从而开放某些基因转录的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义原句　「乙酰化→染色质变松→利于转录」（生化带导图 PDF 172）\n\n切入点　配伍题问染色质放松的修饰，抓组蛋白赖氨酸电荷。\n\n逐项辨析\n• A　✓ 选　乙酰化中和部分正电，减弱与负电 DNA 的结合，使染色质更开放。\n• B　不选　课堂联系启动子 CpG 高甲基化常抑制转录；组蛋白甲基化的效果则依赖位点。\n• C　不选　分裂期某些磷酸化标记关联染色体凝缩，和下一题配对。\n• D　不选　泛素化主要联蛋白处理，也可有调节性作用，非本题开放染色质的典型选项。\n\n知识点串联　活性染色质通常较开放，可见 DNase 超敏位点，常联系较低 H1 富集、启动子 CpG 低甲基化和组蛋白乙酰化。H1 是连接组蛋白。\n\n复习重点　组蛋白乙酰化、启动子 CpG 低甲基化、DNase 超敏是本题对照组。",
+          "reviewFocus": "活性染色质有哪些变化？哪项直接使它变松？\n\n① A 组蛋白乙酰化，记「一闲下来就松」。C 磷酸化、D 泛素化可在活性染色质中见到，题目问的是使局部结构松散、开放转录的修饰。\n\n② 按老师的顺序背四点 ① 核酸酶超敏位点出现 ② 组蛋白 H1 减少 ③ 组蛋白乙酰化增加 ④ 活跃基因启动子 CpG 岛甲基化程度降低。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 120,
+      "sourceText": "卷二 · 第 120 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 120 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-120",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "丙二酰CoA"
+        },
+        {
+          "key": "B",
+          "label": "脂肪酰CoA"
+        },
+        {
+          "key": "C",
+          "label": "β-羟丁酸"
+        },
+        {
+          "key": "D",
+          "label": "乙酰乙酰CoA"
+        }
+      ],
+      "stems": [
+        {
+          "text": "β氧化中脂肪酸的活化形式是",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　β 氧化先问脂肪酸以什么形式被活化。\n• B 选　脂肪酸经脂酰 CoA 合成酶作用成为脂肪酰 CoA，以此形式参与后续分解。\n\n知识点串联　同一个脂酰 CoA 合成酶也参与脂肪合成。遇到问“既参与脂肪酸分解，又参与脂肪合成”的酶，就回到脂肪酸活化这一步。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "脂质代谢",
+      "sourceQuestion": 120,
+      "sourceText": "卷四 · 第 120 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 120 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-3-121",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "卵磷脂胆固醇脂肪酰转移酶"
+        },
+        {
+          "key": "B",
+          "label": "脂肪酰CoA 胆固醇脂肪酰转移酶"
+        },
+        {
+          "key": "C",
+          "label": "肉碱脂肪酰转移酶"
+        },
+        {
+          "key": "D",
+          "label": "脂肪酰CoA 合成酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "参与分解脂肪酸和合成脂肪的酶是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　题问同一酶先为脂肪酸氧化、三酰甘油合成做准备。\n讲义原文　「脂酰CoA合成酶」。\n\n逐项辨析\n• A　不选　LCAT 是血浆胆固醇酯化。\n• B　不选　ACAT 是细胞内胆固醇酯化。\n• C　不选　肉碱穿梭偏长链脂肪酸进入线粒体氧化，不是合成脂肪的共同步骤。\n• D　选　脂肪酸经脂酰 CoA 合成酶活化，两条路都可用活化产物。\n\n\n知识点串联　合成脂肪指用脂酰基组装三酰甘油，与从头合成脂肪酸的 ACP 路径分开。\n\n复习重点　把脂肪酸活化、转运、β 氧化与甘油脂合成分开。",
+          "reviewFocus": "C 与 D｜脂肪酸分解和脂肪合成都需要谁？\n\n① 题干是 合成脂肪。D 脂酰 CoA 合成酶先将游离脂肪酸活化，脂酰 CoA 可进入 β 氧化，也可给甘油二酯提供脂酰基合成甘油三酯。\n\n② C 肉碱脂酰转移酶只解释长链脂肪酸入线粒体氧化。若问从头合成脂肪酸，再想乙酰 CoA 羧化酶与丙二酰 CoA。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "脂质代谢",
+      "sourceQuestion": 121,
+      "sourceText": "卷三 · 第 121 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷三 · 第 121 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-121",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "丙二酰CoA"
+        },
+        {
+          "key": "B",
+          "label": "脂肪酰CoA"
+        },
+        {
+          "key": "C",
+          "label": "β-羟丁酸"
+        },
+        {
+          "key": "D",
+          "label": "乙酰乙酰CoA"
+        }
+      ],
+      "stems": [
+        {
+          "text": "胆固醇合成的重要中间产物是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　从乙酰 CoA 出发，按胆固醇合成早期中间物的顺序定位。\n• D 选　乙酰 CoA 先形成乙酰乙酰 CoA，再形成 HMG-CoA。\n• A 不选　丙二酰 CoA 联系脂肪酸合成。\n• B 不选　脂肪酰 CoA 是上一题脂肪酸的活化形式。\n• C 不选　β-羟丁酸归入酮体。\n\n复习重点　比较名称相近的三项，脂肪酸活化看脂肪酰，脂肪酸合成看丙二酰，胆固醇合成早期看乙酰乙酰。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "脂质代谢",
+      "sourceQuestion": 121,
+      "sourceText": "卷四 · 第 121 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 121 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-122",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "平端连接"
+        },
+        {
+          "key": "B",
+          "label": "不同黏端连接"
+        },
+        {
+          "key": "C",
+          "label": "单一相同黏端连接"
+        },
+        {
+          "key": "D",
+          "label": "黏-平端连接"
+        }
+      ],
+      "stems": [
+        {
+          "text": "连接效率较高，且易出现目的 DNA 双向插入 的是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "题干给了两个独立条件。效率高低看末端配对特点，能否双向插入看两端有没有方向差别。先用“效率较高”留下 B、C，再看第二个条件。\n• C　单一相同黏端有互补配对，符合效率高。两个末端在方向上又没有区别，正向和反向都可能，两个条件同时满足。\n• B　不同且不相容的黏端存在方向区别，虽同属黏端，不能满足双向。D 的两头一黏一平，也可区分方向。\n• A　平端的确没有方向区别，却属于效率较低的一组。它是下一道题的答案。",
+          "reviewFocus": "连接效率与插入方向｜高效率、双向\n本组将效率与方向性分开判断。原卷 C 单一相同黏端连接对应「效率较高、可双向插入」。对照 123，两题都能双向，区别在效率。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因工程、信号转导与表达调控",
+      "sourceQuestion": 122,
+      "sourceText": "卷一 · 第 122 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 122 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-122",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "酸性激活结构域"
+        },
+        {
+          "key": "B",
+          "label": "碱性激活结构域"
+        },
+        {
+          "key": "C",
+          "label": "脯氨酸富含结构域"
+        },
+        {
+          "key": "D",
+          "label": "谷氨酰胺富含结构域"
+        }
+      ],
+      "stems": [
+        {
+          "text": "通过与GC盒结合发挥作用的转录激活结构域是",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　本题用 GC 盒提示所配对的转录激活结构域。\n• D 选　“GC”与谷氨酰胺富含结构域配对。\n• C 不选　富含脯氨酸的结构域对应下一题的 CAAT 盒。\n\n复习重点　转录激活结构域在本组只分酸性、富含谷氨酰胺、富含脯氨酸三类。B 的碱性激活结构域不在其中。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因表达调控",
+      "sourceQuestion": 122,
+      "sourceText": "卷四 · 第 122 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 122 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-123",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "平端连接"
+        },
+        {
+          "key": "B",
+          "label": "不同黏端连接"
+        },
+        {
+          "key": "C",
+          "label": "单一相同黏端连接"
+        },
+        {
+          "key": "D",
+          "label": "黏-平端连接"
+        }
+      ],
+      "stems": [
+        {
+          "text": "连接效率较低，且易出现目的 DNA 双向插入 的是",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "和第 122 题相比，“双向插入”原封不动，改变的是效率由高变低。因此只需要在两个没有方向区别的选项中重新比较。\n• A　平端没有突出的互补序列帮助相互配对，两端又没有方向差别，恰好同时符合效率低和可双向。\n• C　相同黏端也可能反向插入，却有互补配对，效率高。若只读题干后半句就会把两题都选 C。\n• B、D　不同黏端和黏平端在两端存在差异，属于有方向性的类型，先被“双向”排除。",
+          "reviewFocus": "连接效率与插入方向｜低效率、双向\nA 平端连接对应「效率较低、可双向插入」。B 不同黏端、D 黏平端组合在本题用于考方向限制。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因工程、信号转导与表达调控",
+      "sourceQuestion": 123,
+      "sourceText": "卷一 · 第 123 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 123 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-123",
+      "title": "生化 · 四套卷重点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "酸性激活结构域"
+        },
+        {
+          "key": "B",
+          "label": "碱性激活结构域"
+        },
+        {
+          "key": "C",
+          "label": "脯氨酸富含结构域"
+        },
+        {
+          "key": "D",
+          "label": "谷氨酰胺富含结构域"
+        }
+      ],
+      "stems": [
+        {
+          "text": "通过与CAAT盒结合发挥作用的转录激活结构域是",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "切入点　CAAT 盒按“猫吃肉脯”定位。\n• C 选　“猫”提示 CAAT，“脯”提示脯氨酸富含结构域。\n| 激活结构域 | 本组配对线索 |\n| --- | --- |\n| 酸性 | TFⅡD |\n| 富含谷氨酰胺 | GC 盒 |\n| 富含脯氨酸 | CAAT 盒 |\n\n复习重点　两个“富含”最容易互换。GC 对谷氨酰胺，CAAT 对脯氨酸。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因表达调控",
+      "sourceQuestion": 123,
+      "sourceText": "卷四 · 第 123 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 123 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-142",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "通过 cAMP-PKA 降低果糖-2,6-二磷酸"
+        },
+        {
+          "key": "B",
+          "label": "诱导磷酸烯醇式丙酮酸羧激酶基因表达"
+        },
+        {
+          "key": "C",
+          "label": "抑制 丙酮酸激酶活性"
+        },
+        {
+          "key": "D",
+          "label": "促进脂肪分解提供原料甘油和乙酰 CoA"
+        }
+      ],
+      "stems": [
+        {
+          "text": "胰高血糖素促进糖异生的机制有",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "先看最容易确定的 B、C。肝要把碳流引向生成葡萄糖，一方面要增强糖异生，另一方面要压低方向相反的糖酵解。最后再审 D 的“原料”二字。\n• B、C　PEPCK 是糖异生关键酶，诱导它的基因表达有利于糖异生。G 蛋白偶联受体的信号也能影响基因表达。丙酮酸激酶是糖酵解关键酶，抑制它可减少磷酸烯醇式丙酮酸流向丙酮酸。\n• A　胰高血糖素经 cAMP–PKA 降低肝内果糖-2,6-二磷酸。它原本强烈激活 PFK-1，并抑制果糖双磷酸酶-1。下降后糖酵解减弱，糖异生增强。PFK-1 另受 ATP、柠檬酸抑制，受 AMP、ADP 激活。\n• D　脂肪动员产生的甘油能供碳。乙酰 CoA 能激活丙酮酸羧化酶，帮助糖异生进行，却不能在人体内净转成葡萄糖。把调节物写成原料，整项即错。",
+          "reviewFocus": "胰高血糖素促糖异生｜D 的两个原料逐个查\n\n① A 肝内 cAMP–PKA 通路使果糖-2,6-二磷酸下降，减弱其对果糖-1,6-二磷酸酶的抑制。B 诱导 PEPCK 表达，C 抑制肝丙酮酸激酶，减少磷酸烯醇式丙酮酸流向糖酵解。\n\n② D 前半的甘油能作为糖异生原料，乙酰 CoA 在人体内不能净转变为葡萄糖。它能激活丙酮酸羧化酶，调节作用与供碳作用要分开。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "物质与能量代谢",
+      "sourceQuestion": 142,
+      "sourceText": "卷一 · 第 142 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 142 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-142",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "碱性氨基酸"
+        },
+        {
+          "key": "B",
+          "label": "支链氨基酸"
+        },
+        {
+          "key": "C",
+          "label": "含硫氨基酸"
+        },
+        {
+          "key": "D",
+          "label": "非极性脂肪族氨基酸"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下氨基酸的分类中，包括必需氨基酸的有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义原句　「生酮氨基酸：只能生成酮体，包括亮氨酸、赖氨酸」（生化带导图 PDF 17；这里指纯生酮，和兼具两类的氨基酸分开）\n\n切入点　问各类别「包含」至少一种必需氨基酸。\n\n逐项辨析\n• A　✓ 选　碱性组有赖、精、组，赖和组属于成人必需。\n• B　✓ 选　缬、亮、异亮均为支链，也都是必需。\n• C　✓ 选　含硫组有甲硫氨酸、半胱氨酸，前者必需。\n• D　✓ 选　非极性脂肪族可举缬、亮、异亮等；苯丙氨酸虽必需，却是芳香族。\n\n知识点串联　成人必需组为组、缬、异亮、亮、苯丙、甲硫、色、苏、赖。按化学结构和按营养需要是两套分类，题目取交集。精氨酸在部分生理情境可条件必需。\n\n复习重点　四类都包含例子，所以 ABCD。",
+          "reviewFocus": "氨基酸分类｜各举一个必需氨基酸\n题干问「包括」。A 碱性举赖氨酸，B 支链举亮氨酸、异亮氨酸、缬氨酸，C 含硫举甲硫氨酸，D 非极性脂肪族也可举缬氨酸。类别可以交叉。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质与核酸",
+      "sourceQuestion": 142,
+      "sourceText": "卷二 · 第 142 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 142 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-142",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "ApoCⅡ激活LPL"
+        },
+        {
+          "key": "B",
+          "label": "ApoAⅠ激活LCAT"
+        },
+        {
+          "key": "C",
+          "label": "ApoE激活LPL"
+        },
+        {
+          "key": "D",
+          "label": "ApoB48识别LDL受体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "关于血浆载脂蛋白功能的叙述，正确的有",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　先把两种酶的激活和两种受体的识别分开。\n• A 选　“英雄联盟 C 位”把 LPL 和 ApoCⅡ 配对，ApoCⅡ 激活脂蛋白脂肪酶。\n• B 选　“高瘦的阿姨会养猫”中，ApoAⅠ 既能识别 HDL 受体，又能激活 LCAT。\n• C 不选　“B、E、L”串联 ApoB100、ApoE 和 LDL 受体。ApoE 与 ApoB100 都能识别 LDL 受体，不能拿 ApoE 替代 ApoCⅡ 激活 LPL。\n• D 不选　ApoB48 是乳糜微粒的特征载脂蛋白。LDL 的特征载脂蛋白是 ApoB100，识别 LDL 受体看 ApoB100 和 ApoE。\n\n知识点串联　为什么要识别 LDL 受体？为受体介导的内吞。按本题，约 2/3 的 LDL 经 LDL 受体途径降解，另约 1/3 联系巨噬细胞和内皮细胞的清道夫受体。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "脂质代谢",
+      "sourceQuestion": 142,
+      "sourceText": "卷四 · 第 142 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 142 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-143",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "烟酸"
+        },
+        {
+          "key": "B",
+          "label": "褪黑素"
+        },
+        {
+          "key": "C",
+          "label": "多巴胺"
+        },
+        {
+          "key": "D",
+          "label": "5-羟色胺"
+        }
+      ],
+      "stems": [
+        {
+          "text": "色氨酸在 体内可代谢生成",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "把四个产物画到两条氨基酸代谢线上。褪黑素和黑色素只差一个字，来源却不同，这是排除多巴胺时最值得一起分清的地方。\n• A、B、D　色氨酸可生成烟酸，即维生素 PP 或 B₃。另一支先羟化再脱羧生成 5-羟色胺，后者可进一步转成褪黑素，所以 B、D 来自同一路径。\n• C　多巴胺属于儿茶酚胺，沿苯丙氨酸→酪氨酸→多巴→多巴胺追溯。酪氨酸还联系甲状腺激素、黑色素，以及经尿黑酸生成延胡索酸和乙酰乙酸的分解途径。\n• 疾病定位　苯丙氨酸羟化酶或辅因子 BH₄异常联系苯丙酮尿症，酪氨酸酶异常联系白化病。",
+          "reviewFocus": "色氨酸的去路｜和酪氨酸分开\n\n① 一支生成 A 烟酸，另一支经 D 5-羟色胺，再经乙酰化、甲基化生成 B 褪黑素。C 多巴胺来自酪氨酸经左旋多巴转化。\n\n② 这里的乙酰化修饰的是 5-羟色胺，属于小分子代谢。卷二 120 的乙酰化发生在组蛋白上，考的是染色质结构变化。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "氨基酸、核苷酸与血红素代谢",
+      "sourceQuestion": 143,
+      "sourceText": "卷一 · 第 143 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 143 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-143",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "使底物去溶剂化"
+        },
+        {
+          "key": "B",
+          "label": "酶结合底物时释放结合能"
+        },
+        {
+          "key": "C",
+          "label": "酶与底物呈锁与钥匙的紧密结合"
+        },
+        {
+          "key": "D",
+          "label": "酶与底物形成共价中间物"
+        }
+      ],
+      "stems": [
+        {
+          "text": "酶提高反应速率的机制有",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义原句　「酶降低活化能的主要来源是酶与底物结合释放的结合能」（生化带导图 PDF 95）\n\n切入点　看活化能降低的实际机制与底物识别模型。\n\n逐项辨析\n• A　✓ 选　底物进入疏水部位可去水化，减弱溶剂屏蔽，联系表面效应。\n• B　✓ 选　酶与底物相互作用释放结合能，部分可用于定位、去溶剂化和稳定过渡态。\n• C　不选　固定的锁钥比喻主要说明特异性。本题按诱导契合与过渡态稳定判断。\n• D　✓ 选　共价催化可形成短暂共价中间体，提供能垒更低的反应途径，并在反应末再生酶。\n\n知识点串联　邻近效应提高局部浓度，定向排列使反应基团更易碰到，酸碱催化帮助质子转移。若问酶相对一般催化剂的特性，降低活化能为共性。\n\n复习重点　A、B、D 成立，共价中间体属于特定酶机制。",
+          "reviewFocus": "酶如何降低活化能？\nA 去溶剂化、B 利用结合能、D 形成共价中间物。C 静态锁钥式紧密结合不能解释过渡态稳定，注意区分结合底物与降低活化能。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质与核酸",
+      "sourceQuestion": 143,
+      "sourceText": "卷二 · 第 143 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 143 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-143",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "基因突变"
+        },
+        {
+          "key": "B",
+          "label": "杂合性丢失"
+        },
+        {
+          "key": "C",
+          "label": "获得增强子"
+        },
+        {
+          "key": "D",
+          "label": "启动子区CpG 岛甲基化"
+        }
+      ],
+      "stems": [
+        {
+          "text": "抑癌基因的失活机制有",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　抑癌基因失活按“甲、失、变”归类。\n• A 选　“变”是基因突变，能使抑癌基因失去功能。\n• B 选　“失”是杂合性丢失。\n• C 不选　获得增强子，或把选项换成获得启动子，联系原癌基因活化。\n• D 选　“甲”是启动子区 CpG 岛甲基化，使表达受抑。\n\n复习重点　先读清是抑癌基因失活还是原癌基因活化，再辨认同一组调控名词。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "癌基因、基因工程与信号转导",
+      "sourceQuestion": 143,
+      "sourceText": "卷四 · 第 143 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 143 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-144",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "脂肪酸β-氧化"
+        },
+        {
+          "key": "B",
+          "label": "胆固醇的合成"
+        },
+        {
+          "key": "C",
+          "label": "酮体的合成"
+        },
+        {
+          "key": "D",
+          "label": "酮体的分解"
+        }
+      ],
+      "stems": [
+        {
+          "text": "乙酰乙酰 CoA参与的代谢反应有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义图示　乙酰CoA → 乙酰乙酰CoA → HMGCoA → 甲羟戊酸 → 鲨烯 → 胆固醇（生化带导图 PDF 39；这条是三类代谢中胆固醇的那一支）\n\n切入点　四条通路逐条追踪乙酰乙酰 CoA。\n\n逐项辨析\n• A　✓ 选　偶数链脂肪酸最后一轮由丁酰 CoA 经脱氢、水合、再脱氢成乙酰乙酰 CoA，再硫解成两个乙酰 CoA。\n• B　✓ 选　胆固醇合成中两分子乙酰 CoA 先缩合，再到胞质 HMG-CoA、甲羟戊酸、鲨烯及胆固醇。\n• C　✓ 选　肝线粒体乙酰 CoA 先成乙酰乙酰 CoA，再由线粒体 HMG-CoA 合成及裂解通路生成乙酰乙酸等。\n• D　✓ 选　肝外利用乙酰乙酸可经琥珀酰 CoA 转硫酶等先成乙酰乙酰 CoA，再硫解。\n\n知识点串联　长链脂肪酸先活化，经 CPT I、转位酶、CPT II 进入线粒体。β 氧化第一步用 FAD，第二次脱氢用 NAD⁺。HMG-CoA 还原与裂解分别连胆固醇合成和生酮。\n\n复习重点　四项都经过乙酰乙酰 CoA。区分胞质还原与线粒体裂解。",
+          "reviewFocus": "乙酰乙酰 CoA｜四条代谢路线都要能写\n\n① A β 氧化末轮，四碳乙酰乙酰 CoA 经硫解得到 2 个乙酰 CoA。\n\n② B 胆固醇合成，2 乙酰 CoA → 乙酰乙酰 CoA → HMG-CoA → 甲羟戊酸，抓胞质侧。\n\n③ C 肝线粒体生成酮体，前两步同样到 HMG-CoA，再裂解出乙酰乙酸。\n\n④ D 肝外利用酮体，乙酰乙酸 → 乙酰乙酰 CoA → 2 乙酰 CoA。留意「乙酰乙酸」和「乙酰乙酰 CoA」差一步。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "代谢",
+      "sourceQuestion": 144,
+      "sourceText": "卷二 · 第 144 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 144 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-144",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "常存在于分泌蛋白质中"
+        },
+        {
+          "key": "B",
+          "label": "通常位于肽链的C 端"
+        },
+        {
+          "key": "C",
+          "label": "与scRNA 的识别结合相关"
+        },
+        {
+          "key": "D",
+          "label": "能引导蛋白质进入内质网继续合成"
+        }
+      ],
+      "stems": [
+        {
+          "text": "下列关于信号肽的描述，正确的有",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　信号肽要先被合成、先被识别，才能把还在合成的新生肽链引向内质网。\n• A 选　常见于分泌蛋白，也要联想到跨膜蛋白。\n• B 不选　通常在 N 端。N 端先合成出来，若等到 C 端出现才给信号，就不能解释合成过程中提前定位。\n• C 选　scRNA 参与组成信号识别颗粒 SRP，由 SRP 识别信号肽。题目写“与识别结合相关”，因此成立。\n• D 选　新生分泌蛋白或跨膜蛋白在信号引导下转向内质网继续合成。\n\n复习重点　顺序是 N 端先出现、SRP 识别、引导至内质网、继续合成。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "蛋白质翻译与加工",
+      "sourceQuestion": 144,
+      "sourceText": "卷四 · 第 144 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 144 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-145",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "前导 mRNA 形成序列 3 / 4 发夹"
+        },
+        {
+          "key": "B",
+          "label": "已经起始的转录在中途停止"
+        },
+        {
+          "key": "C",
+          "label": "前导肽的翻译 顺利完成"
+        },
+        {
+          "key": "D",
+          "label": "衰减子有精细调节的作用"
+        }
+      ],
+      "stems": [
+        {
+          "text": "在色氨酸操纵子中，色氨酸浓度较高时",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "C 说翻译顺利完成，B 却说转录中途停止。二者的对象不同。完成的是前导肽的翻译，停下的是已经起始、尚未读完结构基因的转录。\n• 从 C 推到 A　前导序列转录成前导 mRNA，后者翻译出前导肽。区段 1 有两个连续 UGG。色氨酸充足，核糖体不停在这里，顺利前进并占住区段 2。\n• 从 A 推到 B　2 被占住便不能与 3 配对，3 转而与 4 形成发夹，后接多聚 U，构成非依赖 ρ 的终止信号。已经开始的转录因此提前终止。\n• D　阻遏蛋白控制能否起始，属于粗调。衰减子依靠核糖体所处的位置控制已开始的转录能否继续，属于精调。色氨酸缺乏时核糖体停在 1，2 与 3 配对，阻止 3/4 终止发夹形成。",
+          "reviewFocus": "色氨酸充足时如何发生衰减？\n\n① 色氨酸充足 → C 前导肽翻译顺利，核糖体占据区域 2 → A 区域 3 与 4 配对形成终止发夹 → B 已起始的转录提前终止。D 衰减子起精细调节作用。\n\n② 反过来，色氨酸缺乏时核糖体在前导肽的色氨酸密码子处停顿，区域 2 与 3 配对，阻止 3 与 4 形成终止结构。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因工程、信号转导与表达调控",
+      "sourceQuestion": 145,
+      "sourceText": "卷一 · 第 145 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 145 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-145",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "cAMP与 CAP结合"
+        },
+        {
+          "key": "B",
+          "label": "RNA聚合酶与启动子结合"
+        },
+        {
+          "key": "C",
+          "label": "阻遏蛋白与操纵序列结合"
+        },
+        {
+          "key": "D",
+          "label": "别乳糖与阻遏蛋白结合"
+        }
+      ],
+      "stems": [
+        {
+          "text": "将大肠杆菌的碳源由葡萄糖转变为乳糖时，细菌的细胞内可发生",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义速记　无乳糖→关闭；有乳糖又有葡萄糖→转录活性很低；有乳糖无葡萄糖→转录活性很高（生化带导图 PDF 174；按讲义三行对照整理）\n\n切入点　低葡萄糖产生正调控，高乳糖解除负调控，两条信号都要追。\n\n逐项辨析\n• A　✓ 选　葡萄糖不足时 cAMP 较高，与 CAP 结合，促进转录。\n• B　✓ 选　CAP 协助 RNA 聚合酶结合启动子，阻遏解除后更可启动。\n• C　不选　有乳糖时别乳糖使阻遏蛋白改变构象，减少其结合操纵序列。\n• D　✓ 选　别乳糖就是与阻遏蛋白结合的诱导物。\n\n知识点串联　lacZ 编 β-半乳糖苷酶，lacY 编通透酶，lacA 编转乙酰酶。P 是启动子，O 是操纵序列，另有 CAP 位点。没有乳糖时阻遏仍在；有葡萄糖时 cAMP 低。\n\n复习重点　低糖让 CAP 帮忙，高乳糖解除阻遏，故 ABD。",
+          "reviewFocus": "乳糖操纵子｜去掉阻遏与增强转录\n\n① 先认位置。P 是一个启动子，−35 区 TTGACA 和 −10 区 TATAAT 是它的两个保守区。O 是操纵序列，另有 CAP 结合位点。调节基因 lacI 编码阻遏蛋白。\n\n② 有乳糖 → 别乳糖与阻遏蛋白结合（D）→ 阻遏蛋白脱离 O，故 C 方向相反。RNA 聚合酶可结合启动子（B）。\n\n③ 缺葡萄糖 → cAMP↑ → 与 CAP 结合（A）→ 复合物结合 DNA 上的 CAP 位点，促进转录。把 cAMP 结合谁、谁结合 DNA 说清楚。\n\n④ Z、Y、A 分别编码 β-半乳糖苷酶、通透酶、硫代半乳糖苷乙酰转移酶。两层调控合起来解释「有乳糖、缺葡萄糖」时强表达。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 145,
+      "sourceText": "卷二 · 第 145 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 145 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-145",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "Klenow"
+        },
+        {
+          "key": "B",
+          "label": "限制性核酸内切酶"
+        },
+        {
+          "key": "C",
+          "label": "DNA 连接酶"
+        },
+        {
+          "key": "D",
+          "label": "碱性磷酸酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "逆转录法构建重组体需要",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　题目写“构建重组体”，范围包括 cDNA 和载体两部分，不能只看逆转录酶。\n• A 选　逆转录酶对应第一条 cDNA 链。DNA 聚合酶Ⅰ及其大片段 Klenow 联系第二条链。\n• B 选　限制性核酸内切酶是分子剪刀，题中关联载体。\n• C 选　DNA 连接酶对应目的片段与载体之间的连接。\n• D 选　碱性磷酸酶关联载体自身环化。题目没有限定连接方式，按可涉及的工具酶取 D。\n\n复习重点　本题的全选以题干未限定具体方式为前提。载体自连、片段反向插入、多拷贝是不同问题，不能把 D 理解成任何情形下一律必需。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "癌基因、基因工程与信号转导",
+      "sourceQuestion": 145,
+      "sourceText": "卷四 · 第 145 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 145 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-146",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "其中的 TBP 结合 Hogness 盒"
+        },
+        {
+          "key": "B",
+          "label": "其中的 TAFs 参与特定启动子的选择"
+        },
+        {
+          "key": "C",
+          "label": "对基因表达的时空选择性至关重要"
+        },
+        {
+          "key": "D",
+          "label": "可使 RNA 聚合酶 Ⅱ 发生磷酸化"
+        }
+      ],
+      "stems": [
+        {
+          "text": "TF Ⅱ D 的特点有",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "把“选择特定启动子”和“决定哪个组织在什么时间表达”拆开。前者属于起始复合物识别启动子的环节，后者要看特异转录因子的调节。\n• A、B　TFⅡD 包含 TBP 与 TAFs。Hogness 盒就是 TATA 盒，TBP 直接识别它。TAFs 辅助 TBP，参与特定启动子的识别和选择。\n• C　TFⅡD 是通用转录因子，参与基础转录。决定表达时空选择性时，应想到特异转录激活因子和抑制因子，不能把 B 中的“特定”搬到 C。\n• D　具有解旋和蛋白激酶活性的是 TFⅡH。它参与开放转录复合物形成，并磷酸化 RNA 聚合酶Ⅱ的 CTD。",
+          "reviewFocus": "TFⅡD 各组分做什么？谁磷酸化 RNA 聚合酶Ⅱ？\n\n① A TBP 识别 Hogness 盒，即 TATA 盒。B TAFs 参与特定启动子的选择。C 基因表达的时空选择性还要看特异转录因子。\n\n② D 将 TFⅡH 的激酶功能挪给了 TFⅡD。记住 TFⅡD 参与识别启动子，TFⅡH 参与 DNA 开放及 RNA 聚合酶Ⅱ羧基末端结构域磷酸化。本卷取 AB。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因工程、信号转导与表达调控",
+      "sourceQuestion": 146,
+      "sourceText": "卷一 · 第 146 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 146 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-2-146",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "G蛋白耦联受体"
+        },
+        {
+          "key": "B",
+          "label": "干扰素受体"
+        },
+        {
+          "key": "C",
+          "label": "胰岛素受体"
+        },
+        {
+          "key": "D",
+          "label": "血小板衍生生长因子受体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "自身具有蛋白质酪氨酸激酶活性的受体是",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "讲义口诀　「Hello kitty 做胃镜」（生化带导图 PDF 108；记讲义里的受体型酪氨酸激酶，和借用 JAK 的受体分开）\n\n切入点　题眼是受体「自身」有酪氨酸激酶活性。\n\n逐项辨析\n• A　不选　GPCR 为七跨膜受体，G 蛋白有 GTP 酶循环，和受体内在 Tyr 激酶不同。\n• B　不选　干扰素受体靠胞内 JAK 提供激酶活性，受体本身没有。\n• C　✓ 选　胰岛素受体有内在 Tyr 激酶，可串 IRS、PI3K–AKT。\n• D　✓ 选　PDGF 受体是受体型 Tyr 激酶，可经磷酸化接入 Ras–MAPK 等。\n\n知识点串联　课上将酶联路径放一起比较：RTK 接 Ras 或 PI3K，JAK 结合型接 STAT，ANP/BNP 的膜鸟苷酸环化酶接 cGMP–PKG，TGF-β 接 Ser/Thr 激酶–SMAD，另复习 NF-κB 通路。\n\n复习重点　自身 Tyrosine kinase 与招募 JAK 是本题分界，取 CD。",
+          "reviewFocus": "哪些受体自身有酪氨酸激酶活性？\nC 胰岛素受体、D 血小板衍生生长因子受体自带酪氨酸激酶。B 干扰素受体借助 JAK，A 为 G 蛋白偶联受体。圈 自身具有。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "遗传信息",
+      "sourceQuestion": 146,
+      "sourceText": "卷二 · 第 146 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷二 · 第 146 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-146",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "Grb2"
+        },
+        {
+          "key": "B",
+          "label": "小G 蛋白"
+        },
+        {
+          "key": "C",
+          "label": "RAF 蛋白"
+        },
+        {
+          "key": "D",
+          "label": "EGF 受体"
+        }
+      ],
+      "stems": [
+        {
+          "text": "参与受体型TPK-RAS-MAPK途径的分子有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　受体型 TPK 指受体自身具有酪氨酸激酶活性。沿受体到胞内激酶逐个找。\n• D 选　EGF 受体是典型例子，胰岛素受体也属于受体型酪氨酸激酶。\n• A 选　Grb2 把受体信号与 SOS、Ras 这段联系起来。\n• B 选　Ras 属于小 G 蛋白。\n• C 选　Raf 位于 Ras 下游，进入激酶级联。\n\n复习重点　把分子排成 EGFR → Grb2 → SOS → Ras → Raf → MEK → MAPK。四个选项分别落在受体、接头蛋白、小 G 蛋白和激酶环节。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "癌基因、基因工程与信号转导",
+      "sourceQuestion": 146,
+      "sourceText": "卷四 · 第 146 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 146 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-1-147",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "成熟红细胞不能合成血红素"
+        },
+        {
+          "key": "B",
+          "label": "原料有甘氨酸、琥珀酰 CoA"
+        },
+        {
+          "key": "C",
+          "label": "维生素 B6缺乏影响血红素的合成"
+        },
+        {
+          "key": "D",
+          "label": "对铅中毒最敏感的是 ALA 脱水酶"
+        }
+      ],
+      "stems": [
+        {
+          "text": "以下关于 血红素合成的描述，正确的有",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "红细胞里含有大量血红蛋白，为什么成熟后却不能合成血红素？先看这个细胞还保留哪些细胞器，再看合成的起点和终点。\n• A　“始终在线”指起始和最后阶段在线粒体，中间阶段在胞质。成熟红细胞已经没有线粒体，现有血红蛋白是在成熟前积累的。\n• B、C　甘氨酸和琥珀酰 CoA 在 ALA 合酶作用下形成 ALA。这个限速酶需要磷酸吡哆醛，故缺维生素 B₆会影响合成。最后还需要 Fe²⁺。\n• D　最敏感的是 ALA 脱水酶。把它与起始的 ALA 合酶分开。铅还可抑制粪卟啉原氧化酶和亚铁螯合酶。血红素加氧酶参与分解，不属于这条合成链。",
+          "reviewFocus": "血红素合成｜区室、原料、辅酶、铅\n\n① A 成熟红细胞缺线粒体，不能完成血红素合成。B 甘氨酸＋琥珀酰 CoA → ALA，C ALA 合酶需要维生素 B₆ 衍生的磷酸吡哆醛。\n\n② D 对铅敏感的是 ALA 脱水酶。留意合酶与脱水酶两步，铅还可影响亚铁螯合酶。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "氨基酸、核苷酸与血红素代谢",
+      "sourceQuestion": 147,
+      "sourceText": "卷一 · 第 147 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷一 · 第 147 题",
+      "answerSourceLabel": "笔记答案"
+    },
+    {
+      "id": "biochemistry-four-focus-4-147",
+      "title": "生化 · 四套卷重点",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "沉默子"
+        },
+        {
+          "key": "B",
+          "label": "衰减子"
+        },
+        {
+          "key": "C",
+          "label": "绝缘子"
+        },
+        {
+          "key": "D",
+          "label": "可诱导因子"
+        }
+      ],
+      "stems": [
+        {
+          "text": "参与真核生物基因表达调控的有",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "切入点　题干限定真核。原核先想操纵子，真核先分顺式作用元件与反式作用因子。\n• A、C 选　沉默子、绝缘子和启动子、增强子同属顺式作用元件。\n• B 不选　衰减子联系原核色氨酸操纵子，回到第 27 题的前导肽调节。\n• D 选　可诱导因子属于反式作用因子。回到第 4 题，HIF 是可诱导的转录激活因子，作用于 EPO 基因增强子。\n\n知识点串联　反式作用因子还要分通用即基本转录因子、特异转录因子。特异调控可分别联系转录激活因子、转录抑制因子，还要认出上游因子与可诱导因子。"
+        }
+      ],
+      "topic": "四套卷重点",
+      "lectureIds": [],
+      "showOptionText": true,
+      "hideSource": true,
+      "sourceLabel": "四套卷重点",
+      "sourceSection": "基因表达调控",
+      "sourceQuestion": 147,
+      "sourceText": "卷四 · 第 147 题",
+      "supplement": true,
+      "supplementOnly": true,
+      "studyNotice": "卷四 · 第 147 题",
+      "answerSourceLabel": "笔记答案"
+    }
+  ],
+  "pages": [],
+  "topics": [
+    "全部",
+    "四套卷重点"
+  ]
+}

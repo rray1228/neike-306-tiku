@@ -31,6 +31,14 @@ const XUECHENG_37_LOADERS = {
   biochemistry: () => import('./data/biochemistry-xuecheng-37-data.json'),
   surgery: () => import('./data/surgery-xuecheng-37-data.json'),
 }
+const FOUR_FOCUS = '四套卷重点'
+const FOUR_FOCUS_LOADERS = {
+  med: () => import('./data/med-four-focus-data.json'),
+  pathology: () => import('./data/pathology-four-focus-data.json'),
+  surgery: () => import('./data/surgery-four-focus-data.json'),
+  physiology: () => import('./data/physiology-four-focus-data.json'),
+  biochemistry: () => import('./data/biochemistry-four-focus-data.json'),
+}
 const EASY_REVIEW_LOADERS = {
   med: () => import('./data/med-easy-review-2027-data.json'),
   pathology: () => import('./data/pathology-easy-review-2027-data.json'),
@@ -296,6 +304,7 @@ for (const [subject, loadSprint] of Object.entries(SPRINT_LOADERS)) {
 }
 
 const TOPIC_ICONS = {
+  [FOUR_FOCUS]: 'book',
   医学人文: 'book',
   呼吸: 'lungs',
   消化: 'stomach',
@@ -734,7 +743,9 @@ function lectureChapterTree(content, subject) {
   const lectures = content.lectures || []
   const lectureMap = new Map(lectures.map((lecture) => [lecture.id, lecture]))
   const topics = unique((content.topics || []).filter((item) => item !== '全部'))
+  topics.sort((a, b) => Number(b === FOUR_FOCUS) - Number(a === FOUR_FOCUS))
   return topics.map((topic) => {
+    if (topic === FOUR_FOCUS) return { topic, chapters: [] }
     const topicGroups = content.groups.filter((group) => group.topic === topic)
     const chapterStats = new Map()
     let unassignedStemCount = 0
@@ -800,6 +811,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   const searchInputRef = useRef(null)
   const [typeFilter, setTypeFilter] = useState('全部题型')
   const [selectedTestSources, setSelectedTestSources] = useState([])
+  const focusOnly = viewMode === 'tests' && selectedTestSources.length === 1 && selectedTestSources[0] === FOUR_FOCUS
   const testSourceCategories = useMemo(() => {
     const categories = ALL_TEST_CATALOG.filter(source => source.subject === subject).map(source => source.category)
     if (XUECHENG_37_LOADERS[subject]) categories.push(XUECHENG_37_TITLE)
@@ -994,18 +1006,21 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     }, 15_000)
     const loadXuecheng = XUECHENG_37_LOADERS[subject]
     const loadEasyReview = EASY_REVIEW_LOADERS[subject]
+    const loadFocus = FOUR_FOCUS_LOADERS[subject]
     Promise.all([
       CONTENT_LOADERS[subject](),
       loadXuecheng ? loadJson(loadXuecheng) : [],
       loadEasyReview ? loadJson(loadEasyReview) : null,
-    ]).then(([nextContent, groups, easyReview]) => {
+      loadFocus ? loadJson(loadFocus) : null,
+    ]).then(([nextContent, groups, easyReview, focus]) => {
       clearTimeout(slow)
       if (cancelled) return
       const organized = organizeChapterPractice(subject === 'politics' ? nextContent : combineSharedClinicalCases(nextContent), subject)
       // Append after chapter sorting so each existing practice sequence keeps its order.
       const newContent = groups.length ? appendSupplement(organized, { groups, pages: [] }) : organized
       loadedSubjectRef.current = subject
-      setLoadedContent(easyReview ? appendSupplement(newContent, easyReview) : newContent)
+      const withReview = easyReview ? appendSupplement(newContent, easyReview) : newContent
+      setLoadedContent(focus ? appendSupplement(withReview, focus) : withReview)
     }).catch(() => {
       clearTimeout(slow)
       if (!cancelled) setLoadError('题库数据暂时加载失败，请检查网络后重试。')
@@ -1448,6 +1463,13 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   }
 
   function selectTopic(nextTopic) {
+    if (viewMode === 'tests') {
+      if (nextTopic === FOUR_FOCUS) {
+        changeTestSources([FOUR_FOCUS])
+        return
+      }
+      if (focusOnly) changeTestSources([])
+    }
     setTopic(nextTopic)
     setChapterId('')
     setJumpGroupId('')
@@ -1462,6 +1484,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   }
 
   function selectChapter(nextChapterId) {
+    if (focusOnly) changeTestSources([])
     const chapter = chapterTree.flatMap((item) => item.chapters).find((item) => item.id === nextChapterId)
     if (!chapter) return
     setChapterId(nextChapterId)
@@ -1489,11 +1512,20 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   function changeTestSources(nextSources) {
     setSelectedTestSources(nextSources)
     const url = new URL(window.location.href)
-    if (url.searchParams.has('paper')) {
+    if (nextSources.length === 1 && nextSources[0] === FOUR_FOCUS) {
+      url.searchParams.set('paper', subject + '-four-focus')
+      setSearch('')
+      setTypeFilter('全部题型')
+      setFavoritesOnly(false)
+    } else {
       url.searchParams.delete('paper')
-      url.searchParams.set('subject', subject)
-      window.history.replaceState(null, '', url)
     }
+    if (nextSources.includes(FOUR_FOCUS) || focusOnly) {
+      setTopic('全部')
+      setChapterId('')
+    }
+    url.searchParams.set('subject', subject)
+    window.history.replaceState(null, '', url)
     setJumpGroupId('')
     setGroupIndex(0)
   }
@@ -1502,10 +1534,12 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     if (nextSubject === subject) return
     const nextConfig = SUBJECTS[nextSubject]
     setSubject(nextSubject)
-    setSelectedTestSources([])
+    const keepFocus = focusOnly && FOUR_FOCUS_LOADERS[nextSubject]
+    setSelectedTestSources(keepFocus ? [FOUR_FOCUS] : [])
     const url = new URL(window.location.href)
     url.searchParams.set('subject', nextSubject)
-    url.searchParams.delete('paper')
+    if (keepFocus) url.searchParams.set('paper', nextSubject + '-four-focus')
+    else url.searchParams.delete('paper')
     window.history.replaceState(null, '', url)
     setTopic(viewMode === 'tests' ? '全部' : nextConfig.defaultTopic)
     setChapterId('')
@@ -1581,7 +1615,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
             <div className="topic-nav-label">系统 / 讲义章节</div>
             {chapterTree.map(({ topic: system, chapters }) => (
               <div className="topic-tree" key={system}>
-                <button className={`topic-link ${topic === system && !chapterId ? 'active' : ''}`} onClick={() => selectTopic(system)} aria-expanded={topic === system}>
+                <button className={`topic-link ${(focusOnly ? system === FOUR_FOCUS : topic === system && !chapterId) ? 'active' : ''}`} onClick={() => selectTopic(system)} aria-expanded={topic === system}>
                   <span className="topic-icon"><Icon name={TOPIC_ICONS[system]} size={22} /></span><span>{system}</span><span className="topic-counts"><em>{counts[system] || 0}</em>{favoriteCounts.byTopic[system] ? <small title={`${favoriteCounts.byTopic[system]} 个收藏题组`}><Icon name="bookmarkFill" size={10} />{favoriteCounts.byTopic[system]}</small> : null}</span>
                 </button>
                 {topic === system && chapters.length > 0 && <div className="chapter-nav" aria-label={`${system}讲义章节`}>
@@ -1601,7 +1635,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           <div id="study-chapter-controls" hidden={topbarCollapsed}>
             <div className="mobile-topic-row">
               <button className="text-button directory-button" onClick={() => setSidebarCollapsed((value) => !value)}><Icon name={sidebarCollapsed ? 'right' : 'left'} size={16} />{sidebarCollapsed ? '章节' : '收起目录'}</button>
-              <select value={topic} onChange={(event) => selectTopic(event.target.value)} aria-label="选择系统">{content.topics.map((item) => <option key={item}>{item}</option>)}</select>
+              <select value={focusOnly ? FOUR_FOCUS : topic} onChange={(event) => selectTopic(event.target.value)} aria-label="选择系统">{content.topics.map((item) => <option key={item}>{item}</option>)}</select>
               <select value={chapterId} onChange={(event) => event.target.value ? selectChapter(event.target.value) : selectTopic(topic)} aria-label="选择讲义章节"><option value="">全部讲义章节</option>{chapterTree.map(({ topic: system, chapters }) => chapters.length > 0 ? <optgroup key={system} label={system}>{chapters.map((chapter) => <option key={chapter.id} value={chapter.id}>{chapter.title}</option>)}</optgroup> : null)}</select>
               {viewMode === 'tests' && <TestSourceFilter key={subject} categories={testSourceCategories} selected={selectedTestSources} onChange={changeTestSources} />}
               <button className={`text-button mobile-favorite-button ${favoritesOnly ? 'selected' : ''}`} onClick={toggleFavoriteNotebook} aria-pressed={favoritesOnly}><Icon name={favoritesOnly ? 'bookmarkFill' : 'bookmark'} size={16} />收藏本 {currentFavoriteCount}</button>
@@ -1621,7 +1655,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           {!filteredGroups.length && <div className="empty-state"><div className="empty-state-icon"><Icon name={favoritesOnly ? 'bookmark' : 'search'} size={22} /></div><h1>{favoritesOnly ? `${notebookName}暂无题组` : '当前筛选下没有题组'}</h1><p>{favoritesOnly ? '点击题组右上角的“收藏”后，它会自动进入当前科目与章节的收藏本。' : '请尝试清除搜索词、切换章节或选择其他题型。'}</p><button className="primary-button" onClick={favoritesOnly ? showAllGroupsInChapter : () => { setTopic('全部'); setChapterId(''); setJumpGroupId(''); setSearch(''); setTypeFilter('全部题型'); setSelectedTestSources([]); setGroupIndex(0) }}>{favoritesOnly ? '返回本章全部题组' : '显示全部题库'} <Icon name="arrow" size={17} /></button></div>}
           {filteredGroups.length > 0 && <div className={`study-content ${group.originalMatching ? 'original-matching' : ''}`} data-study-content>
           {favoritesOnly && <div className="favorite-notebook-banner"><span className="favorite-notebook-icon"><Icon name="bookmarkFill" size={18} /></span><div><strong>{notebookName}</strong><small>正在复习已收藏题组 · 共 {filteredGroups.length} 组</small></div><button onClick={showAllGroupsInChapter}>退出收藏本</button></div>}
-          <div className="breadcrumb"><span>{group.topic || '综合'}</span>{currentChapter ? <><Icon name="chevron" size={13} /><span>{currentChapter.title}</span></> : null}<Icon name="chevron" size={13} /><span>{viewMode === 'tests' ? testSourceCategory(group) || '补充练习' : group.questionAuthor ? group.kindLabel : group.supplement ? '教师补充' : group.kindLabel}</span>{group.hideSource ? null : <><Icon name="chevron" size={13} /><strong>原题第 {group.page} 页</strong></>}</div>
+          <div className="breadcrumb"><span>{group.topic === FOUR_FOCUS ? group.sourceSection : group.topic || '综合'}</span>{currentChapter ? <><Icon name="chevron" size={13} /><span>{currentChapter.title}</span></> : null}<Icon name="chevron" size={13} /><span>{viewMode === 'tests' ? testSourceCategory(group) || '补充练习' : group.questionAuthor ? group.kindLabel : group.supplement ? '教师补充' : group.kindLabel}</span>{group.hideSource ? null : <><Icon name="chevron" size={13} /><strong>原题第 {group.page} 页</strong></>}</div>
           <div className="content-heading">
             <div><h1>{group.title || '题库原题'}</h1>{groupNotice && <p>{groupNotice}</p>}</div>
             <div className="heading-actions"><button className={`ghost-button ${favorite ? 'selected' : ''}`} onClick={toggleFavorite} aria-pressed={favorite} title={`${favorite ? `从${group.topic}收藏本移除` : `收藏到${group.topic}收藏本`} · Option（⌥）收藏 / 取消收藏`}><Icon name={favorite ? 'bookmarkFill' : 'bookmark'} size={17} />{favorite ? '已收藏' : '收藏'}</button><button className="ghost-button" onClick={() => setShowNote((value) => !value)}><Icon name="note" size={17} />笔记</button></div>
@@ -1687,7 +1721,7 @@ function TestSourceFilter({ categories, selected, onChange }) {
     event.currentTarget.querySelector('summary').focus()
   }
 
-  const label = selected.length ? `已选 ${selected.length} 个来源` : '全部来源'
+  const label = selected.length === 1 && selected[0] === FOUR_FOCUS ? FOUR_FOCUS : selected.length ? `已选 ${selected.length} 个来源` : '全部来源'
   return (
     <details className="test-source-filter" ref={menuRef} onKeyDown={closeOnEscape}>
       <summary aria-label={`题目来源，${label}`}>{label}</summary>
@@ -1885,6 +1919,7 @@ function QuestionStudyNotes({ stem }) {
   const references = stem.explanationReferences || []
   if (!stem.explanation && !connections.length) return null
   return <section className="question-study-notes" aria-label="解析与知识点串联">
+    {stem.reviewFocus && <div className="review-focus"><h3>晚课重点</h3><p>{stem.reviewFocus}</p></div>}
     {stem.explanation ? <div className="question-explanation"><h3>{stem.explanationHeading || '解析'}</h3><p>{stem.explanation}</p></div> : null}
     {connections.length ? <div className="question-connections"><h3>知识点串联</h3><ul>{connections.map((connection, index) => <li key={index}>{connection}</li>)}</ul></div> : null}
     {references.length ? <div className="question-connections"><h3>核对依据</h3><ul>{references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.title}</a></li>)}</ul></div> : null}
@@ -1915,6 +1950,25 @@ function PoliticsEvidence({ group, submitted, mobileEvidence, evidenceCollapsed,
 
 function EvidencePanel({ subject, content, group, page, sourceName, submitted, setShowSource, setShowLectureEvidence, mobileEvidence, setMobileEvidence, evidenceCollapsed, setEvidenceCollapsed }) {
   if (subject === 'politics') return <PoliticsEvidence {...{ group, submitted, mobileEvidence, evidenceCollapsed, setEvidenceCollapsed, setMobileEvidence, setShowLectureEvidence }} />
+  if (group.topic === FOUR_FOCUS) {
+    return <aside className={['evidence-panel', mobileEvidence && 'mobile-visible', evidenceCollapsed && 'is-collapsed'].filter(Boolean).join(' ')}>
+      <div className="evidence-rail"><button className="evidence-toggle" onClick={() => setEvidenceCollapsed(false)} aria-label="展开讲义栏"><Icon name="left" size={17} /></button><span className="evidence-rail-label">复习笔记</span></div>
+      <div className="evidence-panel-content">
+        <div className="evidence-section focus-panel">
+          <div className="evidence-title"><span className="evidence-icon"><Icon name="book" size={18} /></span><div><h2>复习笔记</h2><p>{group.sourceText}</p></div>
+            <button className="evidence-toggle desktop-evidence-toggle" onClick={() => setEvidenceCollapsed(true)} aria-label="收起讲义栏"><Icon name="right" size={17} /></button>
+            <button className="panel-close mobile-panel-close" onClick={() => setMobileEvidence(false)} aria-label="关闭讲义"><Icon name="close" size={16} /></button>
+          </div>
+          <div className="focus-source-note"><strong>{group.sourceSection}</strong>
+            <p>{group.stems[0].reviewFocus ? '12 月 13 日晚课勾题' : '卷四全题复习（不含医学人文）'}</p>
+            {submitted
+              ? <p>笔记答案　<strong>{group.stems[0].answer.join('、')}</strong></p>
+              : <p>提交后查看{group.stems[0].reviewFocus ? '晚课重点和' : ''}逐题解析。</p>}
+          </div>
+        </div>
+      </div>
+    </aside>
+  }
   const lectureItems = group.lectureIds.map((id) => content.lectures.find((lecture) => lecture.id === id)).filter(Boolean)
   const collectionTitle = group.supplementOnly ? group.lectureEvidence?.sourceFile : content.meta.lectureCollectionTitle
   const lectureDescription = collectionTitle ?? (lectureItems.length ? `已关联 ${lectureItems.length} 份讲义` : '按章节关联讲义')

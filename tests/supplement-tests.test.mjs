@@ -112,3 +112,36 @@ test('easy review stays in supplementary tests and every question has a valid an
     }
   }
 })
+
+test('四套卷重点 combines five subjects, only marked questions in I–III, and all non-humanities questions in IV', () => {
+  const counts = { physiology: 57, biochemistry: 54, pathology: 44, med: 99, surgery: 96 }
+  const papers = catalog.filter(paper => paper.category === '四套卷重点')
+  assert.equal(papers.length, 5)
+  const questions = new Map()
+  for (const paper of papers) {
+    const content = read(paper.sourceFile)
+    assert.equal(paper.stemCount, counts[paper.subject])
+    assert.equal(scopeTestContent(content, null).groups.length, 0)
+    for (const group of content.groups) {
+      const [, volume, number] = group.id.match(/-four-focus-([1-4])-(\d{3})$/)
+      const id = volume + '-' + Number(number)
+      assert.ok(!questions.has(id))
+      const [stem] = group.stems
+      assert.ok(group.supplement && group.showOptionText && stem.text && stem.explanation)
+      assert.deepEqual(group.options.map(o => o.key), ['A', 'B', 'C', 'D'])
+      assert.ok(group.options.every(o => o.label.trim()))
+      assert.match(stem.answer.join(''), /^[A-D]+$/)
+      assert.equal(stem.answer.length > 1, Number(number) >= 136)
+      assert.equal(Boolean(stem.reviewFocus), volume !== '4')
+      if (Number(number) >= 68 && Number(number) <= 107) assert.ok(group.promptContext)
+      questions.set(id, stem)
+    }
+  }
+  assert.deepEqual(['1', '2', '3', '4'].map(v => [...questions.keys()].filter(id => id.startsWith(v + '-')).length), [58, 86, 49, 157])
+  for (let n = 1; n <= 165; n++) assert.equal(questions.has('4-' + n), n < 108 || n > 115)
+  for (const id of ['2-121', '2-122', '2-123', '3-97', '3-158', '3-159']) assert.ok(!questions.has(id))
+  assert.deepEqual(questions.get('1-1').answer, ['B'])
+  assert.match(questions.get('1-1').reviewFocus, /B、D/)
+  assert.match(questions.get('3-84').reviewFocus, /120、1/)
+  assert.deepEqual(questions.get('4-104').answer, ['D'])
+})
