@@ -145,3 +145,33 @@ test('四套卷重点 combines five subjects, only marked questions in I–III, 
   assert.match(questions.get('3-84').reviewFocus, /120、1/)
   assert.deepEqual(questions.get('4-104').answer, ['D'])
 })
+
+test('四套卷重点 links every question to annotated lecture pages and uses the selected editions', () => {
+  const images = new Set()
+  const editions = {
+    physiology: '27跟课生理合集【带导图】.pdf',
+    biochemistry: '【精编版】生化合集.pdf',
+    pathology: '27病理精编版合集【不带导图】.pdf',
+    med: '27跟课版内科合集【不带导图】.pdf',
+    surgery: '27 外科跟课合集【带导图】.pdf',
+  }
+  for (const paper of catalog.filter(paper => paper.category === '四套卷重点')) {
+    for (const group of read(paper.sourceFile).groups) {
+      const pages = group.lectureEvidencePages
+      assert.ok(pages.length > 0, group.id)
+      assert.deepEqual(group.lectureEvidence, pages[0])
+      assert.equal(new Set(pages.map(page => page.image)).size, pages.length)
+      for (const page of pages) {
+        const [, subject, index] = page.image.match(/^site-assets\/four-focus\/([a-z]+)-(\d{3})\.avif$/)
+        assert.ok(editions[subject])
+        assert.equal(page.sourceFile, editions[subject])
+        assert.equal(page.page, Number(index))
+        if (images.has(page.image)) continue
+        const file = readFileSync(new URL(`../public/${page.image}`, import.meta.url))
+        assert.equal(file.toString('ascii', 4, 12), 'ftypavif', page.image)
+        images.add(page.image)
+      }
+    }
+  }
+  assert.equal(images.size, readdirSync(new URL('../public/site-assets/four-focus/', import.meta.url)).filter(name => name.endsWith('.avif')).length)
+})

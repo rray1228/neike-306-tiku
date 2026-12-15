@@ -1948,8 +1948,26 @@ function PoliticsEvidence({ group, submitted, mobileEvidence, evidenceCollapsed,
   </aside>
 }
 
+function LectureImages({ pages, onOpen }) {
+  return pages.map((evidence) => (
+    <div className="evidence-section lecture-proof" key={evidence.image}>
+      <div className="lecture-proof-heading">
+        <span>{evidence.questionNumbers?.length ? `第 ${evidence.questionNumbers.join('、')} 题对应讲义` : '对应讲义页'}{evidence.optionKeys?.length ? ` · 选项 ${evidence.optionKeys.join('、')}` : ''}</span>
+        <strong>{evidence.title}</strong>
+        <p>{evidence.knowledgePoints?.length ? `${evidence.knowledgePoints.join('；')}。点击图片放大查看。` : '本题组对应的讲义原页，可点击图片放大查看。'}</p>
+      </div>
+      <button className="lecture-proof-image" onClick={() => onOpen(evidence)} aria-label={`放大查看${evidence.title}`}>
+        <img src={assetPath(evidence.image)} alt={`${evidence.title}原页`} loading="lazy" />
+        <span><Icon name="eye" size={16} />点击放大查看讲义原页</span>
+      </button>
+    </div>
+  ))
+}
+
 function EvidencePanel({ subject, content, group, page, sourceName, submitted, setShowSource, setShowLectureEvidence, mobileEvidence, setMobileEvidence, evidenceCollapsed, setEvidenceCollapsed }) {
   if (subject === 'politics') return <PoliticsEvidence {...{ group, submitted, mobileEvidence, evidenceCollapsed, setEvidenceCollapsed, setMobileEvidence, setShowLectureEvidence }} />
+  const currentEvidence = group.lectureEvidence
+  const evidencePages = group.lectureEvidencePages?.length ? group.lectureEvidencePages : (currentEvidence ? [currentEvidence] : [])
   if (group.topic === FOUR_FOCUS) {
     return <aside className={['evidence-panel', mobileEvidence && 'mobile-visible', evidenceCollapsed && 'is-collapsed'].filter(Boolean).join(' ')}>
       <div className="evidence-rail"><button className="evidence-toggle" onClick={() => setEvidenceCollapsed(false)} aria-label="展开讲义栏"><Icon name="left" size={17} /></button><span className="evidence-rail-label">复习笔记</span></div>
@@ -1966,6 +1984,8 @@ function EvidencePanel({ subject, content, group, page, sourceName, submitted, s
               : <p>提交后查看{group.stems[0].reviewFocus ? '晚课重点和' : ''}逐题解析。</p>}
           </div>
         </div>
+        {group.lectureEvidenceNotice ? <p className="lecture-evidence-notice">{group.lectureEvidenceNotice}</p> : null}
+        <LectureImages pages={evidencePages} onOpen={setShowLectureEvidence} />
       </div>
     </aside>
   }
@@ -1975,8 +1995,6 @@ function EvidencePanel({ subject, content, group, page, sourceName, submitted, s
   const supplementDescription = group.questionAuthor
     ? '按考点归入现有章节 · 答案沿用原稿'
     : ['按考点归入讲义', group.supplementNotice ?? '答案尚未逐项复核'].filter(Boolean).join('；')
-  const currentEvidence = group.lectureEvidence
-  const evidencePages = group.lectureEvidencePages?.length ? group.lectureEvidencePages : (currentEvidence ? [currentEvidence] : [])
   const currentEvidenceLocation = currentEvidence?.pageLabel || (typeof currentEvidence?.page === 'number' ? `对应第 ${currentEvidence.page} 页` : (currentEvidence?.page ? `对应${currentEvidence.page}` : '已关联讲义'))
   return (
     <aside className={`evidence-panel ${mobileEvidence ? 'mobile-visible' : ''} ${evidenceCollapsed ? 'is-collapsed' : ''}`}>
@@ -1995,7 +2013,7 @@ function EvidencePanel({ subject, content, group, page, sourceName, submitted, s
       </div>
       {group.lectureEvidenceNotice ? <p className="lecture-evidence-notice">{group.lectureEvidenceNotice}</p> : null}
       {group.lectureSummary?.length ? <div className="evidence-section lecture-summary"><div className="lecture-summary-heading"><span>讲义要点</span><strong>{group.title}</strong></div><ul>{group.lectureSummary.map((item, index) => <li key={index}>{item}</li>)}</ul></div> : null}
-      {evidencePages.map((evidence) => <div className="evidence-section lecture-proof" key={evidence.image}><div className="lecture-proof-heading"><span>{evidence.questionNumbers?.length ? `第 ${evidence.questionNumbers.join('、')} 题对应讲义` : '对应讲义页'}{evidence.optionKeys?.length ? ` · 选项 ${evidence.optionKeys.join('、')}` : ''}</span><strong>{evidence.title}</strong><p>{evidence.knowledgePoints?.length ? `${evidence.knowledgePoints.join('；')}。点击图片放大查看。` : '本题组对应的讲义原页，可点击图片放大查看。'}</p></div><button className="lecture-proof-image" onClick={() => setShowLectureEvidence(evidence)} aria-label={`放大查看${evidence.title}`}><img src={assetPath(evidence.image)} alt={`${evidence.title}原页`} loading="lazy" /><span><Icon name="eye" size={16} />点击放大查看讲义原页</span></button></div>)}
+      <LectureImages pages={evidencePages} onOpen={setShowLectureEvidence} />
       {page?.image ? <div className="source-thumb"><img src={assetPath(page.image)} alt={`题库原题第 ${group.page} 页`} /><button onClick={() => setShowSource(true)}><Icon name="eye" size={16} /></button></div> : null}
       </div>
     </aside>

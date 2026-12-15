@@ -45,7 +45,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 17 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 52,
+        "pageLabel": "合集 PDF 第 52 页",
+        "title": "生化精编版 · 第 52 页",
+        "image": "site-assets/four-focus/biochemistry-052.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 52,
+          "pageLabel": "合集 PDF 第 52 页",
+          "title": "生化精编版 · 第 52 页",
+          "image": "site-assets/four-focus/biochemistry-052.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 54,
+          "pageLabel": "合集 PDF 第 54 页",
+          "title": "生化精编版 · 第 54 页",
+          "image": "site-assets/four-focus/biochemistry-054.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-017",
@@ -92,7 +115,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 17 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 114,
+        "pageLabel": "合集 PDF 第 114 页",
+        "title": "生化精编版 · 第 114 页",
+        "image": "site-assets/four-focus/biochemistry-114.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 114,
+          "pageLabel": "合集 PDF 第 114 页",
+          "title": "生化精编版 · 第 114 页",
+          "image": "site-assets/four-focus/biochemistry-114.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 115,
+          "pageLabel": "合集 PDF 第 115 页",
+          "title": "生化精编版 · 第 115 页",
+          "image": "site-assets/four-focus/biochemistry-115.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-017",
@@ -138,7 +184,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 17 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 151,
+        "pageLabel": "合集 PDF 第 151 页",
+        "title": "生化精编版 · 第 151 页",
+        "image": "site-assets/four-focus/biochemistry-151.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 151,
+          "pageLabel": "合集 PDF 第 151 页",
+          "title": "生化精编版 · 第 151 页",
+          "image": "site-assets/four-focus/biochemistry-151.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-018",
@@ -185,7 +247,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 18 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 90,
+        "pageLabel": "合集 PDF 第 90 页",
+        "title": "生化精编版 · 第 90 页",
+        "image": "site-assets/four-focus/biochemistry-090.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 90,
+          "pageLabel": "合集 PDF 第 90 页",
+          "title": "生化精编版 · 第 90 页",
+          "image": "site-assets/four-focus/biochemistry-090.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 61,
+          "pageLabel": "合集 PDF 第 61 页",
+          "title": "生化精编版 · 第 61 页",
+          "image": "site-assets/four-focus/biochemistry-061.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-018",
@@ -231,7 +316,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 18 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 96,
+        "pageLabel": "合集 PDF 第 96 页",
+        "title": "生化精编版 · 第 96 页",
+        "image": "site-assets/four-focus/biochemistry-096.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 96,
+          "pageLabel": "合集 PDF 第 96 页",
+          "title": "生化精编版 · 第 96 页",
+          "image": "site-assets/four-focus/biochemistry-096.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-019",
@@ -278,7 +379,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 19 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 42,
+        "pageLabel": "合集 PDF 第 42 页",
+        "title": "生化精编版 · 第 42 页",
+        "image": "site-assets/four-focus/biochemistry-042.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 42,
+          "pageLabel": "合集 PDF 第 42 页",
+          "title": "生化精编版 · 第 42 页",
+          "image": "site-assets/four-focus/biochemistry-042.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-019",
@@ -325,7 +442,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 19 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 5,
+        "pageLabel": "合集 PDF 第 5 页",
+        "title": "生化精编版 · 第 5 页",
+        "image": "site-assets/four-focus/biochemistry-005.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 5,
+          "pageLabel": "合集 PDF 第 5 页",
+          "title": "生化精编版 · 第 5 页",
+          "image": "site-assets/four-focus/biochemistry-005.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 26,
+          "pageLabel": "合集 PDF 第 26 页",
+          "title": "生化精编版 · 第 26 页",
+          "image": "site-assets/four-focus/biochemistry-026.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-019",
@@ -371,7 +511,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 19 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 23,
+        "pageLabel": "合集 PDF 第 23 页",
+        "title": "生化精编版 · 第 23 页",
+        "image": "site-assets/four-focus/biochemistry-023.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 23,
+          "pageLabel": "合集 PDF 第 23 页",
+          "title": "生化精编版 · 第 23 页",
+          "image": "site-assets/four-focus/biochemistry-023.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 26,
+          "pageLabel": "合集 PDF 第 26 页",
+          "title": "生化精编版 · 第 26 页",
+          "image": "site-assets/four-focus/biochemistry-026.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-020",
@@ -418,7 +581,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 20 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 16,
+        "pageLabel": "合集 PDF 第 16 页",
+        "title": "生化精编版 · 第 16 页",
+        "image": "site-assets/four-focus/biochemistry-016.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 16,
+          "pageLabel": "合集 PDF 第 16 页",
+          "title": "生化精编版 · 第 16 页",
+          "image": "site-assets/four-focus/biochemistry-016.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 15,
+          "pageLabel": "合集 PDF 第 15 页",
+          "title": "生化精编版 · 第 15 页",
+          "image": "site-assets/four-focus/biochemistry-015.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-020",
@@ -464,7 +650,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 20 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 37,
+        "pageLabel": "合集 PDF 第 37 页",
+        "title": "生化精编版 · 第 37 页",
+        "image": "site-assets/four-focus/biochemistry-037.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 37,
+          "pageLabel": "合集 PDF 第 37 页",
+          "title": "生化精编版 · 第 37 页",
+          "image": "site-assets/four-focus/biochemistry-037.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 49,
+          "pageLabel": "合集 PDF 第 49 页",
+          "title": "生化精编版 · 第 49 页",
+          "image": "site-assets/four-focus/biochemistry-049.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-021",
@@ -511,7 +720,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 21 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 8,
+        "pageLabel": "合集 PDF 第 8 页",
+        "title": "生化精编版 · 第 8 页",
+        "image": "site-assets/four-focus/biochemistry-008.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 8,
+          "pageLabel": "合集 PDF 第 8 页",
+          "title": "生化精编版 · 第 8 页",
+          "image": "site-assets/four-focus/biochemistry-008.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-021",
@@ -557,7 +782,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 21 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 14,
+        "pageLabel": "合集 PDF 第 14 页",
+        "title": "生化精编版 · 第 14 页",
+        "image": "site-assets/four-focus/biochemistry-014.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 14,
+          "pageLabel": "合集 PDF 第 14 页",
+          "title": "生化精编版 · 第 14 页",
+          "image": "site-assets/four-focus/biochemistry-014.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 44,
+          "pageLabel": "合集 PDF 第 44 页",
+          "title": "生化精编版 · 第 44 页",
+          "image": "site-assets/four-focus/biochemistry-044.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-022",
@@ -604,7 +852,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 22 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 41,
+        "pageLabel": "合集 PDF 第 41 页",
+        "title": "生化精编版 · 第 41 页",
+        "image": "site-assets/four-focus/biochemistry-041.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 41,
+          "pageLabel": "合集 PDF 第 41 页",
+          "title": "生化精编版 · 第 41 页",
+          "image": "site-assets/four-focus/biochemistry-041.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 42,
+          "pageLabel": "合集 PDF 第 42 页",
+          "title": "生化精编版 · 第 42 页",
+          "image": "site-assets/four-focus/biochemistry-042.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-022",
@@ -651,7 +922,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 22 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 76,
+        "pageLabel": "合集 PDF 第 76 页",
+        "title": "生化精编版 · 第 76 页",
+        "image": "site-assets/four-focus/biochemistry-076.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 76,
+          "pageLabel": "合集 PDF 第 76 页",
+          "title": "生化精编版 · 第 76 页",
+          "image": "site-assets/four-focus/biochemistry-076.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 75,
+          "pageLabel": "合集 PDF 第 75 页",
+          "title": "生化精编版 · 第 75 页",
+          "image": "site-assets/four-focus/biochemistry-075.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-022",
@@ -698,7 +992,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 22 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 63,
+        "pageLabel": "合集 PDF 第 63 页",
+        "title": "生化精编版 · 第 63 页",
+        "image": "site-assets/four-focus/biochemistry-063.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 63,
+          "pageLabel": "合集 PDF 第 63 页",
+          "title": "生化精编版 · 第 63 页",
+          "image": "site-assets/four-focus/biochemistry-063.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 64,
+          "pageLabel": "合集 PDF 第 64 页",
+          "title": "生化精编版 · 第 64 页",
+          "image": "site-assets/four-focus/biochemistry-064.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-022",
@@ -744,7 +1061,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 22 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 65,
+        "pageLabel": "合集 PDF 第 65 页",
+        "title": "生化精编版 · 第 65 页",
+        "image": "site-assets/four-focus/biochemistry-065.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 65,
+          "pageLabel": "合集 PDF 第 65 页",
+          "title": "生化精编版 · 第 65 页",
+          "image": "site-assets/four-focus/biochemistry-065.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-023",
@@ -791,7 +1124,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 23 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 25,
+        "pageLabel": "合集 PDF 第 25 页",
+        "title": "生化精编版 · 第 25 页",
+        "image": "site-assets/four-focus/biochemistry-025.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 25,
+          "pageLabel": "合集 PDF 第 25 页",
+          "title": "生化精编版 · 第 25 页",
+          "image": "site-assets/four-focus/biochemistry-025.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-023",
@@ -837,7 +1186,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 23 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 77,
+        "pageLabel": "合集 PDF 第 77 页",
+        "title": "生化精编版 · 第 77 页",
+        "image": "site-assets/four-focus/biochemistry-077.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 77,
+          "pageLabel": "合集 PDF 第 77 页",
+          "title": "生化精编版 · 第 77 页",
+          "image": "site-assets/four-focus/biochemistry-077.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 72,
+          "pageLabel": "合集 PDF 第 72 页",
+          "title": "生化精编版 · 第 72 页",
+          "image": "site-assets/four-focus/biochemistry-072.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-024",
@@ -884,7 +1256,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 24 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 71,
+        "pageLabel": "合集 PDF 第 71 页",
+        "title": "生化精编版 · 第 71 页",
+        "image": "site-assets/four-focus/biochemistry-071.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 71,
+          "pageLabel": "合集 PDF 第 71 页",
+          "title": "生化精编版 · 第 71 页",
+          "image": "site-assets/four-focus/biochemistry-071.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 72,
+          "pageLabel": "合集 PDF 第 72 页",
+          "title": "生化精编版 · 第 72 页",
+          "image": "site-assets/four-focus/biochemistry-072.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-024",
@@ -931,7 +1326,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 24 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 126,
+        "pageLabel": "合集 PDF 第 126 页",
+        "title": "生化精编版 · 第 126 页",
+        "image": "site-assets/four-focus/biochemistry-126.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 126,
+          "pageLabel": "合集 PDF 第 126 页",
+          "title": "生化精编版 · 第 126 页",
+          "image": "site-assets/four-focus/biochemistry-126.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-024",
@@ -978,7 +1389,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 24 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 71,
+        "pageLabel": "合集 PDF 第 71 页",
+        "title": "生化精编版 · 第 71 页",
+        "image": "site-assets/four-focus/biochemistry-071.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 71,
+          "pageLabel": "合集 PDF 第 71 页",
+          "title": "生化精编版 · 第 71 页",
+          "image": "site-assets/four-focus/biochemistry-071.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 79,
+          "pageLabel": "合集 PDF 第 79 页",
+          "title": "生化精编版 · 第 79 页",
+          "image": "site-assets/four-focus/biochemistry-079.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-024",
@@ -1024,7 +1458,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 24 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 132,
+        "pageLabel": "合集 PDF 第 132 页",
+        "title": "生化精编版 · 第 132 页",
+        "image": "site-assets/four-focus/biochemistry-132.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 132,
+          "pageLabel": "合集 PDF 第 132 页",
+          "title": "生化精编版 · 第 132 页",
+          "image": "site-assets/four-focus/biochemistry-132.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-025",
@@ -1071,7 +1521,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 25 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 139,
+        "pageLabel": "合集 PDF 第 139 页",
+        "title": "生化精编版 · 第 139 页",
+        "image": "site-assets/four-focus/biochemistry-139.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 139,
+          "pageLabel": "合集 PDF 第 139 页",
+          "title": "生化精编版 · 第 139 页",
+          "image": "site-assets/four-focus/biochemistry-139.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 146,
+          "pageLabel": "合集 PDF 第 146 页",
+          "title": "生化精编版 · 第 146 页",
+          "image": "site-assets/four-focus/biochemistry-146.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-025",
@@ -1118,7 +1591,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 25 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 125,
+        "pageLabel": "合集 PDF 第 125 页",
+        "title": "生化精编版 · 第 125 页",
+        "image": "site-assets/four-focus/biochemistry-125.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 125,
+          "pageLabel": "合集 PDF 第 125 页",
+          "title": "生化精编版 · 第 125 页",
+          "image": "site-assets/four-focus/biochemistry-125.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 131,
+          "pageLabel": "合集 PDF 第 131 页",
+          "title": "生化精编版 · 第 131 页",
+          "image": "site-assets/four-focus/biochemistry-131.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-025",
@@ -1164,7 +1660,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 25 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 145,
+        "pageLabel": "合集 PDF 第 145 页",
+        "title": "生化精编版 · 第 145 页",
+        "image": "site-assets/four-focus/biochemistry-145.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 145,
+          "pageLabel": "合集 PDF 第 145 页",
+          "title": "生化精编版 · 第 145 页",
+          "image": "site-assets/four-focus/biochemistry-145.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 146,
+          "pageLabel": "合集 PDF 第 146 页",
+          "title": "生化精编版 · 第 146 页",
+          "image": "site-assets/four-focus/biochemistry-146.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-026",
@@ -1211,7 +1730,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 26 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 155,
+        "pageLabel": "合集 PDF 第 155 页",
+        "title": "生化精编版 · 第 155 页",
+        "image": "site-assets/four-focus/biochemistry-155.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 155,
+          "pageLabel": "合集 PDF 第 155 页",
+          "title": "生化精编版 · 第 155 页",
+          "image": "site-assets/four-focus/biochemistry-155.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 154,
+          "pageLabel": "合集 PDF 第 154 页",
+          "title": "生化精编版 · 第 154 页",
+          "image": "site-assets/four-focus/biochemistry-154.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-026",
@@ -1257,7 +1799,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 26 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 154,
+        "pageLabel": "合集 PDF 第 154 页",
+        "title": "生化精编版 · 第 154 页",
+        "image": "site-assets/four-focus/biochemistry-154.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 154,
+          "pageLabel": "合集 PDF 第 154 页",
+          "title": "生化精编版 · 第 154 页",
+          "image": "site-assets/four-focus/biochemistry-154.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-027",
@@ -1304,7 +1862,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 27 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 170,
+        "pageLabel": "合集 PDF 第 170 页",
+        "title": "生化精编版 · 第 170 页",
+        "image": "site-assets/four-focus/biochemistry-170.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 170,
+          "pageLabel": "合集 PDF 第 170 页",
+          "title": "生化精编版 · 第 170 页",
+          "image": "site-assets/four-focus/biochemistry-170.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 163,
+          "pageLabel": "合集 PDF 第 163 页",
+          "title": "生化精编版 · 第 163 页",
+          "image": "site-assets/four-focus/biochemistry-163.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-027",
@@ -1350,7 +1931,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 27 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 166,
+        "pageLabel": "合集 PDF 第 166 页",
+        "title": "生化精编版 · 第 166 页",
+        "image": "site-assets/four-focus/biochemistry-166.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 166,
+          "pageLabel": "合集 PDF 第 166 页",
+          "title": "生化精编版 · 第 166 页",
+          "image": "site-assets/four-focus/biochemistry-166.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 167,
+          "pageLabel": "合集 PDF 第 167 页",
+          "title": "生化精编版 · 第 167 页",
+          "image": "site-assets/four-focus/biochemistry-167.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-028",
@@ -1396,7 +2000,31 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 28 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 51,
+        "pageLabel": "合集 PDF 第 51 页",
+        "title": "生化精编版 · 第 51 页",
+        "image": "site-assets/four-focus/biochemistry-051.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 51,
+          "pageLabel": "合集 PDF 第 51 页",
+          "title": "生化精编版 · 第 51 页",
+          "image": "site-assets/four-focus/biochemistry-051.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 52,
+          "pageLabel": "合集 PDF 第 52 页",
+          "title": "生化精编版 · 第 52 页",
+          "image": "site-assets/four-focus/biochemistry-052.avif"
+        }
+      ],
+      "lectureEvidenceNotice": "相关知识 · 蛋白质的结构与变性。讲义未单列 SDS-PAGE，电泳原理见本题解析。"
     },
     {
       "id": "biochemistry-four-focus-2-120",
@@ -1443,7 +2071,23 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 120 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 163,
+        "pageLabel": "合集 PDF 第 163 页",
+        "title": "生化精编版 · 第 163 页",
+        "image": "site-assets/four-focus/biochemistry-163.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 163,
+          "pageLabel": "合集 PDF 第 163 页",
+          "title": "生化精编版 · 第 163 页",
+          "image": "site-assets/four-focus/biochemistry-163.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-120",
@@ -1489,7 +2133,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 120 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 42,
+        "pageLabel": "合集 PDF 第 42 页",
+        "title": "生化精编版 · 第 42 页",
+        "image": "site-assets/four-focus/biochemistry-042.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 42,
+          "pageLabel": "合集 PDF 第 42 页",
+          "title": "生化精编版 · 第 42 页",
+          "image": "site-assets/four-focus/biochemistry-042.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 48,
+          "pageLabel": "合集 PDF 第 48 页",
+          "title": "生化精编版 · 第 48 页",
+          "image": "site-assets/four-focus/biochemistry-048.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-3-121",
@@ -1536,7 +2203,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 121 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 42,
+        "pageLabel": "合集 PDF 第 42 页",
+        "title": "生化精编版 · 第 42 页",
+        "image": "site-assets/four-focus/biochemistry-042.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 42,
+          "pageLabel": "合集 PDF 第 42 页",
+          "title": "生化精编版 · 第 42 页",
+          "image": "site-assets/four-focus/biochemistry-042.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 46,
+          "pageLabel": "合集 PDF 第 46 页",
+          "title": "生化精编版 · 第 46 页",
+          "image": "site-assets/four-focus/biochemistry-046.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-121",
@@ -1582,7 +2272,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 121 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 35,
+        "pageLabel": "合集 PDF 第 35 页",
+        "title": "生化精编版 · 第 35 页",
+        "image": "site-assets/four-focus/biochemistry-035.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 35,
+          "pageLabel": "合集 PDF 第 35 页",
+          "title": "生化精编版 · 第 35 页",
+          "image": "site-assets/four-focus/biochemistry-035.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 45,
+          "pageLabel": "合集 PDF 第 45 页",
+          "title": "生化精编版 · 第 45 页",
+          "image": "site-assets/four-focus/biochemistry-045.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-122",
@@ -1629,7 +2342,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 122 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 103,
+        "pageLabel": "合集 PDF 第 103 页",
+        "title": "生化精编版 · 第 103 页",
+        "image": "site-assets/four-focus/biochemistry-103.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 103,
+          "pageLabel": "合集 PDF 第 103 页",
+          "title": "生化精编版 · 第 103 页",
+          "image": "site-assets/four-focus/biochemistry-103.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 106,
+          "pageLabel": "合集 PDF 第 106 页",
+          "title": "生化精编版 · 第 106 页",
+          "image": "site-assets/four-focus/biochemistry-106.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-122",
@@ -1675,7 +2411,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 122 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 169,
+        "pageLabel": "合集 PDF 第 169 页",
+        "title": "生化精编版 · 第 169 页",
+        "image": "site-assets/four-focus/biochemistry-169.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 169,
+          "pageLabel": "合集 PDF 第 169 页",
+          "title": "生化精编版 · 第 169 页",
+          "image": "site-assets/four-focus/biochemistry-169.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 175,
+          "pageLabel": "合集 PDF 第 175 页",
+          "title": "生化精编版 · 第 175 页",
+          "image": "site-assets/four-focus/biochemistry-175.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-123",
@@ -1722,7 +2481,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 123 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 103,
+        "pageLabel": "合集 PDF 第 103 页",
+        "title": "生化精编版 · 第 103 页",
+        "image": "site-assets/four-focus/biochemistry-103.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 103,
+          "pageLabel": "合集 PDF 第 103 页",
+          "title": "生化精编版 · 第 103 页",
+          "image": "site-assets/four-focus/biochemistry-103.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 106,
+          "pageLabel": "合集 PDF 第 106 页",
+          "title": "生化精编版 · 第 106 页",
+          "image": "site-assets/four-focus/biochemistry-106.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-123",
@@ -1768,7 +2550,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 123 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 169,
+        "pageLabel": "合集 PDF 第 169 页",
+        "title": "生化精编版 · 第 169 页",
+        "image": "site-assets/four-focus/biochemistry-169.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 169,
+          "pageLabel": "合集 PDF 第 169 页",
+          "title": "生化精编版 · 第 169 页",
+          "image": "site-assets/four-focus/biochemistry-169.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 175,
+          "pageLabel": "合集 PDF 第 175 页",
+          "title": "生化精编版 · 第 175 页",
+          "image": "site-assets/four-focus/biochemistry-175.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-142",
@@ -1817,7 +2622,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 142 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 25,
+        "pageLabel": "合集 PDF 第 25 页",
+        "title": "生化精编版 · 第 25 页",
+        "image": "site-assets/four-focus/biochemistry-025.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 25,
+          "pageLabel": "合集 PDF 第 25 页",
+          "title": "生化精编版 · 第 25 页",
+          "image": "site-assets/four-focus/biochemistry-025.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 27,
+          "pageLabel": "合集 PDF 第 27 页",
+          "title": "生化精编版 · 第 27 页",
+          "image": "site-assets/four-focus/biochemistry-027.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-142",
@@ -1867,7 +2695,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 142 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 58,
+        "pageLabel": "合集 PDF 第 58 页",
+        "title": "生化精编版 · 第 58 页",
+        "image": "site-assets/four-focus/biochemistry-058.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 58,
+          "pageLabel": "合集 PDF 第 58 页",
+          "title": "生化精编版 · 第 58 页",
+          "image": "site-assets/four-focus/biochemistry-058.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 25,
+          "pageLabel": "合集 PDF 第 25 页",
+          "title": "生化精编版 · 第 25 页",
+          "image": "site-assets/four-focus/biochemistry-025.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-142",
@@ -1914,7 +2765,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 142 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 31,
+        "pageLabel": "合集 PDF 第 31 页",
+        "title": "生化精编版 · 第 31 页",
+        "image": "site-assets/four-focus/biochemistry-031.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 31,
+          "pageLabel": "合集 PDF 第 31 页",
+          "title": "生化精编版 · 第 31 页",
+          "image": "site-assets/four-focus/biochemistry-031.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 30,
+          "pageLabel": "合集 PDF 第 30 页",
+          "title": "生化精编版 · 第 30 页",
+          "image": "site-assets/four-focus/biochemistry-030.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-143",
@@ -1963,7 +2837,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 143 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 69,
+        "pageLabel": "合集 PDF 第 69 页",
+        "title": "生化精编版 · 第 69 页",
+        "image": "site-assets/four-focus/biochemistry-069.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 69,
+          "pageLabel": "合集 PDF 第 69 页",
+          "title": "生化精编版 · 第 69 页",
+          "image": "site-assets/four-focus/biochemistry-069.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 61,
+          "pageLabel": "合集 PDF 第 61 页",
+          "title": "生化精编版 · 第 61 页",
+          "image": "site-assets/four-focus/biochemistry-061.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-143",
@@ -2012,7 +2909,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 143 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 92,
+        "pageLabel": "合集 PDF 第 92 页",
+        "title": "生化精编版 · 第 92 页",
+        "image": "site-assets/four-focus/biochemistry-092.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 92,
+          "pageLabel": "合集 PDF 第 92 页",
+          "title": "生化精编版 · 第 92 页",
+          "image": "site-assets/four-focus/biochemistry-092.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 93,
+          "pageLabel": "合集 PDF 第 93 页",
+          "title": "生化精编版 · 第 93 页",
+          "image": "site-assets/four-focus/biochemistry-093.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-143",
@@ -2060,7 +2980,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 143 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 163,
+        "pageLabel": "合集 PDF 第 163 页",
+        "title": "生化精编版 · 第 163 页",
+        "image": "site-assets/four-focus/biochemistry-163.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 163,
+          "pageLabel": "合集 PDF 第 163 页",
+          "title": "生化精编版 · 第 163 页",
+          "image": "site-assets/four-focus/biochemistry-163.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 105,
+          "pageLabel": "合集 PDF 第 105 页",
+          "title": "生化精编版 · 第 105 页",
+          "image": "site-assets/four-focus/biochemistry-105.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-144",
@@ -2110,7 +3053,37 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 144 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 45,
+        "pageLabel": "合集 PDF 第 45 页",
+        "title": "生化精编版 · 第 45 页",
+        "image": "site-assets/four-focus/biochemistry-045.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 45,
+          "pageLabel": "合集 PDF 第 45 页",
+          "title": "生化精编版 · 第 45 页",
+          "image": "site-assets/four-focus/biochemistry-045.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 35,
+          "pageLabel": "合集 PDF 第 35 页",
+          "title": "生化精编版 · 第 35 页",
+          "image": "site-assets/four-focus/biochemistry-035.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 49,
+          "pageLabel": "合集 PDF 第 49 页",
+          "title": "生化精编版 · 第 49 页",
+          "image": "site-assets/four-focus/biochemistry-049.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-144",
@@ -2158,7 +3131,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 144 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 158,
+        "pageLabel": "合集 PDF 第 158 页",
+        "title": "生化精编版 · 第 158 页",
+        "image": "site-assets/four-focus/biochemistry-158.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 158,
+          "pageLabel": "合集 PDF 第 158 页",
+          "title": "生化精编版 · 第 158 页",
+          "image": "site-assets/four-focus/biochemistry-158.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 157,
+          "pageLabel": "合集 PDF 第 157 页",
+          "title": "生化精编版 · 第 157 页",
+          "image": "site-assets/four-focus/biochemistry-157.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-145",
@@ -2208,7 +3204,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 145 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 166,
+        "pageLabel": "合集 PDF 第 166 页",
+        "title": "生化精编版 · 第 166 页",
+        "image": "site-assets/four-focus/biochemistry-166.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 166,
+          "pageLabel": "合集 PDF 第 166 页",
+          "title": "生化精编版 · 第 166 页",
+          "image": "site-assets/four-focus/biochemistry-166.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 167,
+          "pageLabel": "合集 PDF 第 167 页",
+          "title": "生化精编版 · 第 167 页",
+          "image": "site-assets/four-focus/biochemistry-167.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-145",
@@ -2257,7 +3276,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 145 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 164,
+        "pageLabel": "合集 PDF 第 164 页",
+        "title": "生化精编版 · 第 164 页",
+        "image": "site-assets/four-focus/biochemistry-164.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 164,
+          "pageLabel": "合集 PDF 第 164 页",
+          "title": "生化精编版 · 第 164 页",
+          "image": "site-assets/four-focus/biochemistry-164.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 165,
+          "pageLabel": "合集 PDF 第 165 页",
+          "title": "生化精编版 · 第 165 页",
+          "image": "site-assets/four-focus/biochemistry-165.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-145",
@@ -2306,7 +3348,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 145 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 104,
+        "pageLabel": "合集 PDF 第 104 页",
+        "title": "生化精编版 · 第 104 页",
+        "image": "site-assets/four-focus/biochemistry-104.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 104,
+          "pageLabel": "合集 PDF 第 104 页",
+          "title": "生化精编版 · 第 104 页",
+          "image": "site-assets/four-focus/biochemistry-104.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 107,
+          "pageLabel": "合集 PDF 第 107 页",
+          "title": "生化精编版 · 第 107 页",
+          "image": "site-assets/four-focus/biochemistry-107.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-146",
@@ -2354,7 +3419,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 146 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 170,
+        "pageLabel": "合集 PDF 第 170 页",
+        "title": "生化精编版 · 第 170 页",
+        "image": "site-assets/four-focus/biochemistry-170.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 170,
+          "pageLabel": "合集 PDF 第 170 页",
+          "title": "生化精编版 · 第 170 页",
+          "image": "site-assets/four-focus/biochemistry-170.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 171,
+          "pageLabel": "合集 PDF 第 171 页",
+          "title": "生化精编版 · 第 171 页",
+          "image": "site-assets/four-focus/biochemistry-171.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-2-146",
@@ -2402,7 +3490,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 146 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 102,
+        "pageLabel": "合集 PDF 第 102 页",
+        "title": "生化精编版 · 第 102 页",
+        "image": "site-assets/four-focus/biochemistry-102.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 102,
+          "pageLabel": "合集 PDF 第 102 页",
+          "title": "生化精编版 · 第 102 页",
+          "image": "site-assets/four-focus/biochemistry-102.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 109,
+          "pageLabel": "合集 PDF 第 109 页",
+          "title": "生化精编版 · 第 109 页",
+          "image": "site-assets/four-focus/biochemistry-109.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-146",
@@ -2451,7 +3562,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 146 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 109,
+        "pageLabel": "合集 PDF 第 109 页",
+        "title": "生化精编版 · 第 109 页",
+        "image": "site-assets/four-focus/biochemistry-109.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 109,
+          "pageLabel": "合集 PDF 第 109 页",
+          "title": "生化精编版 · 第 109 页",
+          "image": "site-assets/four-focus/biochemistry-109.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 101,
+          "pageLabel": "合集 PDF 第 101 页",
+          "title": "生化精编版 · 第 101 页",
+          "image": "site-assets/four-focus/biochemistry-101.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-1-147",
@@ -2501,7 +3635,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 147 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 83,
+        "pageLabel": "合集 PDF 第 83 页",
+        "title": "生化精编版 · 第 83 页",
+        "image": "site-assets/four-focus/biochemistry-083.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 83,
+          "pageLabel": "合集 PDF 第 83 页",
+          "title": "生化精编版 · 第 83 页",
+          "image": "site-assets/four-focus/biochemistry-083.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 84,
+          "pageLabel": "合集 PDF 第 84 页",
+          "title": "生化精编版 · 第 84 页",
+          "image": "site-assets/four-focus/biochemistry-084.avif"
+        }
+      ]
     },
     {
       "id": "biochemistry-four-focus-4-147",
@@ -2549,7 +3706,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 147 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "【精编版】生化合集.pdf",
+        "page": 170,
+        "pageLabel": "合集 PDF 第 170 页",
+        "title": "生化精编版 · 第 170 页",
+        "image": "site-assets/four-focus/biochemistry-170.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 170,
+          "pageLabel": "合集 PDF 第 170 页",
+          "title": "生化精编版 · 第 170 页",
+          "image": "site-assets/four-focus/biochemistry-170.avif"
+        },
+        {
+          "sourceFile": "【精编版】生化合集.pdf",
+          "page": 169,
+          "pageLabel": "合集 PDF 第 169 页",
+          "title": "生化精编版 · 第 169 页",
+          "image": "site-assets/four-focus/biochemistry-169.avif"
+        }
+      ]
     }
   ],
   "pages": [],

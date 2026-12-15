@@ -44,7 +44,31 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 41 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课生理合集【带导图】.pdf",
+        "page": 153,
+        "pageLabel": "合集 PDF 第 153 页",
+        "title": "生理跟课版 · 第 153 页",
+        "image": "site-assets/four-focus/physiology-153.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课生理合集【带导图】.pdf",
+          "page": 153,
+          "pageLabel": "合集 PDF 第 153 页",
+          "title": "生理跟课版 · 第 153 页",
+          "image": "site-assets/four-focus/physiology-153.avif"
+        },
+        {
+          "sourceFile": "27跟课生理合集【带导图】.pdf",
+          "page": 7,
+          "pageLabel": "合集 PDF 第 7 页",
+          "title": "生理跟课版 · 第 7 页",
+          "image": "site-assets/four-focus/physiology-007.avif"
+        }
+      ],
+      "lectureEvidenceNotice": "相关知识 · 颈动脉窦反射与脑血流调节。晕厥的分类见本题解析。"
     },
     {
       "id": "med-four-focus-4-042",
@@ -90,7 +114,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 42 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 14,
+        "pageLabel": "合集 PDF 第 14 页",
+        "title": "内科跟课版 · 第 14 页",
+        "image": "site-assets/four-focus/med-014.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 14,
+          "pageLabel": "合集 PDF 第 14 页",
+          "title": "内科跟课版 · 第 14 页",
+          "image": "site-assets/four-focus/med-014.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 15,
+          "pageLabel": "合集 PDF 第 15 页",
+          "title": "内科跟课版 · 第 15 页",
+          "image": "site-assets/four-focus/med-015.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-043",
@@ -137,7 +184,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 43 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 7,
+        "pageLabel": "合集 PDF 第 7 页",
+        "title": "内科跟课版 · 第 7 页",
+        "image": "site-assets/four-focus/med-007.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 7,
+          "pageLabel": "合集 PDF 第 7 页",
+          "title": "内科跟课版 · 第 7 页",
+          "image": "site-assets/four-focus/med-007.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 11,
+          "pageLabel": "合集 PDF 第 11 页",
+          "title": "内科跟课版 · 第 11 页",
+          "image": "site-assets/four-focus/med-011.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-043",
@@ -183,7 +253,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 43 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 5,
+        "pageLabel": "合集 PDF 第 5 页",
+        "title": "内科跟课版 · 第 5 页",
+        "image": "site-assets/four-focus/med-005.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 5,
+          "pageLabel": "合集 PDF 第 5 页",
+          "title": "内科跟课版 · 第 5 页",
+          "image": "site-assets/four-focus/med-005.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 62,
+          "pageLabel": "合集 PDF 第 62 页",
+          "title": "内科跟课版 · 第 62 页",
+          "image": "site-assets/four-focus/med-062.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-044",
@@ -229,7 +322,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 44 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 50,
+        "pageLabel": "合集 PDF 第 50 页",
+        "title": "内科跟课版 · 第 50 页",
+        "image": "site-assets/four-focus/med-050.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 50,
+          "pageLabel": "合集 PDF 第 50 页",
+          "title": "内科跟课版 · 第 50 页",
+          "image": "site-assets/four-focus/med-050.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 53,
+          "pageLabel": "合集 PDF 第 53 页",
+          "title": "内科跟课版 · 第 53 页",
+          "image": "site-assets/four-focus/med-053.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-045",
@@ -275,7 +391,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 45 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 75,
+        "pageLabel": "合集 PDF 第 75 页",
+        "title": "内科跟课版 · 第 75 页",
+        "image": "site-assets/four-focus/med-075.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 75,
+          "pageLabel": "合集 PDF 第 75 页",
+          "title": "内科跟课版 · 第 75 页",
+          "image": "site-assets/four-focus/med-075.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 76,
+          "pageLabel": "合集 PDF 第 76 页",
+          "title": "内科跟课版 · 第 76 页",
+          "image": "site-assets/four-focus/med-076.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-046",
@@ -322,7 +461,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 46 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 377,
+        "pageLabel": "合集 PDF 第 377 页",
+        "title": "内科跟课版 · 第 377 页",
+        "image": "site-assets/four-focus/med-377.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 377,
+          "pageLabel": "合集 PDF 第 377 页",
+          "title": "内科跟课版 · 第 377 页",
+          "image": "site-assets/four-focus/med-377.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 378,
+          "pageLabel": "合集 PDF 第 378 页",
+          "title": "内科跟课版 · 第 378 页",
+          "image": "site-assets/four-focus/med-378.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-046",
@@ -368,7 +530,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 46 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 21,
+        "pageLabel": "合集 PDF 第 21 页",
+        "title": "内科跟课版 · 第 21 页",
+        "image": "site-assets/four-focus/med-021.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 21,
+          "pageLabel": "合集 PDF 第 21 页",
+          "title": "内科跟课版 · 第 21 页",
+          "image": "site-assets/four-focus/med-021.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 19,
+          "pageLabel": "合集 PDF 第 19 页",
+          "title": "内科跟课版 · 第 19 页",
+          "image": "site-assets/four-focus/med-019.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-047",
@@ -415,7 +600,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 47 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 296,
+        "pageLabel": "合集 PDF 第 296 页",
+        "title": "内科跟课版 · 第 296 页",
+        "image": "site-assets/four-focus/med-296.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 296,
+          "pageLabel": "合集 PDF 第 296 页",
+          "title": "内科跟课版 · 第 296 页",
+          "image": "site-assets/four-focus/med-296.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 299,
+          "pageLabel": "合集 PDF 第 299 页",
+          "title": "内科跟课版 · 第 299 页",
+          "image": "site-assets/four-focus/med-299.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-047",
@@ -461,7 +669,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 47 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 385,
+        "pageLabel": "合集 PDF 第 385 页",
+        "title": "内科跟课版 · 第 385 页",
+        "image": "site-assets/four-focus/med-385.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 385,
+          "pageLabel": "合集 PDF 第 385 页",
+          "title": "内科跟课版 · 第 385 页",
+          "image": "site-assets/four-focus/med-385.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 390,
+          "pageLabel": "合集 PDF 第 390 页",
+          "title": "内科跟课版 · 第 390 页",
+          "image": "site-assets/four-focus/med-390.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-048",
@@ -507,7 +738,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 48 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 311,
+        "pageLabel": "合集 PDF 第 311 页",
+        "title": "内科跟课版 · 第 311 页",
+        "image": "site-assets/four-focus/med-311.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 311,
+          "pageLabel": "合集 PDF 第 311 页",
+          "title": "内科跟课版 · 第 311 页",
+          "image": "site-assets/four-focus/med-311.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 156,
+          "pageLabel": "合集 PDF 第 156 页",
+          "title": "内科跟课版 · 第 156 页",
+          "image": "site-assets/four-focus/med-156.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-049",
@@ -553,7 +807,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 49 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 341,
+        "pageLabel": "合集 PDF 第 341 页",
+        "title": "内科跟课版 · 第 341 页",
+        "image": "site-assets/four-focus/med-341.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 341,
+          "pageLabel": "合集 PDF 第 341 页",
+          "title": "内科跟课版 · 第 341 页",
+          "image": "site-assets/four-focus/med-341.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 348,
+          "pageLabel": "合集 PDF 第 348 页",
+          "title": "内科跟课版 · 第 348 页",
+          "image": "site-assets/four-focus/med-348.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-050",
@@ -600,7 +877,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 50 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 83,
+        "pageLabel": "合集 PDF 第 83 页",
+        "title": "内科跟课版 · 第 83 页",
+        "image": "site-assets/four-focus/med-083.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 83,
+          "pageLabel": "合集 PDF 第 83 页",
+          "title": "内科跟课版 · 第 83 页",
+          "image": "site-assets/four-focus/med-083.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 82,
+          "pageLabel": "合集 PDF 第 82 页",
+          "title": "内科跟课版 · 第 82 页",
+          "image": "site-assets/four-focus/med-082.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-050",
@@ -646,7 +946,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 50 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 88,
+        "pageLabel": "合集 PDF 第 88 页",
+        "title": "内科跟课版 · 第 88 页",
+        "image": "site-assets/four-focus/med-088.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 88,
+          "pageLabel": "合集 PDF 第 88 页",
+          "title": "内科跟课版 · 第 88 页",
+          "image": "site-assets/four-focus/med-088.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 94,
+          "pageLabel": "合集 PDF 第 94 页",
+          "title": "内科跟课版 · 第 94 页",
+          "image": "site-assets/four-focus/med-094.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-051",
@@ -693,7 +1016,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 51 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 110,
+        "pageLabel": "合集 PDF 第 110 页",
+        "title": "内科跟课版 · 第 110 页",
+        "image": "site-assets/four-focus/med-110.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 110,
+          "pageLabel": "合集 PDF 第 110 页",
+          "title": "内科跟课版 · 第 110 页",
+          "image": "site-assets/four-focus/med-110.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 111,
+          "pageLabel": "合集 PDF 第 111 页",
+          "title": "内科跟课版 · 第 111 页",
+          "image": "site-assets/four-focus/med-111.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-051",
@@ -739,7 +1085,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 51 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 100,
+        "pageLabel": "合集 PDF 第 100 页",
+        "title": "内科跟课版 · 第 100 页",
+        "image": "site-assets/four-focus/med-100.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 100,
+          "pageLabel": "合集 PDF 第 100 页",
+          "title": "内科跟课版 · 第 100 页",
+          "image": "site-assets/four-focus/med-100.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 101,
+          "pageLabel": "合集 PDF 第 101 页",
+          "title": "内科跟课版 · 第 101 页",
+          "image": "site-assets/four-focus/med-101.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-052",
@@ -786,7 +1155,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 52 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 84,
+        "pageLabel": "合集 PDF 第 84 页",
+        "title": "内科跟课版 · 第 84 页",
+        "image": "site-assets/four-focus/med-084.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 84,
+          "pageLabel": "合集 PDF 第 84 页",
+          "title": "内科跟课版 · 第 84 页",
+          "image": "site-assets/four-focus/med-084.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 89,
+          "pageLabel": "合集 PDF 第 89 页",
+          "title": "内科跟课版 · 第 89 页",
+          "image": "site-assets/four-focus/med-089.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-052",
@@ -832,7 +1224,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 52 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 118,
+        "pageLabel": "合集 PDF 第 118 页",
+        "title": "内科跟课版 · 第 118 页",
+        "image": "site-assets/four-focus/med-118.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 118,
+          "pageLabel": "合集 PDF 第 118 页",
+          "title": "内科跟课版 · 第 118 页",
+          "image": "site-assets/four-focus/med-118.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 120,
+          "pageLabel": "合集 PDF 第 120 页",
+          "title": "内科跟课版 · 第 120 页",
+          "image": "site-assets/four-focus/med-120.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-053",
@@ -878,7 +1293,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 53 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 172,
+        "pageLabel": "合集 PDF 第 172 页",
+        "title": "内科跟课版 · 第 172 页",
+        "image": "site-assets/four-focus/med-172.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 172,
+          "pageLabel": "合集 PDF 第 172 页",
+          "title": "内科跟课版 · 第 172 页",
+          "image": "site-assets/four-focus/med-172.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 176,
+          "pageLabel": "合集 PDF 第 176 页",
+          "title": "内科跟课版 · 第 176 页",
+          "image": "site-assets/four-focus/med-176.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-054",
@@ -925,7 +1363,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 54 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 195,
+        "pageLabel": "合集 PDF 第 195 页",
+        "title": "内科跟课版 · 第 195 页",
+        "image": "site-assets/four-focus/med-195.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 195,
+          "pageLabel": "合集 PDF 第 195 页",
+          "title": "内科跟课版 · 第 195 页",
+          "image": "site-assets/four-focus/med-195.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 197,
+          "pageLabel": "合集 PDF 第 197 页",
+          "title": "内科跟课版 · 第 197 页",
+          "image": "site-assets/four-focus/med-197.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-054",
@@ -972,7 +1433,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 54 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 195,
+        "pageLabel": "合集 PDF 第 195 页",
+        "title": "内科跟课版 · 第 195 页",
+        "image": "site-assets/four-focus/med-195.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 195,
+          "pageLabel": "合集 PDF 第 195 页",
+          "title": "内科跟课版 · 第 195 页",
+          "image": "site-assets/four-focus/med-195.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 198,
+          "pageLabel": "合集 PDF 第 198 页",
+          "title": "内科跟课版 · 第 198 页",
+          "image": "site-assets/four-focus/med-198.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-054",
@@ -1018,7 +1502,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 54 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 208,
+        "pageLabel": "合集 PDF 第 208 页",
+        "title": "内科跟课版 · 第 208 页",
+        "image": "site-assets/four-focus/med-208.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 208,
+          "pageLabel": "合集 PDF 第 208 页",
+          "title": "内科跟课版 · 第 208 页",
+          "image": "site-assets/four-focus/med-208.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 210,
+          "pageLabel": "合集 PDF 第 210 页",
+          "title": "内科跟课版 · 第 210 页",
+          "image": "site-assets/four-focus/med-210.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-055",
@@ -1065,7 +1572,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 55 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 236,
+        "pageLabel": "合集 PDF 第 236 页",
+        "title": "内科跟课版 · 第 236 页",
+        "image": "site-assets/four-focus/med-236.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 236,
+          "pageLabel": "合集 PDF 第 236 页",
+          "title": "内科跟课版 · 第 236 页",
+          "image": "site-assets/four-focus/med-236.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 239,
+          "pageLabel": "合集 PDF 第 239 页",
+          "title": "内科跟课版 · 第 239 页",
+          "image": "site-assets/four-focus/med-239.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-055",
@@ -1111,7 +1641,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 55 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 261,
+        "pageLabel": "合集 PDF 第 261 页",
+        "title": "内科跟课版 · 第 261 页",
+        "image": "site-assets/four-focus/med-261.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 261,
+          "pageLabel": "合集 PDF 第 261 页",
+          "title": "内科跟课版 · 第 261 页",
+          "image": "site-assets/four-focus/med-261.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 264,
+          "pageLabel": "合集 PDF 第 264 页",
+          "title": "内科跟课版 · 第 264 页",
+          "image": "site-assets/four-focus/med-264.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-056",
@@ -1158,7 +1711,37 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 56 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 271,
+        "pageLabel": "合集 PDF 第 271 页",
+        "title": "内科跟课版 · 第 271 页",
+        "image": "site-assets/four-focus/med-271.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 271,
+          "pageLabel": "合集 PDF 第 271 页",
+          "title": "内科跟课版 · 第 271 页",
+          "image": "site-assets/four-focus/med-271.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 273,
+          "pageLabel": "合集 PDF 第 273 页",
+          "title": "内科跟课版 · 第 273 页",
+          "image": "site-assets/four-focus/med-273.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 279,
+          "pageLabel": "合集 PDF 第 279 页",
+          "title": "内科跟课版 · 第 279 页",
+          "image": "site-assets/four-focus/med-279.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-056",
@@ -1204,7 +1787,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 56 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 274,
+        "pageLabel": "合集 PDF 第 274 页",
+        "title": "内科跟课版 · 第 274 页",
+        "image": "site-assets/four-focus/med-274.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 274,
+          "pageLabel": "合集 PDF 第 274 页",
+          "title": "内科跟课版 · 第 274 页",
+          "image": "site-assets/four-focus/med-274.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 285,
+          "pageLabel": "合集 PDF 第 285 页",
+          "title": "内科跟课版 · 第 285 页",
+          "image": "site-assets/four-focus/med-285.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-068",
@@ -1252,7 +1858,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 68 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，28 岁。 自幼面色偏黄，近 2 年乏力加重。查体：贫血貌，巩膜轻度黄染，脾肋下 3cm。化验：Hb 92 g/L，RBC 5.6×10¹²/L，MCV 62 fl，MCH 19 pg，MCHC 300 g/L，红细胞体积分布宽度 13.2%，网织红细胞 0.06；血清铁蛋白 220μg/L。红细胞渗透脆性降低。"
+      "promptContext": "男性，28 岁。 自幼面色偏黄，近 2 年乏力加重。查体：贫血貌，巩膜轻度黄染，脾肋下 3cm。化验：Hb 92 g/L，RBC 5.6×10¹²/L，MCV 62 fl，MCH 19 pg，MCHC 300 g/L，红细胞体积分布宽度 13.2%，网织红细胞 0.06；血清铁蛋白 220μg/L。红细胞渗透脆性降低。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 186,
+        "pageLabel": "合集 PDF 第 186 页",
+        "title": "内科跟课版 · 第 186 页",
+        "image": "site-assets/four-focus/med-186.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 186,
+          "pageLabel": "合集 PDF 第 186 页",
+          "title": "内科跟课版 · 第 186 页",
+          "image": "site-assets/four-focus/med-186.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 184,
+          "pageLabel": "合集 PDF 第 184 页",
+          "title": "内科跟课版 · 第 184 页",
+          "image": "site-assets/four-focus/med-184.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-073",
@@ -1300,7 +1929,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 73 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，58 岁。吸烟 30 年，2 型糖尿病 8 年。寒战、高热 6 天，干咳、气促 3 天。6 天前曾在温泉池泡浴。起病后体温持续 39℃以上，伴全身肌痛、头痛，排水样便每日 4 次；昨起神志淡漠、言语错乱。查体：T 39.6℃，P 104 次/分，R 28 次/分，BP 100/62mmHg，右下肺闻及湿啰音。血 WBC 15.2×10⁹/L，N 0.89；PaO₂ 56mmHg（未吸氧）。胸片示右下肺大片斑片状浸润影，右侧少量胸腔积液。"
+      "promptContext": "男性，58 岁。吸烟 30 年，2 型糖尿病 8 年。寒战、高热 6 天，干咳、气促 3 天。6 天前曾在温泉池泡浴。起病后体温持续 39℃以上，伴全身肌痛、头痛，排水样便每日 4 次；昨起神志淡漠、言语错乱。查体：T 39.6℃，P 104 次/分，R 28 次/分，BP 100/62mmHg，右下肺闻及湿啰音。血 WBC 15.2×10⁹/L，N 0.89；PaO₂ 56mmHg（未吸氧）。胸片示右下肺大片斑片状浸润影，右侧少量胸腔积液。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 38,
+        "pageLabel": "合集 PDF 第 38 页",
+        "title": "内科跟课版 · 第 38 页",
+        "image": "site-assets/four-focus/med-038.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 38,
+          "pageLabel": "合集 PDF 第 38 页",
+          "title": "内科跟课版 · 第 38 页",
+          "image": "site-assets/four-focus/med-038.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 39,
+          "pageLabel": "合集 PDF 第 39 页",
+          "title": "内科跟课版 · 第 39 页",
+          "image": "site-assets/four-focus/med-039.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-074",
@@ -1348,7 +2000,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 74 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，58 岁。吸烟 30 年，2 型糖尿病 8 年。寒战、高热 6 天，干咳、气促 3 天。6 天前曾在温泉池泡浴。起病后体温持续 39℃以上，伴全身肌痛、头痛，排水样便每日 4 次；昨起神志淡漠、言语错乱。查体：T 39.6℃，P 104 次/分，R 28 次/分，BP 100/62mmHg，右下肺闻及湿啰音。血 WBC 15.2×10⁹/L，N 0.89；PaO₂ 56mmHg（未吸氧）。胸片示右下肺大片斑片状浸润影，右侧少量胸腔积液。"
+      "promptContext": "男性，58 岁。吸烟 30 年，2 型糖尿病 8 年。寒战、高热 6 天，干咳、气促 3 天。6 天前曾在温泉池泡浴。起病后体温持续 39℃以上，伴全身肌痛、头痛，排水样便每日 4 次；昨起神志淡漠、言语错乱。查体：T 39.6℃，P 104 次/分，R 28 次/分，BP 100/62mmHg，右下肺闻及湿啰音。血 WBC 15.2×10⁹/L，N 0.89；PaO₂ 56mmHg（未吸氧）。胸片示右下肺大片斑片状浸润影，右侧少量胸腔积液。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 36,
+        "pageLabel": "合集 PDF 第 36 页",
+        "title": "内科跟课版 · 第 36 页",
+        "image": "site-assets/four-focus/med-036.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 36,
+          "pageLabel": "合集 PDF 第 36 页",
+          "title": "内科跟课版 · 第 36 页",
+          "image": "site-assets/four-focus/med-036.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 38,
+          "pageLabel": "合集 PDF 第 38 页",
+          "title": "内科跟课版 · 第 38 页",
+          "image": "site-assets/four-focus/med-038.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-075",
@@ -1396,7 +2071,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 75 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，58 岁。吸烟 30 年，2 型糖尿病 8 年。寒战、高热 6 天，干咳、气促 3 天。6 天前曾在温泉池泡浴。起病后体温持续 39℃以上，伴全身肌痛、头痛，排水样便每日 4 次；昨起神志淡漠、言语错乱。查体：T 39.6℃，P 104 次/分，R 28 次/分，BP 100/62mmHg，右下肺闻及湿啰音。血 WBC 15.2×10⁹/L，N 0.89；PaO₂ 56mmHg（未吸氧）。胸片示右下肺大片斑片状浸润影，右侧少量胸腔积液。"
+      "promptContext": "男性，58 岁。吸烟 30 年，2 型糖尿病 8 年。寒战、高热 6 天，干咳、气促 3 天。6 天前曾在温泉池泡浴。起病后体温持续 39℃以上，伴全身肌痛、头痛，排水样便每日 4 次；昨起神志淡漠、言语错乱。查体：T 39.6℃，P 104 次/分，R 28 次/分，BP 100/62mmHg，右下肺闻及湿啰音。血 WBC 15.2×10⁹/L，N 0.89；PaO₂ 56mmHg（未吸氧）。胸片示右下肺大片斑片状浸润影，右侧少量胸腔积液。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 38,
+        "pageLabel": "合集 PDF 第 38 页",
+        "title": "内科跟课版 · 第 38 页",
+        "image": "site-assets/four-focus/med-038.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 38,
+          "pageLabel": "合集 PDF 第 38 页",
+          "title": "内科跟课版 · 第 38 页",
+          "image": "site-assets/four-focus/med-038.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 40,
+          "pageLabel": "合集 PDF 第 40 页",
+          "title": "内科跟课版 · 第 40 页",
+          "image": "site-assets/four-focus/med-040.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-077",
@@ -1444,7 +2142,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 77 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，65 岁。持续性胸骨后压榨样疼痛 5 小时，含服硝酸甘油不缓解。既往高血压病史 10 年。查体：BP 140/90mmHg，HR 112 次/分，端坐位，大汗，口唇发绀，呼吸急促，频繁咳嗽，双肺满布湿啰音及哮鸣音，心尖部闻及收缩中晚期吹风样杂音和舒张早期奔马律，四肢较温暖。心电图示 V1~V5 导联 ST 段弓背向上抬高。血清 CK-MB 升高。"
+      "promptContext": "男性，65 岁。持续性胸骨后压榨样疼痛 5 小时，含服硝酸甘油不缓解。既往高血压病史 10 年。查体：BP 140/90mmHg，HR 112 次/分，端坐位，大汗，口唇发绀，呼吸急促，频繁咳嗽，双肺满布湿啰音及哮鸣音，心尖部闻及收缩中晚期吹风样杂音和舒张早期奔马律，四肢较温暖。心电图示 V1~V5 导联 ST 段弓背向上抬高。血清 CK-MB 升高。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 340,
+        "pageLabel": "合集 PDF 第 340 页",
+        "title": "内科跟课版 · 第 340 页",
+        "image": "site-assets/four-focus/med-340.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 340,
+          "pageLabel": "合集 PDF 第 340 页",
+          "title": "内科跟课版 · 第 340 页",
+          "image": "site-assets/four-focus/med-340.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 358,
+          "pageLabel": "合集 PDF 第 358 页",
+          "title": "内科跟课版 · 第 358 页",
+          "image": "site-assets/four-focus/med-358.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-087",
@@ -1492,7 +2213,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 87 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，40 岁。乏力、消瘦、左上腹坠胀 6 个月，3 天前突发左上腹疼痛，向左肩放射。查体：贫血貌，脾区明显压痛，可闻及摩擦音。化验：Hb 95 g/L，WBC 24×10⁹/L，Plt 500×10⁹/L，原始细胞 0.01，早幼粒细胞 0.06，中性中幼粒 0.12，晚幼粒 0.13，杆状核 0.28，分叶核 0.26，嗜酸性粒细胞 0.02，嗜碱性粒细胞 0.05，淋巴细胞 0.07，中性粒细胞碱性磷酸酶活性减低。骨髓穿刺示骨髓增生极度活跃，粒红比 7:1，巨核细胞成堆易见， 偶见戈谢细胞。"
+      "promptContext": "女性，40 岁。乏力、消瘦、左上腹坠胀 6 个月，3 天前突发左上腹疼痛，向左肩放射。查体：贫血貌，脾区明显压痛，可闻及摩擦音。化验：Hb 95 g/L，WBC 24×10⁹/L，Plt 500×10⁹/L，原始细胞 0.01，早幼粒细胞 0.06，中性中幼粒 0.12，晚幼粒 0.13，杆状核 0.28，分叶核 0.26，嗜酸性粒细胞 0.02，嗜碱性粒细胞 0.05，淋巴细胞 0.07，中性粒细胞碱性磷酸酶活性减低。骨髓穿刺示骨髓增生极度活跃，粒红比 7:1，巨核细胞成堆易见， 偶见戈谢细胞。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 216,
+        "pageLabel": "合集 PDF 第 216 页",
+        "title": "内科跟课版 · 第 216 页",
+        "image": "site-assets/four-focus/med-216.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 216,
+          "pageLabel": "合集 PDF 第 216 页",
+          "title": "内科跟课版 · 第 216 页",
+          "image": "site-assets/four-focus/med-216.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 209,
+          "pageLabel": "合集 PDF 第 209 页",
+          "title": "内科跟课版 · 第 209 页",
+          "image": "site-assets/four-focus/med-209.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-088",
@@ -1540,7 +2284,30 @@
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 88 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，36 岁。因多尿、多饮 2 个月，加重 1 周就诊。无冠心病病史，其父亲患 2 型糖尿病。查体： 腰围 106 cm，臀围 108 cm，BMI 30 kg/m²。神志清，呼吸平稳，无特殊气味。实验室检查：空腹血糖 19 mmol/L，餐后 2 小时血糖 28 mmol/L，糖化血红蛋白 11%，LDL-C 4.0 mmol/L，尿酮体（±）。心电图平板试验未见异常。"
+      "promptContext": "男性，36 岁。因多尿、多饮 2 个月，加重 1 周就诊。无冠心病病史，其父亲患 2 型糖尿病。查体： 腰围 106 cm，臀围 108 cm，BMI 30 kg/m²。神志清，呼吸平稳，无特殊气味。实验室检查：空腹血糖 19 mmol/L，餐后 2 小时血糖 28 mmol/L，糖化血红蛋白 11%，LDL-C 4.0 mmol/L，尿酮体（±）。心电图平板试验未见异常。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 268,
+        "pageLabel": "合集 PDF 第 268 页",
+        "title": "内科跟课版 · 第 268 页",
+        "image": "site-assets/four-focus/med-268.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 268,
+          "pageLabel": "合集 PDF 第 268 页",
+          "title": "内科跟课版 · 第 268 页",
+          "image": "site-assets/four-focus/med-268.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 265,
+          "pageLabel": "合集 PDF 第 265 页",
+          "title": "内科跟课版 · 第 265 页",
+          "image": "site-assets/four-focus/med-265.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-076",
@@ -1588,7 +2355,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 76 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，50岁。突发持续胸痛 8小时，喘憋 2小时入院。查体：BP 150/70mmHg，端坐位，双肺底闻及少量湿啰音，心界不大，心率110次/分。心电图示 V₂–V₆导联 ST段抬高 0.1-0.4mv，可见病理性 Q波。"
+      "promptContext": "男性，50岁。突发持续胸痛 8小时，喘憋 2小时入院。查体：BP 150/70mmHg，端坐位，双肺底闻及少量湿啰音，心界不大，心率110次/分。心电图示 V₂–V₆导联 ST段抬高 0.1-0.4mv，可见病理性 Q波。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 339,
+        "pageLabel": "合集 PDF 第 339 页",
+        "title": "内科跟课版 · 第 339 页",
+        "image": "site-assets/four-focus/med-339.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 339,
+          "pageLabel": "合集 PDF 第 339 页",
+          "title": "内科跟课版 · 第 339 页",
+          "image": "site-assets/four-focus/med-339.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 391,
+          "pageLabel": "合集 PDF 第 391 页",
+          "title": "内科跟课版 · 第 391 页",
+          "image": "site-assets/four-focus/med-391.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-077",
@@ -1636,7 +2426,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 77 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，50岁。突发持续胸痛 8小时，喘憋 2小时入院。查体：BP 150/70mmHg，端坐位，双肺底闻及少量湿啰音，心界不大，心率110次/分。心电图示 V₂–V₆导联 ST段抬高 0.1-0.4mv，可见病理性 Q波。"
+      "promptContext": "男性，50岁。突发持续胸痛 8小时，喘憋 2小时入院。查体：BP 150/70mmHg，端坐位，双肺底闻及少量湿啰音，心界不大，心率110次/分。心电图示 V₂–V₆导联 ST段抬高 0.1-0.4mv，可见病理性 Q波。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 340,
+        "pageLabel": "合集 PDF 第 340 页",
+        "title": "内科跟课版 · 第 340 页",
+        "image": "site-assets/four-focus/med-340.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 340,
+          "pageLabel": "合集 PDF 第 340 页",
+          "title": "内科跟课版 · 第 340 页",
+          "image": "site-assets/four-focus/med-340.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 358,
+          "pageLabel": "合集 PDF 第 358 页",
+          "title": "内科跟课版 · 第 358 页",
+          "image": "site-assets/four-focus/med-358.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-078",
@@ -1684,7 +2497,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 78 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，50岁。突发持续胸痛 8小时，喘憋 2小时入院。查体：BP 150/70mmHg，端坐位，双肺底闻及少量湿啰音，心界不大，心率110次/分。心电图示 V₂–V₆导联 ST段抬高 0.1-0.4mv，可见病理性 Q波。"
+      "promptContext": "男性，50岁。突发持续胸痛 8小时，喘憋 2小时入院。查体：BP 150/70mmHg，端坐位，双肺底闻及少量湿啰音，心界不大，心率110次/分。心电图示 V₂–V₆导联 ST段抬高 0.1-0.4mv，可见病理性 Q波。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 339,
+        "pageLabel": "合集 PDF 第 339 页",
+        "title": "内科跟课版 · 第 339 页",
+        "image": "site-assets/four-focus/med-339.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 339,
+          "pageLabel": "合集 PDF 第 339 页",
+          "title": "内科跟课版 · 第 339 页",
+          "image": "site-assets/four-focus/med-339.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 348,
+          "pageLabel": "合集 PDF 第 348 页",
+          "title": "内科跟课版 · 第 348 页",
+          "image": "site-assets/four-focus/med-348.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-079",
@@ -1732,7 +2568,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 79 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，47岁。腹胀、纳差半年，6小时前突发呕血来诊。既往 HBsAg(+)。查体：P 125次/分，BP 70/50mmHg，巩膜轻度黄染，水坑征(+)。下肢可凹性水肿。"
+      "promptContext": "男性，47岁。腹胀、纳差半年，6小时前突发呕血来诊。既往 HBsAg(+)。查体：P 125次/分，BP 70/50mmHg，巩膜轻度黄染，水坑征(+)。下肢可凹性水肿。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 129,
+        "pageLabel": "合集 PDF 第 129 页",
+        "title": "内科跟课版 · 第 129 页",
+        "image": "site-assets/four-focus/med-129.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 129,
+          "pageLabel": "合集 PDF 第 129 页",
+          "title": "内科跟课版 · 第 129 页",
+          "image": "site-assets/four-focus/med-129.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 112,
+          "pageLabel": "合集 PDF 第 112 页",
+          "title": "内科跟课版 · 第 112 页",
+          "image": "site-assets/four-focus/med-112.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-080",
@@ -1780,7 +2639,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 80 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，47岁。腹胀、纳差半年，6小时前突发呕血来诊。既往 HBsAg(+)。查体：P 125次/分，BP 70/50mmHg，巩膜轻度黄染，水坑征(+)。下肢可凹性水肿。"
+      "promptContext": "男性，47岁。腹胀、纳差半年，6小时前突发呕血来诊。既往 HBsAg(+)。查体：P 125次/分，BP 70/50mmHg，巩膜轻度黄染，水坑征(+)。下肢可凹性水肿。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 89,
+        "pageLabel": "合集 PDF 第 89 页",
+        "title": "内科跟课版 · 第 89 页",
+        "image": "site-assets/four-focus/med-089.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 89,
+          "pageLabel": "合集 PDF 第 89 页",
+          "title": "内科跟课版 · 第 89 页",
+          "image": "site-assets/four-focus/med-089.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 129,
+          "pageLabel": "合集 PDF 第 129 页",
+          "title": "内科跟课版 · 第 129 页",
+          "image": "site-assets/four-focus/med-129.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-081",
@@ -1828,7 +2710,23 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 81 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，47岁。腹胀、纳差半年，6小时前突发呕血来诊。既往 HBsAg(+)。查体：P 125次/分，BP 70/50mmHg，巩膜轻度黄染，水坑征(+)。下肢可凹性水肿。"
+      "promptContext": "男性，47岁。腹胀、纳差半年，6小时前突发呕血来诊。既往 HBsAg(+)。查体：P 125次/分，BP 70/50mmHg，巩膜轻度黄染，水坑征(+)。下肢可凹性水肿。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 129,
+        "pageLabel": "合集 PDF 第 129 页",
+        "title": "内科跟课版 · 第 129 页",
+        "image": "site-assets/four-focus/med-129.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 129,
+          "pageLabel": "合集 PDF 第 129 页",
+          "title": "内科跟课版 · 第 129 页",
+          "image": "site-assets/four-focus/med-129.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-082",
@@ -1876,7 +2774,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 82 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，15岁。肉眼血尿伴水肿 1周，20天前皮肤脓疱疮。查体：BP 150/90mmHg，双眼睑水肿，双下肢凹陷性水肿。实验室检查：血Hb 112g/L，WBC 6.8×10⁹/L，血肌酐130μmol/L，尿沉渣镜检 RBC满视野，WBC 5-8/HP，尿蛋白(++)。"
+      "promptContext": "男性，15岁。肉眼血尿伴水肿 1周，20天前皮肤脓疱疮。查体：BP 150/90mmHg，双眼睑水肿，双下肢凹陷性水肿。实验室检查：血Hb 112g/L，WBC 6.8×10⁹/L，血肌酐130μmol/L，尿沉渣镜检 RBC满视野，WBC 5-8/HP，尿蛋白(++)。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 163,
+        "pageLabel": "合集 PDF 第 163 页",
+        "title": "内科跟课版 · 第 163 页",
+        "image": "site-assets/four-focus/med-163.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 163,
+          "pageLabel": "合集 PDF 第 163 页",
+          "title": "内科跟课版 · 第 163 页",
+          "image": "site-assets/four-focus/med-163.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 167,
+          "pageLabel": "合集 PDF 第 167 页",
+          "title": "内科跟课版 · 第 167 页",
+          "image": "site-assets/four-focus/med-167.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-083",
@@ -1924,7 +2845,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 83 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，15岁。肉眼血尿伴水肿 1周，20天前皮肤脓疱疮。查体：BP 150/90mmHg，双眼睑水肿，双下肢凹陷性水肿。实验室检查：血Hb 112g/L，WBC 6.8×10⁹/L，血肌酐130μmol/L，尿沉渣镜检 RBC满视野，WBC 5-8/HP，尿蛋白(++)。"
+      "promptContext": "男性，15岁。肉眼血尿伴水肿 1周，20天前皮肤脓疱疮。查体：BP 150/90mmHg，双眼睑水肿，双下肢凹陷性水肿。实验室检查：血Hb 112g/L，WBC 6.8×10⁹/L，血肌酐130μmol/L，尿沉渣镜检 RBC满视野，WBC 5-8/HP，尿蛋白(++)。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 162,
+        "pageLabel": "合集 PDF 第 162 页",
+        "title": "内科跟课版 · 第 162 页",
+        "image": "site-assets/four-focus/med-162.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 162,
+          "pageLabel": "合集 PDF 第 162 页",
+          "title": "内科跟课版 · 第 162 页",
+          "image": "site-assets/four-focus/med-162.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 169,
+          "pageLabel": "合集 PDF 第 169 页",
+          "title": "内科跟课版 · 第 169 页",
+          "image": "site-assets/four-focus/med-169.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-084",
@@ -1972,7 +2916,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 84 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，15岁。肉眼血尿伴水肿 1周，20天前皮肤脓疱疮。查体：BP 150/90mmHg，双眼睑水肿，双下肢凹陷性水肿。实验室检查：血Hb 112g/L，WBC 6.8×10⁹/L，血肌酐130μmol/L，尿沉渣镜检 RBC满视野，WBC 5-8/HP，尿蛋白(++)。"
+      "promptContext": "男性，15岁。肉眼血尿伴水肿 1周，20天前皮肤脓疱疮。查体：BP 150/90mmHg，双眼睑水肿，双下肢凹陷性水肿。实验室检查：血Hb 112g/L，WBC 6.8×10⁹/L，血肌酐130μmol/L，尿沉渣镜检 RBC满视野，WBC 5-8/HP，尿蛋白(++)。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 163,
+        "pageLabel": "合集 PDF 第 163 页",
+        "title": "内科跟课版 · 第 163 页",
+        "image": "site-assets/four-focus/med-163.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 163,
+          "pageLabel": "合集 PDF 第 163 页",
+          "title": "内科跟课版 · 第 163 页",
+          "image": "site-assets/four-focus/med-163.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 169,
+          "pageLabel": "合集 PDF 第 169 页",
+          "title": "内科跟课版 · 第 169 页",
+          "image": "site-assets/four-focus/med-169.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-085",
@@ -2020,7 +2987,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 85 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，25岁。发热、咽痛、乏力 12天，牙龈出血伴皮肤瘀斑 4天。查体：T 38.2度，双下肢和胸部可见出血点和数处瘀斑，左侧颈部触及一个2cm× 1.5cm的肿大淋巴结，质韧，无压痛。化验血 Hb 100g/L，WBC 4.1×10⁹/L，Plt 32×10⁹/L，骨髓细胞学检查示大的原始细胞占 80%，胞浆内可见明显空泡，POX染色(-)，PAS染色(+)成块。"
+      "promptContext": "男性，25岁。发热、咽痛、乏力 12天，牙龈出血伴皮肤瘀斑 4天。查体：T 38.2度，双下肢和胸部可见出血点和数处瘀斑，左侧颈部触及一个2cm× 1.5cm的肿大淋巴结，质韧，无压痛。化验血 Hb 100g/L，WBC 4.1×10⁹/L，Plt 32×10⁹/L，骨髓细胞学检查示大的原始细胞占 80%，胞浆内可见明显空泡，POX染色(-)，PAS染色(+)成块。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 213,
+        "pageLabel": "合集 PDF 第 213 页",
+        "title": "内科跟课版 · 第 213 页",
+        "image": "site-assets/four-focus/med-213.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 213,
+          "pageLabel": "合集 PDF 第 213 页",
+          "title": "内科跟课版 · 第 213 页",
+          "image": "site-assets/four-focus/med-213.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 217,
+          "pageLabel": "合集 PDF 第 217 页",
+          "title": "内科跟课版 · 第 217 页",
+          "image": "site-assets/four-focus/med-217.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-086",
@@ -2068,7 +3058,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 86 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，25岁。发热、咽痛、乏力 12天，牙龈出血伴皮肤瘀斑 4天。查体：T 38.2度，双下肢和胸部可见出血点和数处瘀斑，左侧颈部触及一个2cm× 1.5cm的肿大淋巴结，质韧，无压痛。化验血 Hb 100g/L，WBC 4.1×10⁹/L，Plt 32×10⁹/L，骨髓细胞学检查示大的原始细胞占 80%，胞浆内可见明显空泡，POX染色(-)，PAS染色(+)成块。"
+      "promptContext": "男性，25岁。发热、咽痛、乏力 12天，牙龈出血伴皮肤瘀斑 4天。查体：T 38.2度，双下肢和胸部可见出血点和数处瘀斑，左侧颈部触及一个2cm× 1.5cm的肿大淋巴结，质韧，无压痛。化验血 Hb 100g/L，WBC 4.1×10⁹/L，Plt 32×10⁹/L，骨髓细胞学检查示大的原始细胞占 80%，胞浆内可见明显空泡，POX染色(-)，PAS染色(+)成块。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 215,
+        "pageLabel": "合集 PDF 第 215 页",
+        "title": "内科跟课版 · 第 215 页",
+        "image": "site-assets/four-focus/med-215.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 215,
+          "pageLabel": "合集 PDF 第 215 页",
+          "title": "内科跟课版 · 第 215 页",
+          "image": "site-assets/four-focus/med-215.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 217,
+          "pageLabel": "合集 PDF 第 217 页",
+          "title": "内科跟课版 · 第 217 页",
+          "image": "site-assets/four-focus/med-217.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-087",
@@ -2116,7 +3129,30 @@
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 87 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，25岁。发热、咽痛、乏力 12天，牙龈出血伴皮肤瘀斑 4天。查体：T 38.2度，双下肢和胸部可见出血点和数处瘀斑，左侧颈部触及一个2cm× 1.5cm的肿大淋巴结，质韧，无压痛。化验血 Hb 100g/L，WBC 4.1×10⁹/L，Plt 32×10⁹/L，骨髓细胞学检查示大的原始细胞占 80%，胞浆内可见明显空泡，POX染色(-)，PAS染色(+)成块。"
+      "promptContext": "男性，25岁。发热、咽痛、乏力 12天，牙龈出血伴皮肤瘀斑 4天。查体：T 38.2度，双下肢和胸部可见出血点和数处瘀斑，左侧颈部触及一个2cm× 1.5cm的肿大淋巴结，质韧，无压痛。化验血 Hb 100g/L，WBC 4.1×10⁹/L，Plt 32×10⁹/L，骨髓细胞学检查示大的原始细胞占 80%，胞浆内可见明显空泡，POX染色(-)，PAS染色(+)成块。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 212,
+        "pageLabel": "合集 PDF 第 212 页",
+        "title": "内科跟课版 · 第 212 页",
+        "image": "site-assets/four-focus/med-212.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 212,
+          "pageLabel": "合集 PDF 第 212 页",
+          "title": "内科跟课版 · 第 212 页",
+          "image": "site-assets/four-focus/med-212.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 216,
+          "pageLabel": "合集 PDF 第 216 页",
+          "title": "内科跟课版 · 第 216 页",
+          "image": "site-assets/four-focus/med-216.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-075",
@@ -2164,7 +3200,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 75 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，37 岁。反复荨麻疹史，发作性咳嗽伴喘息4 年，再发1 天。查体：T 37.6℃，R 32 次/分，端坐呼吸，大汗，单字发音，口唇发绀，双肺呼吸音低，闻及哮鸣音，HR 126 次/分，有奇脉。"
+      "promptContext": "女性，37 岁。反复荨麻疹史，发作性咳嗽伴喘息4 年，再发1 天。查体：T 37.6℃，R 32 次/分，端坐呼吸，大汗，单字发音，口唇发绀，双肺呼吸音低，闻及哮鸣音，HR 126 次/分，有奇脉。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 53,
+        "pageLabel": "合集 PDF 第 53 页",
+        "title": "内科跟课版 · 第 53 页",
+        "image": "site-assets/four-focus/med-053.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 53,
+          "pageLabel": "合集 PDF 第 53 页",
+          "title": "内科跟课版 · 第 53 页",
+          "image": "site-assets/four-focus/med-053.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 51,
+          "pageLabel": "合集 PDF 第 51 页",
+          "title": "内科跟课版 · 第 51 页",
+          "image": "site-assets/four-focus/med-051.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-084",
@@ -2212,7 +3271,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 84 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，45 岁。间断全身水肿5 年，加重伴头痛、视物模糊1 天入院。查体：T 36.8℃，P 88 次/分，R 18 次/分，BP 180/135mmHg，双下肢凹陷性水肿。24 小时尿量约1200ml。化验：Hb 96g/L，血白蛋白28g/L，尿蛋白(++)，尿沉渣镜检RBC 8~10 个/HP，血Cr 337μmol/L，eGFR 19ml/(min・1.73m²)，尿白蛋白/肌酐比值860mg/g。"
+      "promptContext": "男性，45 岁。间断全身水肿5 年，加重伴头痛、视物模糊1 天入院。查体：T 36.8℃，P 88 次/分，R 18 次/分，BP 180/135mmHg，双下肢凹陷性水肿。24 小时尿量约1200ml。化验：Hb 96g/L，血白蛋白28g/L，尿蛋白(++)，尿沉渣镜检RBC 8~10 个/HP，血Cr 337μmol/L，eGFR 19ml/(min・1.73m²)，尿白蛋白/肌酐比值860mg/g。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 155,
+        "pageLabel": "合集 PDF 第 155 页",
+        "title": "内科跟课版 · 第 155 页",
+        "image": "site-assets/four-focus/med-155.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 155,
+          "pageLabel": "合集 PDF 第 155 页",
+          "title": "内科跟课版 · 第 155 页",
+          "image": "site-assets/four-focus/med-155.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 168,
+          "pageLabel": "合集 PDF 第 168 页",
+          "title": "内科跟课版 · 第 168 页",
+          "image": "site-assets/four-focus/med-168.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-085",
@@ -2260,7 +3342,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 85 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，42 岁。反复上腹隐痛1 个月，进食后稍加重。血常规未见异常。腹部增强CT 示胃壁局部增厚，胃周及腹膜后未见肿大淋巴结。超声内镜示病变局限于黏膜层及黏膜下层。胃镜：胃体大弯侧黏膜粗糙、发白、皱襞增厚，其间可见多发浅表糜烂及星芒状溃疡，质脆易出血。活检病理：胃黏膜腺体结构破坏，肿瘤细胞弥漫浸润， 细胞小至中等大小，核仁不明显，核分裂象少见。免疫组化示Ki-67 指数5%。快速尿素酶试验（+）。"
+      "promptContext": "男性，42 岁。反复上腹隐痛1 个月，进食后稍加重。血常规未见异常。腹部增强CT 示胃壁局部增厚，胃周及腹膜后未见肿大淋巴结。超声内镜示病变局限于黏膜层及黏膜下层。胃镜：胃体大弯侧黏膜粗糙、发白、皱襞增厚，其间可见多发浅表糜烂及星芒状溃疡，质脆易出血。活检病理：胃黏膜腺体结构破坏，肿瘤细胞弥漫浸润， 细胞小至中等大小，核仁不明显，核分裂象少见。免疫组化示Ki-67 指数5%。快速尿素酶试验（+）。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 227,
+        "pageLabel": "合集 PDF 第 227 页",
+        "title": "内科跟课版 · 第 227 页",
+        "image": "site-assets/four-focus/med-227.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 227,
+          "pageLabel": "合集 PDF 第 227 页",
+          "title": "内科跟课版 · 第 227 页",
+          "image": "site-assets/four-focus/med-227.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 222,
+          "pageLabel": "合集 PDF 第 222 页",
+          "title": "内科跟课版 · 第 222 页",
+          "image": "site-assets/four-focus/med-222.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-086",
@@ -2308,7 +3413,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 86 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，42 岁。反复上腹隐痛1 个月，进食后稍加重。血常规未见异常。腹部增强CT 示胃壁局部增厚，胃周及腹膜后未见肿大淋巴结。超声内镜示病变局限于黏膜层及黏膜下层。胃镜：胃体大弯侧黏膜粗糙、发白、皱襞增厚，其间可见多发浅表糜烂及星芒状溃疡，质脆易出血。活检病理：胃黏膜腺体结构破坏，肿瘤细胞弥漫浸润， 细胞小至中等大小，核仁不明显，核分裂象少见。免疫组化示Ki-67 指数5%。快速尿素酶试验（+）。"
+      "promptContext": "男性，42 岁。反复上腹隐痛1 个月，进食后稍加重。血常规未见异常。腹部增强CT 示胃壁局部增厚，胃周及腹膜后未见肿大淋巴结。超声内镜示病变局限于黏膜层及黏膜下层。胃镜：胃体大弯侧黏膜粗糙、发白、皱襞增厚，其间可见多发浅表糜烂及星芒状溃疡，质脆易出血。活检病理：胃黏膜腺体结构破坏，肿瘤细胞弥漫浸润， 细胞小至中等大小，核仁不明显，核分裂象少见。免疫组化示Ki-67 指数5%。快速尿素酶试验（+）。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 226,
+        "pageLabel": "合集 PDF 第 226 页",
+        "title": "内科跟课版 · 第 226 页",
+        "image": "site-assets/four-focus/med-226.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 226,
+          "pageLabel": "合集 PDF 第 226 页",
+          "title": "内科跟课版 · 第 226 页",
+          "image": "site-assets/four-focus/med-226.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 227,
+          "pageLabel": "合集 PDF 第 227 页",
+          "title": "内科跟课版 · 第 227 页",
+          "image": "site-assets/four-focus/med-227.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-087",
@@ -2356,7 +3484,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 87 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，42 岁。反复上腹隐痛1 个月，进食后稍加重。血常规未见异常。腹部增强CT 示胃壁局部增厚，胃周及腹膜后未见肿大淋巴结。超声内镜示病变局限于黏膜层及黏膜下层。胃镜：胃体大弯侧黏膜粗糙、发白、皱襞增厚，其间可见多发浅表糜烂及星芒状溃疡，质脆易出血。活检病理：胃黏膜腺体结构破坏，肿瘤细胞弥漫浸润， 细胞小至中等大小，核仁不明显，核分裂象少见。免疫组化示Ki-67 指数5%。快速尿素酶试验（+）。"
+      "promptContext": "男性，42 岁。反复上腹隐痛1 个月，进食后稍加重。血常规未见异常。腹部增强CT 示胃壁局部增厚，胃周及腹膜后未见肿大淋巴结。超声内镜示病变局限于黏膜层及黏膜下层。胃镜：胃体大弯侧黏膜粗糙、发白、皱襞增厚，其间可见多发浅表糜烂及星芒状溃疡，质脆易出血。活检病理：胃黏膜腺体结构破坏，肿瘤细胞弥漫浸润， 细胞小至中等大小，核仁不明显，核分裂象少见。免疫组化示Ki-67 指数5%。快速尿素酶试验（+）。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 222,
+        "pageLabel": "合集 PDF 第 222 页",
+        "title": "内科跟课版 · 第 222 页",
+        "image": "site-assets/four-focus/med-222.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 222,
+          "pageLabel": "合集 PDF 第 222 页",
+          "title": "内科跟课版 · 第 222 页",
+          "image": "site-assets/four-focus/med-222.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 228,
+          "pageLabel": "合集 PDF 第 228 页",
+          "title": "内科跟课版 · 第 228 页",
+          "image": "site-assets/four-focus/med-228.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-088",
@@ -2404,7 +3555,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 88 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，42 岁。高血压4 年，双下肢无力，头晕，夜尿增多半年。查体： BP 180/110mmHg，心率76 次/分，律齐，腹软，全腹叩诊呈鼓音，肠鸣音1 次/分。CT 示右肾上腺1.5cm×1.0cm 低密度结节影。"
+      "promptContext": "男性，42 岁。高血压4 年，双下肢无力，头晕，夜尿增多半年。查体： BP 180/110mmHg，心率76 次/分，律齐，腹软，全腹叩诊呈鼓音，肠鸣音1 次/分。CT 示右肾上腺1.5cm×1.0cm 低密度结节影。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 244,
+        "pageLabel": "合集 PDF 第 244 页",
+        "title": "内科跟课版 · 第 244 页",
+        "image": "site-assets/four-focus/med-244.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 244,
+          "pageLabel": "合集 PDF 第 244 页",
+          "title": "内科跟课版 · 第 244 页",
+          "image": "site-assets/four-focus/med-244.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 253,
+          "pageLabel": "合集 PDF 第 253 页",
+          "title": "内科跟课版 · 第 253 页",
+          "image": "site-assets/four-focus/med-253.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-089",
@@ -2452,7 +3626,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 89 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，42 岁。高血压4 年，双下肢无力，头晕，夜尿增多半年。查体： BP 180/110mmHg，心率76 次/分，律齐，腹软，全腹叩诊呈鼓音，肠鸣音1 次/分。CT 示右肾上腺1.5cm×1.0cm 低密度结节影。"
+      "promptContext": "男性，42 岁。高血压4 年，双下肢无力，头晕，夜尿增多半年。查体： BP 180/110mmHg，心率76 次/分，律齐，腹软，全腹叩诊呈鼓音，肠鸣音1 次/分。CT 示右肾上腺1.5cm×1.0cm 低密度结节影。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 244,
+        "pageLabel": "合集 PDF 第 244 页",
+        "title": "内科跟课版 · 第 244 页",
+        "image": "site-assets/four-focus/med-244.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 244,
+          "pageLabel": "合集 PDF 第 244 页",
+          "title": "内科跟课版 · 第 244 页",
+          "image": "site-assets/four-focus/med-244.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 245,
+          "pageLabel": "合集 PDF 第 245 页",
+          "title": "内科跟课版 · 第 245 页",
+          "image": "site-assets/four-focus/med-245.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-090",
@@ -2500,7 +3697,30 @@
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 90 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，42 岁。高血压4 年，双下肢无力，头晕，夜尿增多半年。查体： BP 180/110mmHg，心率76 次/分，律齐，腹软，全腹叩诊呈鼓音，肠鸣音1 次/分。CT 示右肾上腺1.5cm×1.0cm 低密度结节影。"
+      "promptContext": "男性，42 岁。高血压4 年，双下肢无力，头晕，夜尿增多半年。查体： BP 180/110mmHg，心率76 次/分，律齐，腹软，全腹叩诊呈鼓音，肠鸣音1 次/分。CT 示右肾上腺1.5cm×1.0cm 低密度结节影。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 245,
+        "pageLabel": "合集 PDF 第 245 页",
+        "title": "内科跟课版 · 第 245 页",
+        "image": "site-assets/four-focus/med-245.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 245,
+          "pageLabel": "合集 PDF 第 245 页",
+          "title": "内科跟课版 · 第 245 页",
+          "image": "site-assets/four-focus/med-245.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 253,
+          "pageLabel": "合集 PDF 第 253 页",
+          "title": "内科跟课版 · 第 253 页",
+          "image": "site-assets/four-focus/med-253.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-068",
@@ -2547,7 +3767,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 68 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，48 岁。1 个月来气短，呼吸困难，1 周来发热、咳嗽，B 超发现“右侧大量胸腔积液” 。"
+      "promptContext": "男性，48 岁。1 个月来气短，呼吸困难，1 周来发热、咳嗽，B 超发现“右侧大量胸腔积液” 。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 70,
+        "pageLabel": "合集 PDF 第 70 页",
+        "title": "内科跟课版 · 第 70 页",
+        "image": "site-assets/four-focus/med-070.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 70,
+          "pageLabel": "合集 PDF 第 70 页",
+          "title": "内科跟课版 · 第 70 页",
+          "image": "site-assets/four-focus/med-070.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 74,
+          "pageLabel": "合集 PDF 第 74 页",
+          "title": "内科跟课版 · 第 74 页",
+          "image": "site-assets/four-focus/med-074.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-069",
@@ -2594,7 +3837,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 69 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，48 岁。1 个月来气短，呼吸困难，1 周来发热、咳嗽，B 超发现“右侧大量胸腔积液” 。"
+      "promptContext": "男性，48 岁。1 个月来气短，呼吸困难，1 周来发热、咳嗽，B 超发现“右侧大量胸腔积液” 。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 70,
+        "pageLabel": "合集 PDF 第 70 页",
+        "title": "内科跟课版 · 第 70 页",
+        "image": "site-assets/four-focus/med-070.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 70,
+          "pageLabel": "合集 PDF 第 70 页",
+          "title": "内科跟课版 · 第 70 页",
+          "image": "site-assets/four-focus/med-070.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 74,
+          "pageLabel": "合集 PDF 第 74 页",
+          "title": "内科跟课版 · 第 74 页",
+          "image": "site-assets/four-focus/med-074.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-070",
@@ -2641,7 +3907,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 70 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，45岁。发现风湿性心脏病10余年。查体：双侧颊部皮肤呈紫红色，心腰膨隆，心率96次/分，心尖部可闻及开瓣音及舒张期隆隆样杂音。"
+      "promptContext": "女性，45岁。发现风湿性心脏病10余年。查体：双侧颊部皮肤呈紫红色，心腰膨隆，心率96次/分，心尖部可闻及开瓣音及舒张期隆隆样杂音。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 324,
+        "pageLabel": "合集 PDF 第 324 页",
+        "title": "内科跟课版 · 第 324 页",
+        "image": "site-assets/four-focus/med-324.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 324,
+          "pageLabel": "合集 PDF 第 324 页",
+          "title": "内科跟课版 · 第 324 页",
+          "image": "site-assets/four-focus/med-324.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 327,
+          "pageLabel": "合集 PDF 第 327 页",
+          "title": "内科跟课版 · 第 327 页",
+          "image": "site-assets/four-focus/med-327.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-071",
@@ -2688,7 +3977,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 71 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，45岁。发现风湿性心脏病10余年。查体：双侧颊部皮肤呈紫红色，心腰膨隆，心率96次/分，心尖部可闻及开瓣音及舒张期隆隆样杂音。"
+      "promptContext": "女性，45岁。发现风湿性心脏病10余年。查体：双侧颊部皮肤呈紫红色，心腰膨隆，心率96次/分，心尖部可闻及开瓣音及舒张期隆隆样杂音。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 327,
+        "pageLabel": "合集 PDF 第 327 页",
+        "title": "内科跟课版 · 第 327 页",
+        "image": "site-assets/four-focus/med-327.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 327,
+          "pageLabel": "合集 PDF 第 327 页",
+          "title": "内科跟课版 · 第 327 页",
+          "image": "site-assets/four-focus/med-327.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 326,
+          "pageLabel": "合集 PDF 第 326 页",
+          "title": "内科跟课版 · 第 326 页",
+          "image": "site-assets/four-focus/med-326.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-072",
@@ -2735,7 +4047,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 72 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，45岁。发现风湿性心脏病10余年。查体：双侧颊部皮肤呈紫红色，心腰膨隆，心率96次/分，心尖部可闻及开瓣音及舒张期隆隆样杂音。"
+      "promptContext": "女性，45岁。发现风湿性心脏病10余年。查体：双侧颊部皮肤呈紫红色，心腰膨隆，心率96次/分，心尖部可闻及开瓣音及舒张期隆隆样杂音。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 321,
+        "pageLabel": "合集 PDF 第 321 页",
+        "title": "内科跟课版 · 第 321 页",
+        "image": "site-assets/four-focus/med-321.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 321,
+          "pageLabel": "合集 PDF 第 321 页",
+          "title": "内科跟课版 · 第 321 页",
+          "image": "site-assets/four-focus/med-321.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 327,
+          "pageLabel": "合集 PDF 第 327 页",
+          "title": "内科跟课版 · 第 327 页",
+          "image": "site-assets/four-focus/med-327.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-073",
@@ -2782,7 +4117,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 73 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，50岁，诊断为COVID-19入院。面罩吸氧，给予干扰素、利托那韦、莫西沙星等药物治疗。随后出现严重的呼吸急促和低氧血症，予以甲强龙治疗，患者体温从39.0度降至36.4度，咳嗽、呼吸困难和乏力无明显改善。胸片示双肺病变较前明显进展。给予高流量氧疗（氧浓度60%），两天后患者低氧血症和呼吸困难急剧恶化，血氧饱和度降至60%，并出现心脏骤停。"
+      "promptContext": "男性，50岁，诊断为COVID-19入院。面罩吸氧，给予干扰素、利托那韦、莫西沙星等药物治疗。随后出现严重的呼吸急促和低氧血症，予以甲强龙治疗，患者体温从39.0度降至36.4度，咳嗽、呼吸困难和乏力无明显改善。胸片示双肺病变较前明显进展。给予高流量氧疗（氧浓度60%），两天后患者低氧血症和呼吸困难急剧恶化，血氧饱和度降至60%，并出现心脏骤停。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 397,
+        "pageLabel": "合集 PDF 第 397 页",
+        "title": "内科跟课版 · 第 397 页",
+        "image": "site-assets/four-focus/med-397.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 397,
+          "pageLabel": "合集 PDF 第 397 页",
+          "title": "内科跟课版 · 第 397 页",
+          "image": "site-assets/four-focus/med-397.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 396,
+          "pageLabel": "合集 PDF 第 396 页",
+          "title": "内科跟课版 · 第 396 页",
+          "image": "site-assets/four-focus/med-396.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-074",
@@ -2829,7 +4187,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 74 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，50岁，诊断为COVID-19入院。面罩吸氧，给予干扰素、利托那韦、莫西沙星等药物治疗。随后出现严重的呼吸急促和低氧血症，予以甲强龙治疗，患者体温从39.0度降至36.4度，咳嗽、呼吸困难和乏力无明显改善。胸片示双肺病变较前明显进展。给予高流量氧疗（氧浓度60%），两天后患者低氧血症和呼吸困难急剧恶化，血氧饱和度降至60%，并出现心脏骤停。"
+      "promptContext": "男性，50岁，诊断为COVID-19入院。面罩吸氧，给予干扰素、利托那韦、莫西沙星等药物治疗。随后出现严重的呼吸急促和低氧血症，予以甲强龙治疗，患者体温从39.0度降至36.4度，咳嗽、呼吸困难和乏力无明显改善。胸片示双肺病变较前明显进展。给予高流量氧疗（氧浓度60%），两天后患者低氧血症和呼吸困难急剧恶化，血氧饱和度降至60%，并出现心脏骤停。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 57,
+        "pageLabel": "合集 PDF 第 57 页",
+        "title": "内科跟课版 · 第 57 页",
+        "image": "site-assets/four-focus/med-057.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 57,
+          "pageLabel": "合集 PDF 第 57 页",
+          "title": "内科跟课版 · 第 57 页",
+          "image": "site-assets/four-focus/med-057.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 56,
+          "pageLabel": "合集 PDF 第 56 页",
+          "title": "内科跟课版 · 第 56 页",
+          "image": "site-assets/four-focus/med-056.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-075",
@@ -2876,7 +4257,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 75 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，50岁，诊断为COVID-19入院。面罩吸氧，给予干扰素、利托那韦、莫西沙星等药物治疗。随后出现严重的呼吸急促和低氧血症，予以甲强龙治疗，患者体温从39.0度降至36.4度，咳嗽、呼吸困难和乏力无明显改善。胸片示双肺病变较前明显进展。给予高流量氧疗（氧浓度60%），两天后患者低氧血症和呼吸困难急剧恶化，血氧饱和度降至60%，并出现心脏骤停。"
+      "promptContext": "男性，50岁，诊断为COVID-19入院。面罩吸氧，给予干扰素、利托那韦、莫西沙星等药物治疗。随后出现严重的呼吸急促和低氧血症，予以甲强龙治疗，患者体温从39.0度降至36.4度，咳嗽、呼吸困难和乏力无明显改善。胸片示双肺病变较前明显进展。给予高流量氧疗（氧浓度60%），两天后患者低氧血症和呼吸困难急剧恶化，血氧饱和度降至60%，并出现心脏骤停。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 57,
+        "pageLabel": "合集 PDF 第 57 页",
+        "title": "内科跟课版 · 第 57 页",
+        "image": "site-assets/four-focus/med-057.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 57,
+          "pageLabel": "合集 PDF 第 57 页",
+          "title": "内科跟课版 · 第 57 页",
+          "image": "site-assets/four-focus/med-057.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 58,
+          "pageLabel": "合集 PDF 第 58 页",
+          "title": "内科跟课版 · 第 58 页",
+          "image": "site-assets/four-focus/med-058.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-076",
@@ -2923,7 +4327,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 76 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，65岁。既往高血压病史15年，近3年活动后胸闷、气短，长期服用氢氯噻嗪、ACEI治疗，服药不规律。近1个月来症状加重，出现夜间阵发性呼吸困难，下肢水肿。查体：BP 170/100mmHg，双肺底可闻及湿啰音，心尖抬举性搏动，颈静脉怒张，双下肢凹陷性水肿。诊断为射血分数保留性心衰。"
+      "promptContext": "女性，65岁。既往高血压病史15年，近3年活动后胸闷、气短，长期服用氢氯噻嗪、ACEI治疗，服药不规律。近1个月来症状加重，出现夜间阵发性呼吸困难，下肢水肿。查体：BP 170/100mmHg，双肺底可闻及湿啰音，心尖抬举性搏动，颈静脉怒张，双下肢凹陷性水肿。诊断为射血分数保留性心衰。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 354,
+        "pageLabel": "合集 PDF 第 354 页",
+        "title": "内科跟课版 · 第 354 页",
+        "image": "site-assets/four-focus/med-354.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 354,
+          "pageLabel": "合集 PDF 第 354 页",
+          "title": "内科跟课版 · 第 354 页",
+          "image": "site-assets/four-focus/med-354.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 357,
+          "pageLabel": "合集 PDF 第 357 页",
+          "title": "内科跟课版 · 第 357 页",
+          "image": "site-assets/four-focus/med-357.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-077",
@@ -2970,7 +4397,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 77 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，65岁。既往高血压病史15年，近3年活动后胸闷、气短，长期服用氢氯噻嗪、ACEI治疗，服药不规律。近1个月来症状加重，出现夜间阵发性呼吸困难，下肢水肿。查体：BP 170/100mmHg，双肺底可闻及湿啰音，心尖抬举性搏动，颈静脉怒张，双下肢凹陷性水肿。诊断为射血分数保留性心衰。"
+      "promptContext": "女性，65岁。既往高血压病史15年，近3年活动后胸闷、气短，长期服用氢氯噻嗪、ACEI治疗，服药不规律。近1个月来症状加重，出现夜间阵发性呼吸困难，下肢水肿。查体：BP 170/100mmHg，双肺底可闻及湿啰音，心尖抬举性搏动，颈静脉怒张，双下肢凹陷性水肿。诊断为射血分数保留性心衰。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 295,
+        "pageLabel": "合集 PDF 第 295 页",
+        "title": "内科跟课版 · 第 295 页",
+        "image": "site-assets/four-focus/med-295.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 295,
+          "pageLabel": "合集 PDF 第 295 页",
+          "title": "内科跟课版 · 第 295 页",
+          "image": "site-assets/four-focus/med-295.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 357,
+          "pageLabel": "合集 PDF 第 357 页",
+          "title": "内科跟课版 · 第 357 页",
+          "image": "site-assets/four-focus/med-357.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-078",
@@ -3017,7 +4467,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 78 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，65岁。既往高血压病史15年，近3年活动后胸闷、气短，长期服用氢氯噻嗪、ACEI治疗，服药不规律。近1个月来症状加重，出现夜间阵发性呼吸困难，下肢水肿。查体：BP 170/100mmHg，双肺底可闻及湿啰音，心尖抬举性搏动，颈静脉怒张，双下肢凹陷性水肿。诊断为射血分数保留性心衰。"
+      "promptContext": "女性，65岁。既往高血压病史15年，近3年活动后胸闷、气短，长期服用氢氯噻嗪、ACEI治疗，服药不规律。近1个月来症状加重，出现夜间阵发性呼吸困难，下肢水肿。查体：BP 170/100mmHg，双肺底可闻及湿啰音，心尖抬举性搏动，颈静脉怒张，双下肢凹陷性水肿。诊断为射血分数保留性心衰。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 354,
+        "pageLabel": "合集 PDF 第 354 页",
+        "title": "内科跟课版 · 第 354 页",
+        "image": "site-assets/four-focus/med-354.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 354,
+          "pageLabel": "合集 PDF 第 354 页",
+          "title": "内科跟课版 · 第 354 页",
+          "image": "site-assets/four-focus/med-354.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 359,
+          "pageLabel": "合集 PDF 第 359 页",
+          "title": "内科跟课版 · 第 359 页",
+          "image": "site-assets/four-focus/med-359.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-079",
@@ -3064,7 +4537,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 79 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，59岁。黑便3天，近1天呕血，伴头晕，心悸，乏力，被送入急诊室。查体：T 36.6℃，P 96次/分，BP 108/70mmHg。意识清楚，面色苍白，巩膜无黄染，心肺检查未见异常。腹软，腹壁未见静脉曲张，肝脾肋下未触及，移动性浊音(-)。"
+      "promptContext": "男性，59岁。黑便3天，近1天呕血，伴头晕，心悸，乏力，被送入急诊室。查体：T 36.6℃，P 96次/分，BP 108/70mmHg。意识清楚，面色苍白，巩膜无黄染，心肺检查未见异常。腹软，腹壁未见静脉曲张，肝脾肋下未触及，移动性浊音(-)。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 90,
+        "pageLabel": "合集 PDF 第 90 页",
+        "title": "内科跟课版 · 第 90 页",
+        "image": "site-assets/four-focus/med-090.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 90,
+          "pageLabel": "合集 PDF 第 90 页",
+          "title": "内科跟课版 · 第 90 页",
+          "image": "site-assets/four-focus/med-090.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 96,
+          "pageLabel": "合集 PDF 第 96 页",
+          "title": "内科跟课版 · 第 96 页",
+          "image": "site-assets/four-focus/med-096.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-080",
@@ -3111,7 +4607,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 80 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，59岁。黑便3天，近1天呕血，伴头晕，心悸，乏力，被送入急诊室。查体：T 36.6℃，P 96次/分，BP 108/70mmHg。意识清楚，面色苍白，巩膜无黄染，心肺检查未见异常。腹软，腹壁未见静脉曲张，肝脾肋下未触及，移动性浊音(-)。"
+      "promptContext": "男性，59岁。黑便3天，近1天呕血，伴头晕，心悸，乏力，被送入急诊室。查体：T 36.6℃，P 96次/分，BP 108/70mmHg。意识清楚，面色苍白，巩膜无黄染，心肺检查未见异常。腹软，腹壁未见静脉曲张，肝脾肋下未触及，移动性浊音(-)。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 89,
+        "pageLabel": "合集 PDF 第 89 页",
+        "title": "内科跟课版 · 第 89 页",
+        "image": "site-assets/four-focus/med-089.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 89,
+          "pageLabel": "合集 PDF 第 89 页",
+          "title": "内科跟课版 · 第 89 页",
+          "image": "site-assets/four-focus/med-089.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 96,
+          "pageLabel": "合集 PDF 第 96 页",
+          "title": "内科跟课版 · 第 96 页",
+          "image": "site-assets/four-focus/med-096.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-081",
@@ -3158,7 +4677,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 81 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，59岁。黑便3天，近1天呕血，伴头晕，心悸，乏力，被送入急诊室。查体：T 36.6℃，P 96次/分，BP 108/70mmHg。意识清楚，面色苍白，巩膜无黄染，心肺检查未见异常。腹软，腹壁未见静脉曲张，肝脾肋下未触及，移动性浊音(-)。"
+      "promptContext": "男性，59岁。黑便3天，近1天呕血，伴头晕，心悸，乏力，被送入急诊室。查体：T 36.6℃，P 96次/分，BP 108/70mmHg。意识清楚，面色苍白，巩膜无黄染，心肺检查未见异常。腹软，腹壁未见静脉曲张，肝脾肋下未触及，移动性浊音(-)。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 89,
+        "pageLabel": "合集 PDF 第 89 页",
+        "title": "内科跟课版 · 第 89 页",
+        "image": "site-assets/four-focus/med-089.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 89,
+          "pageLabel": "合集 PDF 第 89 页",
+          "title": "内科跟课版 · 第 89 页",
+          "image": "site-assets/four-focus/med-089.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 97,
+          "pageLabel": "合集 PDF 第 97 页",
+          "title": "内科跟课版 · 第 97 页",
+          "image": "site-assets/four-focus/med-097.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-082",
@@ -3205,7 +4747,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 82 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，22岁。间断水肿1年，加重伴尿少4周。查体：BP 135/90mmHg，心肺检查未见异常，腹软，肝脾肋下未触及，双下肢凹陷性水肿。化验尿蛋白(+++)，沉渣RBC 5-10个/HP，WBC 0-1个/HP。血清白蛋白21g/L，血胆固醇 10.5mmol/L，血肌酐78μmol/L。肾活检：系膜轻度增生，部分肾小球的部分毛细血管袢纤维化，相应肾小管轻度萎缩。"
+      "promptContext": "男性，22岁。间断水肿1年，加重伴尿少4周。查体：BP 135/90mmHg，心肺检查未见异常，腹软，肝脾肋下未触及，双下肢凹陷性水肿。化验尿蛋白(+++)，沉渣RBC 5-10个/HP，WBC 0-1个/HP。血清白蛋白21g/L，血胆固醇 10.5mmol/L，血肌酐78μmol/L。肾活检：系膜轻度增生，部分肾小球的部分毛细血管袢纤维化，相应肾小管轻度萎缩。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 170,
+        "pageLabel": "合集 PDF 第 170 页",
+        "title": "内科跟课版 · 第 170 页",
+        "image": "site-assets/four-focus/med-170.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 170,
+          "pageLabel": "合集 PDF 第 170 页",
+          "title": "内科跟课版 · 第 170 页",
+          "image": "site-assets/four-focus/med-170.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 167,
+          "pageLabel": "合集 PDF 第 167 页",
+          "title": "内科跟课版 · 第 167 页",
+          "image": "site-assets/four-focus/med-167.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-083",
@@ -3252,7 +4817,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 83 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，22岁。间断水肿1年，加重伴尿少4周。查体：BP 135/90mmHg，心肺检查未见异常，腹软，肝脾肋下未触及，双下肢凹陷性水肿。化验尿蛋白(+++)，沉渣RBC 5-10个/HP，WBC 0-1个/HP。血清白蛋白21g/L，血胆固醇 10.5mmol/L，血肌酐78μmol/L。肾活检：系膜轻度增生，部分肾小球的部分毛细血管袢纤维化，相应肾小管轻度萎缩。"
+      "promptContext": "男性，22岁。间断水肿1年，加重伴尿少4周。查体：BP 135/90mmHg，心肺检查未见异常，腹软，肝脾肋下未触及，双下肢凹陷性水肿。化验尿蛋白(+++)，沉渣RBC 5-10个/HP，WBC 0-1个/HP。血清白蛋白21g/L，血胆固醇 10.5mmol/L，血肌酐78μmol/L。肾活检：系膜轻度增生，部分肾小球的部分毛细血管袢纤维化，相应肾小管轻度萎缩。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 165,
+        "pageLabel": "合集 PDF 第 165 页",
+        "title": "内科跟课版 · 第 165 页",
+        "image": "site-assets/four-focus/med-165.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 165,
+          "pageLabel": "合集 PDF 第 165 页",
+          "title": "内科跟课版 · 第 165 页",
+          "image": "site-assets/four-focus/med-165.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 170,
+          "pageLabel": "合集 PDF 第 170 页",
+          "title": "内科跟课版 · 第 170 页",
+          "image": "site-assets/four-focus/med-170.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-084",
@@ -3299,7 +4887,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 84 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，22岁。间断水肿1年，加重伴尿少4周。查体：BP 135/90mmHg，心肺检查未见异常，腹软，肝脾肋下未触及，双下肢凹陷性水肿。化验尿蛋白(+++)，沉渣RBC 5-10个/HP，WBC 0-1个/HP。血清白蛋白21g/L，血胆固醇 10.5mmol/L，血肌酐78μmol/L。肾活检：系膜轻度增生，部分肾小球的部分毛细血管袢纤维化，相应肾小管轻度萎缩。"
+      "promptContext": "男性，22岁。间断水肿1年，加重伴尿少4周。查体：BP 135/90mmHg，心肺检查未见异常，腹软，肝脾肋下未触及，双下肢凹陷性水肿。化验尿蛋白(+++)，沉渣RBC 5-10个/HP，WBC 0-1个/HP。血清白蛋白21g/L，血胆固醇 10.5mmol/L，血肌酐78μmol/L。肾活检：系膜轻度增生，部分肾小球的部分毛细血管袢纤维化，相应肾小管轻度萎缩。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 165,
+        "pageLabel": "合集 PDF 第 165 页",
+        "title": "内科跟课版 · 第 165 页",
+        "image": "site-assets/four-focus/med-165.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 165,
+          "pageLabel": "合集 PDF 第 165 页",
+          "title": "内科跟课版 · 第 165 页",
+          "image": "site-assets/four-focus/med-165.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 168,
+          "pageLabel": "合集 PDF 第 168 页",
+          "title": "内科跟课版 · 第 168 页",
+          "image": "site-assets/four-focus/med-168.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-085",
@@ -3346,7 +4957,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 85 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，19岁。6天来牙龈出血，近3天皮肤瘀斑。既往体健。实验室检查：Hb 68g/L，WBC 10.7×109/L，Plt 15×109/L，骨髓增生活跃，异常细胞占70%，该类细胞胞浆中有大小不等的颗粒及成堆Auer小体。"
+      "promptContext": "男性，19岁。6天来牙龈出血，近3天皮肤瘀斑。既往体健。实验室检查：Hb 68g/L，WBC 10.7×109/L，Plt 15×109/L，骨髓增生活跃，异常细胞占70%，该类细胞胞浆中有大小不等的颗粒及成堆Auer小体。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 213,
+        "pageLabel": "合集 PDF 第 213 页",
+        "title": "内科跟课版 · 第 213 页",
+        "image": "site-assets/four-focus/med-213.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 213,
+          "pageLabel": "合集 PDF 第 213 页",
+          "title": "内科跟课版 · 第 213 页",
+          "image": "site-assets/four-focus/med-213.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 214,
+          "pageLabel": "合集 PDF 第 214 页",
+          "title": "内科跟课版 · 第 214 页",
+          "image": "site-assets/four-focus/med-214.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-086",
@@ -3393,7 +5027,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 86 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，19岁。6天来牙龈出血，近3天皮肤瘀斑。既往体健。实验室检查：Hb 68g/L，WBC 10.7×109/L，Plt 15×109/L，骨髓增生活跃，异常细胞占70%，该类细胞胞浆中有大小不等的颗粒及成堆Auer小体。"
+      "promptContext": "男性，19岁。6天来牙龈出血，近3天皮肤瘀斑。既往体健。实验室检查：Hb 68g/L，WBC 10.7×109/L，Plt 15×109/L，骨髓增生活跃，异常细胞占70%，该类细胞胞浆中有大小不等的颗粒及成堆Auer小体。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 212,
+        "pageLabel": "合集 PDF 第 212 页",
+        "title": "内科跟课版 · 第 212 页",
+        "image": "site-assets/four-focus/med-212.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 212,
+          "pageLabel": "合集 PDF 第 212 页",
+          "title": "内科跟课版 · 第 212 页",
+          "image": "site-assets/four-focus/med-212.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 219,
+          "pageLabel": "合集 PDF 第 219 页",
+          "title": "内科跟课版 · 第 219 页",
+          "image": "site-assets/four-focus/med-219.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-087",
@@ -3440,7 +5097,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 87 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "男性，19岁。6天来牙龈出血，近3天皮肤瘀斑。既往体健。实验室检查：Hb 68g/L，WBC 10.7×109/L，Plt 15×109/L，骨髓增生活跃，异常细胞占70%，该类细胞胞浆中有大小不等的颗粒及成堆Auer小体。"
+      "promptContext": "男性，19岁。6天来牙龈出血，近3天皮肤瘀斑。既往体健。实验室检查：Hb 68g/L，WBC 10.7×109/L，Plt 15×109/L，骨髓增生活跃，异常细胞占70%，该类细胞胞浆中有大小不等的颗粒及成堆Auer小体。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 215,
+        "pageLabel": "合集 PDF 第 215 页",
+        "title": "内科跟课版 · 第 215 页",
+        "image": "site-assets/four-focus/med-215.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 215,
+          "pageLabel": "合集 PDF 第 215 页",
+          "title": "内科跟课版 · 第 215 页",
+          "image": "site-assets/four-focus/med-215.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 219,
+          "pageLabel": "合集 PDF 第 219 页",
+          "title": "内科跟课版 · 第 219 页",
+          "image": "site-assets/four-focus/med-219.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-088",
@@ -3487,7 +5167,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 88 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，65岁。乏力、畏寒、便秘、体重增加2年，伴声音嘶哑。既往冠心病稳定型心绞痛3年，长期口服阿司匹林、美托洛尔。查体：BP 130/80mmHg，P 56次/分，颜面及眼睑虚肿，表情淡漠、反应迟钝，眉毛外1/3稀疏，皮肤干燥发凉，心界稍大，心音低钝，各瓣膜区未闻及杂音，双下肢肿胀，跟腱反射时间延长。实验室检查：Hb 105g/L，血总胆固醇7.2mmol/L，肌酸激酶480U/L。心电图：窦性心动过缓、肢体导联低电压。超声心动图：少量心包积液。"
+      "promptContext": "女性，65岁。乏力、畏寒、便秘、体重增加2年，伴声音嘶哑。既往冠心病稳定型心绞痛3年，长期口服阿司匹林、美托洛尔。查体：BP 130/80mmHg，P 56次/分，颜面及眼睑虚肿，表情淡漠、反应迟钝，眉毛外1/3稀疏，皮肤干燥发凉，心界稍大，心音低钝，各瓣膜区未闻及杂音，双下肢肿胀，跟腱反射时间延长。实验室检查：Hb 105g/L，血总胆固醇7.2mmol/L，肌酸激酶480U/L。心电图：窦性心动过缓、肢体导联低电压。超声心动图：少量心包积液。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 241,
+        "pageLabel": "合集 PDF 第 241 页",
+        "title": "内科跟课版 · 第 241 页",
+        "image": "site-assets/four-focus/med-241.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 241,
+          "pageLabel": "合集 PDF 第 241 页",
+          "title": "内科跟课版 · 第 241 页",
+          "image": "site-assets/four-focus/med-241.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 234,
+          "pageLabel": "合集 PDF 第 234 页",
+          "title": "内科跟课版 · 第 234 页",
+          "image": "site-assets/four-focus/med-234.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-089",
@@ -3534,7 +5237,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 89 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，65岁。乏力、畏寒、便秘、体重增加2年，伴声音嘶哑。既往冠心病稳定型心绞痛3年，长期口服阿司匹林、美托洛尔。查体：BP 130/80mmHg，P 56次/分，颜面及眼睑虚肿，表情淡漠、反应迟钝，眉毛外1/3稀疏，皮肤干燥发凉，心界稍大，心音低钝，各瓣膜区未闻及杂音，双下肢肿胀，跟腱反射时间延长。实验室检查：Hb 105g/L，血总胆固醇7.2mmol/L，肌酸激酶480U/L。心电图：窦性心动过缓、肢体导联低电压。超声心动图：少量心包积液。"
+      "promptContext": "女性，65岁。乏力、畏寒、便秘、体重增加2年，伴声音嘶哑。既往冠心病稳定型心绞痛3年，长期口服阿司匹林、美托洛尔。查体：BP 130/80mmHg，P 56次/分，颜面及眼睑虚肿，表情淡漠、反应迟钝，眉毛外1/3稀疏，皮肤干燥发凉，心界稍大，心音低钝，各瓣膜区未闻及杂音，双下肢肿胀，跟腱反射时间延长。实验室检查：Hb 105g/L，血总胆固醇7.2mmol/L，肌酸激酶480U/L。心电图：窦性心动过缓、肢体导联低电压。超声心动图：少量心包积液。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 241,
+        "pageLabel": "合集 PDF 第 241 页",
+        "title": "内科跟课版 · 第 241 页",
+        "image": "site-assets/four-focus/med-241.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 241,
+          "pageLabel": "合集 PDF 第 241 页",
+          "title": "内科跟课版 · 第 241 页",
+          "image": "site-assets/four-focus/med-241.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 240,
+          "pageLabel": "合集 PDF 第 240 页",
+          "title": "内科跟课版 · 第 240 页",
+          "image": "site-assets/four-focus/med-240.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-090",
@@ -3581,7 +5307,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 90 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，65岁。乏力、畏寒、便秘、体重增加2年，伴声音嘶哑。既往冠心病稳定型心绞痛3年，长期口服阿司匹林、美托洛尔。查体：BP 130/80mmHg，P 56次/分，颜面及眼睑虚肿，表情淡漠、反应迟钝，眉毛外1/3稀疏，皮肤干燥发凉，心界稍大，心音低钝，各瓣膜区未闻及杂音，双下肢肿胀，跟腱反射时间延长。实验室检查：Hb 105g/L，血总胆固醇7.2mmol/L，肌酸激酶480U/L。心电图：窦性心动过缓、肢体导联低电压。超声心动图：少量心包积液。"
+      "promptContext": "女性，65岁。乏力、畏寒、便秘、体重增加2年，伴声音嘶哑。既往冠心病稳定型心绞痛3年，长期口服阿司匹林、美托洛尔。查体：BP 130/80mmHg，P 56次/分，颜面及眼睑虚肿，表情淡漠、反应迟钝，眉毛外1/3稀疏，皮肤干燥发凉，心界稍大，心音低钝，各瓣膜区未闻及杂音，双下肢肿胀，跟腱反射时间延长。实验室检查：Hb 105g/L，血总胆固醇7.2mmol/L，肌酸激酶480U/L。心电图：窦性心动过缓、肢体导联低电压。超声心动图：少量心包积液。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 242,
+        "pageLabel": "合集 PDF 第 242 页",
+        "title": "内科跟课版 · 第 242 页",
+        "image": "site-assets/four-focus/med-242.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 242,
+          "pageLabel": "合集 PDF 第 242 页",
+          "title": "内科跟课版 · 第 242 页",
+          "image": "site-assets/four-focus/med-242.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 241,
+          "pageLabel": "合集 PDF 第 241 页",
+          "title": "内科跟课版 · 第 241 页",
+          "image": "site-assets/four-focus/med-241.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-091",
@@ -3628,7 +5377,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 91 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，54岁。5年来双手遇冷时变白、疼痛，2年来双手手指皮肤增厚，指尖出现溃疡、瘢痕，半年来自觉口干，进食不畅。化验尿蛋白(++)，尿沉渣 RBC 10-30/HP。ANA阳性。胸部HRCT示网格影，以双肺外带胸膜下、基底部分布为主。"
+      "promptContext": "女性，54岁。5年来双手遇冷时变白、疼痛，2年来双手手指皮肤增厚，指尖出现溃疡、瘢痕，半年来自觉口干，进食不畅。化验尿蛋白(++)，尿沉渣 RBC 10-30/HP。ANA阳性。胸部HRCT示网格影，以双肺外带胸膜下、基底部分布为主。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 271,
+        "pageLabel": "合集 PDF 第 271 页",
+        "title": "内科跟课版 · 第 271 页",
+        "image": "site-assets/four-focus/med-271.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 271,
+          "pageLabel": "合集 PDF 第 271 页",
+          "title": "内科跟课版 · 第 271 页",
+          "image": "site-assets/four-focus/med-271.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 274,
+          "pageLabel": "合集 PDF 第 274 页",
+          "title": "内科跟课版 · 第 274 页",
+          "image": "site-assets/four-focus/med-274.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-092",
@@ -3675,7 +5447,30 @@
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 92 题",
       "answerSourceLabel": "笔记答案",
-      "promptContext": "女性，54岁。5年来双手遇冷时变白、疼痛，2年来双手手指皮肤增厚，指尖出现溃疡、瘢痕，半年来自觉口干，进食不畅。化验尿蛋白(++)，尿沉渣 RBC 10-30/HP。ANA阳性。胸部HRCT示网格影，以双肺外带胸膜下、基底部分布为主。"
+      "promptContext": "女性，54岁。5年来双手遇冷时变白、疼痛，2年来双手手指皮肤增厚，指尖出现溃疡、瘢痕，半年来自觉口干，进食不畅。化验尿蛋白(++)，尿沉渣 RBC 10-30/HP。ANA阳性。胸部HRCT示网格影，以双肺外带胸膜下、基底部分布为主。",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 271,
+        "pageLabel": "合集 PDF 第 271 页",
+        "title": "内科跟课版 · 第 271 页",
+        "image": "site-assets/four-focus/med-271.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 271,
+          "pageLabel": "合集 PDF 第 271 页",
+          "title": "内科跟课版 · 第 271 页",
+          "image": "site-assets/four-focus/med-271.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 274,
+          "pageLabel": "合集 PDF 第 274 页",
+          "title": "内科跟课版 · 第 274 页",
+          "image": "site-assets/four-focus/med-274.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-128",
@@ -3721,7 +5516,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 128 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 326,
+        "pageLabel": "合集 PDF 第 326 页",
+        "title": "内科跟课版 · 第 326 页",
+        "image": "site-assets/four-focus/med-326.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 326,
+          "pageLabel": "合集 PDF 第 326 页",
+          "title": "内科跟课版 · 第 326 页",
+          "image": "site-assets/four-focus/med-326.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 329,
+          "pageLabel": "合集 PDF 第 329 页",
+          "title": "内科跟课版 · 第 329 页",
+          "image": "site-assets/four-focus/med-329.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-129",
@@ -3767,7 +5585,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 129 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 306,
+        "pageLabel": "合集 PDF 第 306 页",
+        "title": "内科跟课版 · 第 306 页",
+        "image": "site-assets/four-focus/med-306.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 306,
+          "pageLabel": "合集 PDF 第 306 页",
+          "title": "内科跟课版 · 第 306 页",
+          "image": "site-assets/four-focus/med-306.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 328,
+          "pageLabel": "合集 PDF 第 328 页",
+          "title": "内科跟课版 · 第 328 页",
+          "image": "site-assets/four-focus/med-328.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-130",
@@ -3814,7 +5655,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 130 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 289,
+        "pageLabel": "合集 PDF 第 289 页",
+        "title": "内科跟课版 · 第 289 页",
+        "image": "site-assets/four-focus/med-289.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 289,
+          "pageLabel": "合集 PDF 第 289 页",
+          "title": "内科跟课版 · 第 289 页",
+          "image": "site-assets/four-focus/med-289.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 290,
+          "pageLabel": "合集 PDF 第 290 页",
+          "title": "内科跟课版 · 第 290 页",
+          "image": "site-assets/four-focus/med-290.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-130",
@@ -3861,7 +5725,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 130 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 290,
+        "pageLabel": "合集 PDF 第 290 页",
+        "title": "内科跟课版 · 第 290 页",
+        "image": "site-assets/four-focus/med-290.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 290,
+          "pageLabel": "合集 PDF 第 290 页",
+          "title": "内科跟课版 · 第 290 页",
+          "image": "site-assets/four-focus/med-290.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 292,
+          "pageLabel": "合集 PDF 第 292 页",
+          "title": "内科跟课版 · 第 292 页",
+          "image": "site-assets/four-focus/med-292.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-130",
@@ -3908,7 +5795,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 130 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 288,
+        "pageLabel": "合集 PDF 第 288 页",
+        "title": "内科跟课版 · 第 288 页",
+        "image": "site-assets/four-focus/med-288.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 288,
+          "pageLabel": "合集 PDF 第 288 页",
+          "title": "内科跟课版 · 第 288 页",
+          "image": "site-assets/four-focus/med-288.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 194,
+          "pageLabel": "合集 PDF 第 194 页",
+          "title": "内科跟课版 · 第 194 页",
+          "image": "site-assets/four-focus/med-194.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-130",
@@ -3954,7 +5864,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 130 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 114,
+        "pageLabel": "合集 PDF 第 114 页",
+        "title": "内科跟课版 · 第 114 页",
+        "image": "site-assets/four-focus/med-114.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 114,
+          "pageLabel": "合集 PDF 第 114 页",
+          "title": "内科跟课版 · 第 114 页",
+          "image": "site-assets/four-focus/med-114.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 115,
+          "pageLabel": "合集 PDF 第 115 页",
+          "title": "内科跟课版 · 第 115 页",
+          "image": "site-assets/four-focus/med-115.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-1-131",
@@ -4001,7 +5934,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷一 · 第 131 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 288,
+        "pageLabel": "合集 PDF 第 288 页",
+        "title": "内科跟课版 · 第 288 页",
+        "image": "site-assets/four-focus/med-288.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 288,
+          "pageLabel": "合集 PDF 第 288 页",
+          "title": "内科跟课版 · 第 288 页",
+          "image": "site-assets/four-focus/med-288.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 201,
+          "pageLabel": "合集 PDF 第 201 页",
+          "title": "内科跟课版 · 第 201 页",
+          "image": "site-assets/four-focus/med-201.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-131",
@@ -4048,7 +6004,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 131 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 291,
+        "pageLabel": "合集 PDF 第 291 页",
+        "title": "内科跟课版 · 第 291 页",
+        "image": "site-assets/four-focus/med-291.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 291,
+          "pageLabel": "合集 PDF 第 291 页",
+          "title": "内科跟课版 · 第 291 页",
+          "image": "site-assets/four-focus/med-291.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 290,
+          "pageLabel": "合集 PDF 第 290 页",
+          "title": "内科跟课版 · 第 290 页",
+          "image": "site-assets/four-focus/med-290.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-131",
@@ -4095,7 +6074,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 131 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 288,
+        "pageLabel": "合集 PDF 第 288 页",
+        "title": "内科跟课版 · 第 288 页",
+        "image": "site-assets/four-focus/med-288.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 288,
+          "pageLabel": "合集 PDF 第 288 页",
+          "title": "内科跟课版 · 第 288 页",
+          "image": "site-assets/four-focus/med-288.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 193,
+          "pageLabel": "合集 PDF 第 193 页",
+          "title": "内科跟课版 · 第 193 页",
+          "image": "site-assets/four-focus/med-193.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-131",
@@ -4141,7 +6143,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 131 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 114,
+        "pageLabel": "合集 PDF 第 114 页",
+        "title": "内科跟课版 · 第 114 页",
+        "image": "site-assets/four-focus/med-114.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 114,
+          "pageLabel": "合集 PDF 第 114 页",
+          "title": "内科跟课版 · 第 114 页",
+          "image": "site-assets/four-focus/med-114.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 113,
+          "pageLabel": "合集 PDF 第 113 页",
+          "title": "内科跟课版 · 第 113 页",
+          "image": "site-assets/four-focus/med-113.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-154",
@@ -4188,7 +6213,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 154 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 64,
+        "pageLabel": "合集 PDF 第 64 页",
+        "title": "内科跟课版 · 第 64 页",
+        "image": "site-assets/four-focus/med-064.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 64,
+          "pageLabel": "合集 PDF 第 64 页",
+          "title": "内科跟课版 · 第 64 页",
+          "image": "site-assets/four-focus/med-064.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 63,
+          "pageLabel": "合集 PDF 第 63 页",
+          "title": "内科跟课版 · 第 63 页",
+          "image": "site-assets/four-focus/med-063.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-155",
@@ -4235,7 +6283,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 155 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 312,
+        "pageLabel": "合集 PDF 第 312 页",
+        "title": "内科跟课版 · 第 312 页",
+        "image": "site-assets/four-focus/med-312.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 312,
+          "pageLabel": "合集 PDF 第 312 页",
+          "title": "内科跟课版 · 第 312 页",
+          "image": "site-assets/four-focus/med-312.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 315,
+          "pageLabel": "合集 PDF 第 315 页",
+          "title": "内科跟课版 · 第 315 页",
+          "image": "site-assets/four-focus/med-315.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-156",
@@ -4284,7 +6355,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 156 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 118,
+        "pageLabel": "合集 PDF 第 118 页",
+        "title": "内科跟课版 · 第 118 页",
+        "image": "site-assets/four-focus/med-118.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 118,
+          "pageLabel": "合集 PDF 第 118 页",
+          "title": "内科跟课版 · 第 118 页",
+          "image": "site-assets/four-focus/med-118.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 121,
+          "pageLabel": "合集 PDF 第 121 页",
+          "title": "内科跟课版 · 第 121 页",
+          "image": "site-assets/four-focus/med-121.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-156",
@@ -4334,7 +6428,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 156 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 130,
+        "pageLabel": "合集 PDF 第 130 页",
+        "title": "内科跟课版 · 第 130 页",
+        "image": "site-assets/four-focus/med-130.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 130,
+          "pageLabel": "合集 PDF 第 130 页",
+          "title": "内科跟课版 · 第 130 页",
+          "image": "site-assets/four-focus/med-130.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 131,
+          "pageLabel": "合集 PDF 第 131 页",
+          "title": "内科跟课版 · 第 131 页",
+          "image": "site-assets/four-focus/med-131.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-156",
@@ -4381,7 +6498,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 156 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 291,
+        "pageLabel": "合集 PDF 第 291 页",
+        "title": "内科跟课版 · 第 291 页",
+        "image": "site-assets/four-focus/med-291.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 291,
+          "pageLabel": "合集 PDF 第 291 页",
+          "title": "内科跟课版 · 第 291 页",
+          "image": "site-assets/four-focus/med-291.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 290,
+          "pageLabel": "合集 PDF 第 290 页",
+          "title": "内科跟课版 · 第 290 页",
+          "image": "site-assets/four-focus/med-290.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-157",
@@ -4430,7 +6570,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 157 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 148,
+        "pageLabel": "合集 PDF 第 148 页",
+        "title": "内科跟课版 · 第 148 页",
+        "image": "site-assets/four-focus/med-148.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 148,
+          "pageLabel": "合集 PDF 第 148 页",
+          "title": "内科跟课版 · 第 148 页",
+          "image": "site-assets/four-focus/med-148.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 149,
+          "pageLabel": "合集 PDF 第 149 页",
+          "title": "内科跟课版 · 第 149 页",
+          "image": "site-assets/four-focus/med-149.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-3-157",
@@ -4478,7 +6641,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷三 · 第 157 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 147,
+        "pageLabel": "合集 PDF 第 147 页",
+        "title": "内科跟课版 · 第 147 页",
+        "image": "site-assets/four-focus/med-147.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 147,
+          "pageLabel": "合集 PDF 第 147 页",
+          "title": "内科跟课版 · 第 147 页",
+          "image": "site-assets/four-focus/med-147.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 149,
+          "pageLabel": "合集 PDF 第 149 页",
+          "title": "内科跟课版 · 第 149 页",
+          "image": "site-assets/four-focus/med-149.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-157",
@@ -4525,7 +6711,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 157 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 168,
+        "pageLabel": "合集 PDF 第 168 页",
+        "title": "内科跟课版 · 第 168 页",
+        "image": "site-assets/four-focus/med-168.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 168,
+          "pageLabel": "合集 PDF 第 168 页",
+          "title": "内科跟课版 · 第 168 页",
+          "image": "site-assets/four-focus/med-168.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 165,
+          "pageLabel": "合集 PDF 第 165 页",
+          "title": "内科跟课版 · 第 165 页",
+          "image": "site-assets/four-focus/med-165.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-2-158",
@@ -4574,7 +6783,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷二 · 第 158 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 199,
+        "pageLabel": "合集 PDF 第 199 页",
+        "title": "内科跟课版 · 第 199 页",
+        "image": "site-assets/four-focus/med-199.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 199,
+          "pageLabel": "合集 PDF 第 199 页",
+          "title": "内科跟课版 · 第 199 页",
+          "image": "site-assets/four-focus/med-199.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 203,
+          "pageLabel": "合集 PDF 第 203 页",
+          "title": "内科跟课版 · 第 203 页",
+          "image": "site-assets/four-focus/med-203.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-158",
@@ -4622,7 +6854,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 158 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 207,
+        "pageLabel": "合集 PDF 第 207 页",
+        "title": "内科跟课版 · 第 207 页",
+        "image": "site-assets/four-focus/med-207.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 207,
+          "pageLabel": "合集 PDF 第 207 页",
+          "title": "内科跟课版 · 第 207 页",
+          "image": "site-assets/four-focus/med-207.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 206,
+          "pageLabel": "合集 PDF 第 206 页",
+          "title": "内科跟课版 · 第 206 页",
+          "image": "site-assets/four-focus/med-206.avif"
+        }
+      ]
     },
     {
       "id": "med-four-focus-4-159",
@@ -4669,7 +6924,30 @@
       "supplement": true,
       "supplementOnly": true,
       "studyNotice": "卷四 · 第 159 题",
-      "answerSourceLabel": "笔记答案"
+      "answerSourceLabel": "笔记答案",
+      "lectureEvidence": {
+        "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+        "page": 246,
+        "pageLabel": "合集 PDF 第 246 页",
+        "title": "内科跟课版 · 第 246 页",
+        "image": "site-assets/four-focus/med-246.avif"
+      },
+      "lectureEvidencePages": [
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 246,
+          "pageLabel": "合集 PDF 第 246 页",
+          "title": "内科跟课版 · 第 246 页",
+          "image": "site-assets/four-focus/med-246.avif"
+        },
+        {
+          "sourceFile": "27跟课版内科合集【不带导图】.pdf",
+          "page": 248,
+          "pageLabel": "合集 PDF 第 248 页",
+          "title": "内科跟课版 · 第 248 页",
+          "image": "site-assets/four-focus/med-248.avif"
+        }
+      ]
     }
   ],
   "pages": [],
