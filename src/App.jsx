@@ -1,3 +1,4 @@
+import { explanationBlocks } from './explanation-blocks.js'
 import { AdaptiveAnswerLayout, AdaptiveStudyGrid, BalancedAnswerChoices } from './AdaptiveStudyGrid.jsx'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { MNEMONIC_SUBJECTS } from './mnemonic-search.js'
@@ -1914,13 +1915,36 @@ function StemRow({ group, stem, index, selection, submitted, onSelect, onFill, a
   )
 }
 
+function Explanation({ text }) {
+  return explanationBlocks(text).map((block, index) => {
+    if (block.text !== undefined) return <p key={index}>{block.text}</p>
+    const { header, rows } = block
+    const detailed = header.length >= 3 && rows.some(row => row.some(cell => cell.length > 30))
+    return (
+      <table key={index} className={detailed ? 'explanation-table detailed' : 'explanation-table'} data-columns={header.length}>
+        <thead>
+          <tr>{header.map((label, column) => <th scope="col" key={column}>{label}</th>)}</tr>
+        </thead>
+        <tbody>
+          {rows.map(([label, ...values], row) => (
+            <tr key={row}>
+              <th scope="row" data-label={header[0]}>{label}</th>
+              {values.map((value, column) => <td key={column} data-label={header[column + 1]}>{value}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    )
+  })
+}
+
 function QuestionStudyNotes({ stem }) {
   const connections = stem.knowledgeConnections || []
   const references = stem.explanationReferences || []
   if (!stem.explanation && !connections.length) return null
   return <section className="question-study-notes" aria-label="解析与知识点串联">
     {stem.reviewFocus && <div className="review-focus"><h3>晚课重点</h3><p>{stem.reviewFocus}</p></div>}
-    {stem.explanation ? <div className="question-explanation"><h3>{stem.explanationHeading || '解析'}</h3><p>{stem.explanation}</p></div> : null}
+    {stem.explanation ? <div className="question-explanation"><h3>{stem.explanationHeading || '解析'}</h3><Explanation text={stem.explanation} /></div> : null}
     {connections.length ? <div className="question-connections"><h3>知识点串联</h3><ul>{connections.map((connection, index) => <li key={index}>{connection}</li>)}</ul></div> : null}
     {references.length ? <div className="question-connections"><h3>核对依据</h3><ul>{references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.title}</a></li>)}</ul></div> : null}
   </section>

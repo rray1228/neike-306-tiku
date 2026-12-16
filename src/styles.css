@@ -537,3 +537,48 @@ button:disabled { cursor: default; }
 .practice-settings-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
 .practice-settings-row small { display: block; margin-top: 4px; line-height: 1.6; color: #61728a; }
 .practice-settings-row input { flex: none; width: 20px; height: 20px; accent-color: #2563eb; cursor: pointer; }
+
+.question-explanation { container-type: inline-size; }
+.explanation-table {
+  width: 100%;
+  table-layout: fixed;
+  margin: 12px 0;
+  border: 1px solid #cfdeed;
+  border-spacing: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+}
+.explanation-table:last-child { margin-bottom: 0; }
+.explanation-table :is(th, td) {
+  height: auto;
+  padding: 8px 10px;
+  border: 0;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.explanation-table tr > * + * { border-left: 1px solid #dbe6f0; }
+.explanation-table tbody tr > * { border-top: 1px solid #dbe6f0; }
+.explanation-table thead th { color: #244e77; background: #e3effb; font-weight: 700; vertical-align: middle; }
+.explanation-table tbody th { color: #294965; font-weight: 600; background: #f2f7fc; }
+.explanation-table tbody tr:nth-child(even) td { background: #f9fbfe; }
+.explanation-table[data-columns="2"] thead th:first-child { width: 33%; }
+.explanation-table[data-columns="3"] thead th:first-child { width: 26%; }
+.explanation-table[data-columns="5"] :is(th, td) { text-align: center; vertical-align: middle; }
+@container (max-width: 420px) {
+  .explanation-table :is(th, td) { padding: 7px 5px; }
+  .explanation-table[data-columns="5"] :is(th, td) { padding: 7px 1px; font-size: 12px; }
+  .explanation-table[data-columns="5"] thead th:first-child { width: 23%; }
+  /* Repeat the column labels next to long explanations on narrow screens. */
+  .explanation-table.detailed, .explanation-table.detailed :is(tbody, tr, th, td) { display: block; }
+  .explanation-table.detailed thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .explanation-table.detailed tbody tr > * { padding: 8px 10px; border: 0; background: white; }
+  .explanation-table.detailed tbody tr > th { background: #e3effb; color: #244e77; }
+  .explanation-table.detailed tbody th::before { content: attr(data-label) " · "; font-weight: 400; }
+  .explanation-table.detailed td::before { content: attr(data-label); display: block; color: #37678e; font-weight: 600; }
+  .explanation-table.detailed td + td { border-top: 1px solid #e4ecf4; }
+}
