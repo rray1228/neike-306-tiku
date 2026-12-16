@@ -143,7 +143,8 @@ test('四套卷重点 combines five subjects, only marked questions in I–III, 
   assert.deepEqual(questions.get('1-1').answer, ['B'])
   assert.match(questions.get('1-1').reviewFocus, /B、D/)
   assert.match(questions.get('3-84').reviewFocus, /120、1/)
-  assert.deepEqual(questions.get('4-104').answer, ['D'])
+  assert.deepEqual(questions.get('4-104').answer, ['B'])
+  assert.match(questions.get('4-104').explanation, /选 B（肋间肌瘫痪）/)
 })
 
 test('四套卷重点 links every question to annotated lecture pages and uses the selected editions', () => {
